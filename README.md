@@ -5,14 +5,15 @@ Tuzilma, sahifa shablonlari va dizayn [Umumiy-fizika](https://github.com/Dadaxon
 
 ## Tarkibi
 
+Rasmiy 6-sinf «Tabiiy fanlar» o‘quv dasturi asosida: **12 bob, 86 mavzu, 4 chorak, 102 soat** (86 mavzu + 12 BSB + 4 CHSB).
+
 | Bo‘lim | Fayllar |
 |---|---|
-| Bosh sahifa: boblar, mavzular, laboratoriyalar, standartlar matritsasi | `index.html` |
-| 31 ta mavzu, 7 bob (shablon: maqsad, tushunchalar, mazmun, tajriba, misol, xato tasavvurlar, test, topshiriqlar, 5E dars rejasi) | `mavzu1.html` … `mavzu31.html` |
-| Laboratoriyaga kirish (xavfsizlik, o‘lchash, hisobot) | `laboratoriya.html` |
-| 13 ta laboratoriya ishi (maqsad, jihozlar, bashorat, tartib, jadval, xulosa, xavfsizlik, baholash) | `lab1.html` … `lab13.html` |
-| Darslik haqida va xalqaro standartlar | `annotatsiya.html` |
-| O‘qituvchi uchun: 68 soatlik taqvim-mavzu reja | `oqituvchi.html` |
+| Bosh sahifa: boblar va choraklar, amaliy mashg‘ulotlar, standartlar matritsasi | `index.html` |
+| 86 ta mavzu. Nazariy mavzu: maqsad, tushunchalar, mazmun, hayotda, tajriba va PhET modeli, ishlangan misol, xato tasavvurlar. Amaliy mashg‘ulot / loyiha: jihozlar, bashorat, tartib, jadval, xulosa, xavfsizlik. Har birida 4 savollik test, topshiriqlar va o‘qituvchi uchun dars rejasi | `mavzu1.html` … `mavzu86.html` |
+| Amaliy mashg‘ulotlar va loyihalarga kirish (xavfsizlik, o‘lchash, hisobot) | `laboratoriya.html` |
+| Darslik haqida va xalqaro standartlar (NGSS, Cambridge, PISA) | `annotatsiya.html` |
+| O‘qituvchi uchun: 102 soatlik taqvim-mavzu reja, baholash (FB 10%, BSB 50%, CHSB 40%) | `oqituvchi.html` |
 
 ## Qanday yangilanadi
 
@@ -23,4 +24,4 @@ python gen/build.py .        # sahifalarni qayta yaratish
 python tools/check_pages.py .  # ichki havolalarni tekshirish
 ```
 
-Mavzular, laboratoriyalar va standartlar ro‘yxati: `gen/mavzular.py`. Sahifa shablonlari: `gen/build.py`, umumiy qism (sarlavha, menyu, footer): `gen/common.py`.
+Boblar va standartlar: `gen/mavzular.py`. Mavzular matni: `gen/mazmun/b01.py` … `b12.py` (har bob alohida fayl). Testlar: `gen/testlar.json`; javob kalitidagi xato mavzu faylida `fix` bilan tuzatiladi. Sahifa shablonlari: `gen/build.py`, umumiy qism (sarlavha, menyu, footer): `gen/common.py`.

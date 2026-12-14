@@ -1,0 +1,3958 @@
+{
+"1": {
+"title": "Tabiiy fanlarning tadqiqot obyekti",
+"kind": "",
+"quiz": [
+[
+"Tabiiy fanlar nimani o'rganadi?",
+[
+"Faqat insoniyat tarixini",
+"Tabiat va unda sodir bo'ladigan hodisalarni",
+"Faqat adabiy asarlarni",
+"Iqtisodiy qonunlarni"
+],
+1
+],
+[
+"Quyidagilardan qaysi biri tabiiy fanlar sirasiga kiradi?",
+[
+"Huquqshunoslik",
+"Fizika, kimyo, biologiya, geografiya",
+"Falsafa",
+"Mantiq"
+],
+1
+],
+[
+"Jonli tabiatni o'rganuvchi asosiy fan qaysi?",
+[
+"Biologiya",
+"Astronomiya",
+"Geologiya",
+"Fizika"
+],
+0
+],
+[
+"Tabiat hodisalarini o'rganishning eng birinchi usuli qaysi?",
+[
+"Kuzatish",
+"Kitob yozish",
+"Rasm chizish",
+"Bahslashish"
+],
+0
+]
+]
+},
+"2": {
+"title": "Ilmiy tadqiqotni rejalashtirish",
+"kind": "",
+"quiz": [
+[
+"Ilmiy tadqiqotning dastlabki bosqichi nima?",
+[
+"Xulosa chiqarish",
+"Muammo va tadqiqot obyektini aniqlash",
+"Grafik chizish",
+"Natijalarni e'lon qilish"
+],
+1
+],
+[
+"Tadqiqot davomida ilgari surilgan taxminiy fikr nima deyiladi?",
+[
+"Qonun",
+"Gipoteza (faraz)",
+"Nazariya",
+"Dalil"
+],
+1
+],
+[
+"Gipotezani tekshirish uchun nima o'tkaziladi?",
+[
+"Tajriba (eksperiment)",
+"So'rovnoma",
+"Munozara",
+"Sayohat"
+],
+0
+],
+[
+"Tadqiqot oxirida olingan natijalarni umumlashtirish nima deb ataladi?",
+[
+"Rejalashtirish",
+"Xulosa chiqarish",
+"Kuzatish",
+"Taxmin qilish"
+],
+1
+]
+]
+},
+"3": {
+"title": "Ma'lumotlarni grafikda tasvirlash",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Tajriba natijalarini grafikda tasvirlashning asosiy afzalligi nimada?",
+[
+"O'zgarishlar dinamikasini yaqqol ko'rish mumkin",
+"Qog'ozni tejaydi",
+"Matn yozishdan qutqaradi",
+"Faqat chiroyli ko'rinadi"
+],
+0
+],
+[
+"Grafik chizishda odatda gorizontal o'qqa ($X$ o'qi) nima joylashtiriladi?",
+[
+"Mustaqil o'zgaruvchi (masalan, vaqt)",
+"Bog'liq o'zgaruvchi",
+"Xulosa",
+"Sarlavha"
+],
+0
+],
+[
+"Ustunli diagrammalar qachon qo'llaniladi?",
+[
+"Turli guruhlar ko'rsatkichlarini o'zaro taqqoslashda",
+"Faqat haroratni o'lchashda",
+"Vaqtni aniqlashda",
+"Xarita chizishda"
+],
+0
+],
+[
+"Grafikdagi nuqtalarni tutashtiruvchi chiziq nimani ko'rsatadi?",
+[
+"Kattaliklar orasidagi bog'liqlik va o'zgarish tendensiyasini",
+"Xatoliklar sonini",
+"O'lchov asbobini",
+"Tajriba vaqtini"
+],
+0
+]
+]
+},
+"4": {
+"title": "Biosfera modelini yasash",
+"kind": "Loyiha ishi",
+"quiz": [
+[
+"Biosfera nima?",
+[
+"Yerning tirik organizmlar tarqalgan qobig'i",
+"Faqat okean suvlari",
+"Yerning markaziy yadrosi",
+"Atmosferaning yuqori qatlami"
+],
+0
+],
+[
+"Yopiq shisha idishda (terrariumda) yasalgan biosfera modelida o'simliklar nima uchun nobud bo'lmaydi?",
+[
+"Moddalar va suvning tabiiy aylanishi sodir bo'lgani uchun",
+"Ular oziqlanmagani uchun",
+"Havo kirmagani uchun",
+"Qorong'ida turgani uchun"
+],
+0
+],
+[
+"Biosfera modeli uchun asosiy energiya manbai nima?",
+[
+"Quyosh yorug'ligi",
+"Tuproq",
+"Shisha idish",
+"Toshlar"
+],
+0
+],
+[
+"Biosfera modelida tuproq qatlamining vazifasi nima?",
+[
+"O'simliklarni suv va mineral moddalar bilan ta'minlash",
+"Yorug'likni qaytarish",
+"Issiqlik chiqarish",
+"Havoni sovutish"
+],
+0
+]
+]
+},
+"5": {
+"title": "Modda tuzilishi",
+"kind": "",
+"quiz": [
+[
+"Barcha moddalar nimadan tashkil topgan?",
+[
+"Juda mayda zarralar (atom va molekulalar)dan",
+"Yaxlit bo'linmas massadan",
+"Faqat suvdan",
+"Havodan"
+],
+0
+],
+[
+"Modda zarralari orasida nima mavjud?",
+[
+"Bo'shliq (oraliq)",
+"Yelim",
+"Qattiq devor",
+"Hech narsa yo'q"
+],
+0
+],
+[
+"Modda zarralari qanday holatda bo'ladi?",
+[
+"Doimiy tartibsiz harakatda",
+"Mutlaqo tinch holatda",
+"Faqat qizdirilganda harakatlanadi",
+"Faqat tunda harakatlanadi"
+],
+0
+],
+[
+"Bir xil moddaning zarralari o'zaro qanday bo'ladi?",
+[
+"Bir-biriga aynan o'xshash",
+"Har xil o'lchamda",
+"Rangi har xil",
+"Shakli turlicha"
+],
+0
+]
+]
+},
+"6": {
+"title": "Moddaning uch holatini kuzatish",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Moddaning nechta asosiy agregat holati bor?",
+[
+"3 ta (qattiq, suyuq, gazsimon)",
+"2 ta",
+"4 ta",
+"5 ta"
+],
+0
+],
+[
+"Muz, suv va suv bug'i bir-biridan nimasi bilan farq qiladi?",
+[
+"Zarralarining joylashuvi va harakat tezligi bilan",
+"Kimyoviy tarkibi bilan",
+"Molekulalarining o'lchami bilan",
+"Zaryadi bilan"
+],
+0
+],
+[
+"Qattiq jism qizdirilganda suyuqlikka aylanish jarayoni nima deyiladi?",
+[
+"Erish",
+"Muzlash",
+"Qaynash",
+"Kondensatsiya"
+],
+0
+],
+[
+"Moddaning bir holatdan ikkinchisiga o'tishiga nima sabab bo'ladi?",
+[
+"Harorat (issiqlik) o'zgarishi",
+"Idishning rangi",
+"Jismning nomi",
+"Joylashgan o'rni"
+],
+0
+]
+]
+},
+"7": {
+"title": "Gazlar",
+"kind": "",
+"quiz": [
+[
+"Gazsimon moddalarning asosiy xossasi qaysi?",
+[
+"Aniq shakli va hajmi yo'q, berilgan barcha hajmni egallaydi",
+"O'z shaklini saqlaydi",
+"Siqilmaydi",
+"Zarralari bir-biriga juda zich joylashgan"
+],
+0
+],
+[
+"Nima uchun gazlarni oson siqish mumkin?",
+[
+"Zarralari orasidagi masofa juda katta bo'lgani uchun",
+"Zarralari juda kichik bo'lgani uchun",
+"Gazlar yengil bo'lgani uchun",
+"Zarralari harakatlanmagani uchun"
+],
+0
+],
+[
+"Gazlar idish devorlariga qanday bosim ko'rsatadi?",
+[
+"Barcha yo'nalishlarda bir xil",
+"Faqat pastga",
+"Faqat yuqoriga",
+"Bosim ko'rsatmaydi"
+],
+0
+],
+[
+"Quyidagilardan qaysi biri gazsimon moddaga misol bo'ladi?",
+[
+"Kislorod",
+"Temir",
+"Simob",
+"Muz"
+],
+0
+]
+]
+},
+"8": {
+"title": "Suyuqliklar",
+"kind": "",
+"quiz": [
+[
+"Suyuqliklarning asosiy xususiyati nimada?",
+[
+"Aniq hajmga ega, lekin shakli yo'q (idish shaklini oladi)",
+"Ham shakli, ham hajmi aniq",
+"Na shakli, na hajmi bor",
+"Oson siqiladi"
+],
+0
+],
+[
+"Suyuqliklarning asosiy mexanik xossasi qaysi?",
+[
+"Oquvchanlik",
+"Mo'rtlik",
+"Qattiqlik",
+"Elastiklik"
+],
+0
+],
+[
+"Suyuqliklarda zarralar qanday joylashgan?",
+[
+"Bir-biriga yaqin, lekin o'rin almashib harakatlana oladi",
+"Juda uzoq masofada",
+"Qattiq panjara tugunlarida qimirlamay turadi",
+"Tartibsiz uchib yuradi"
+],
+0
+],
+[
+"Qaysi modda xona haroratida suyuq holatda bo'ladigan yagona metalldir?",
+[
+"Simob",
+"Mis",
+"Alyuminiy",
+"Oltin"
+],
+0
+]
+]
+},
+"9": {
+"title": "Diffuziya hodisasini o'rganish",
+"kind": "",
+"quiz": [
+[
+"Diffuziya nima?",
+[
+"Bir modda zarralarining ikkinchi modda zarralari orasiga o'z-o'zidan kirib aralashishi",
+"Suyuqlikning bug'lanishi",
+"Qattiq jismning erishi",
+"Gazning siqilishi"
+],
+0
+],
+[
+"Diffuziya hodisasi qaysi muhitda eng tez kechadi?",
+[
+"Gazlarda",
+"Suyuqliklarda",
+"Qattiq jismlarda",
+"Barchasida bir xil"
+],
+0
+],
+[
+"Harorat ortishi diffuziya tezligiga qanday ta'sir qiladi?",
+[
+"Diffuziyani tezlashtiradi",
+"Sekinlashtiradi",
+"Ta'sir qilmaydi",
+"To'xtatadi"
+],
+0
+],
+[
+"Xonaning bir burchagida sepilgan atir hidining boshqa burchagida sezilishi qaysi hodisaga misol?",
+[
+"Diffuziya",
+"Kondensatsiya",
+"Qaynash",
+"Zichlashish"
+],
+0
+]
+]
+},
+"10": {
+"title": "Qattiq moddalar",
+"kind": "",
+"quiz": [
+[
+"Qattiq moddalarning asosiy xossasi qaysi?",
+[
+"O'z shakli va hajmini saqlaydi",
+"Oquvchan",
+"Berilgan hajmni egallaydi",
+"Oson siqiladi"
+],
+0
+],
+[
+"Qattiq jismlarda zarralar qanday harakatlanadi?",
+[
+"O'z muvozanat vaziyati atrofida tebranadi",
+"Erkin uchib yuradi",
+"Bir-biridan uzoqlashib ketadi",
+"Harakatlanmaydi"
+],
+0
+],
+[
+"Qattiq moddalar tuzilishiga ko'ra qanday ikki turga bo'linadi?",
+[
+"Kristall va amorf",
+"Suyuq va gaz",
+"Og'ir va yengil",
+"Issiq va sovuq"
+],
+0
+],
+[
+"Quyidagilardan qaysi biri kristall moddaga misol bo'ladi?",
+[
+"Osh tuzi va qor uchquni",
+"Plastilin",
+"Mum",
+"Shisha"
+],
+0
+]
+]
+},
+"11": {
+"title": "Moddaning zichligi",
+"kind": "",
+"quiz": [
+[
+"Moddaning zichligi qanday aniqlanadi?",
+[
+"Massani hajmga bo'lish orqali ($\\rho = \\frac{m}{V}$)",
+"Massani hajmga ko'paytirish orqali",
+"Hajmni massaga bo'lish orqali",
+"Massaga hajmni qo'shish orqali"
+],
+0
+],
+[
+"Zichlikning SI tizimidagi asosiy o'lchov birligi qaysi?",
+[
+"$kg/m^3$",
+"$g/sm$",
+"$kg \\cdot m^3$",
+"$m^3/kg$"
+],
+0
+],
+[
+"Bir xil hajmdagi temir va yog'och bo'lagining massasi nima uchun har xil?",
+[
+"Ularning zichligi turlicha bo'lgani uchun",
+"Shakli har xil bo'lgani uchun",
+"Rangi har xil bo'lgani uchun",
+"Harorati har xil bo'lgani uchun"
+],
+0
+],
+[
+"Toza suvning zichligi nechaga teng?",
+[
+"$1000\\text{ kg/m}^3$ ($1\\text{ g/sm}^3$)",
+"$500\\text{ kg/m}^3$",
+"$2000\\text{ kg/m}^3$",
+"$100\\text{ kg/m}^3$"
+],
+0
+]
+]
+},
+"12": {
+"title": "Turli shaklga ega bo'lgan jismlarning zichligini aniqlash",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Jism zichligini aniqlash uchun qaysi ikki kattalikni o'lchash kerak?",
+[
+"Massa va hajm",
+"Uzunlik va harorat",
+"Vaqt va tezlik",
+"Yuza va bosim"
+],
+0
+],
+[
+"Noto'g'ri shakldagi qattiq jismning hajmi qanday o'lchanadi?",
+[
+"Menzurkadagi suv sathining ko'tarilishi (siqib chiqarilgan suv hajmi) orqali",
+"Chizg'ich bilan",
+"Tarozi bilan",
+"Termometr bilan"
+],
+0
+],
+[
+"Jismning massasi qaysi asbob yordamida o'lchanadi?",
+[
+"Tarozi",
+"Menzurka",
+"Dinamometr",
+"Sekundomer"
+],
+0
+],
+[
+"Agar jismning massasi $200\\text{ g}$, hajmi $100\\text{ sm}^3$ bo'lsa, uning zichligi qancha?",
+[
+"$2\\text{ g/sm}^3$",
+"$0.5\\text{ g/sm}^3$",
+"$20000\\text{ g/sm}^3$",
+"$100\\text{ g/sm}^3$"
+],
+0
+]
+]
+},
+"13": {
+"title": "Qaynash, bug'lanish va kondensatsiya",
+"kind": "",
+"quiz": [
+[
+"Suyuqlik sirtidan zarralarning gaz holatiga o'tishi nima deyiladi?",
+[
+"Bug'lanish",
+"Kondensatsiya",
+"Muzlash",
+"Erish"
+],
+0
+],
+[
+"Qaynash bug'lanishdan nimasi bilan farq qiladi?",
+[
+"Suyuqlikning butun hajmi bo'ylab va ma'lum bir haroratda sodir bo'lishi bilan",
+"Har qanday haroratda sekin kechishi bilan",
+"Faqat sirtdan sodir bo'lishi bilan",
+"Issiqlik yutilmasligi bilan"
+],
+0
+],
+[
+"Bug'ning sovib yana suyuqlikka aylanish jarayoni nima?",
+[
+"Kondensatsiya",
+"Qaynash",
+"Sublimatsiya",
+"Kristallanish"
+],
+0
+],
+[
+"Bug'lanish tezligi nimaga bog'liq?",
+[
+"Suyuqlik harorati, ochiq sirt yuzasi va shamol (havo harakati)ga",
+"Idishning materialiga",
+"Kun va tun almashishiga",
+"Suyuqlikning rangiga"
+],
+0
+]
+]
+},
+"14": {
+"title": "Sun'iy yomg'ir hosil qilish",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Sun'iy yomg'ir hosil qilish tajribasida issiq suv solingan idish ustiga muz qo'yilganda nima kuzatiladi?",
+[
+"Suv bug'i sovuq yuzaga tegib kondensatsiyalanadi va tomchilar hosil bo'ladi",
+"Suv muzlab qoladi",
+"Hech qanday o'zgarish bo'lmaydi",
+"Bug' yo'qoladi"
+],
+0
+],
+[
+"Tabiatda yomg'ir yog'ishi qaysi ikki jarayonning ketma-ketligi natijasidir?",
+[
+"Bug'lanish va kondensatsiya",
+"Erish va muzlash",
+"Diffuziya va qaynash",
+"Zichlashish va kengayish"
+],
+0
+],
+[
+"Bulutlar nimadan tashkil topgan?",
+[
+"Juda mayda suv tomchilari va muz kristallaridan",
+"Tutundan",
+"Paxtadan",
+"Changdan"
+],
+0
+],
+[
+"Quruq hududlarda sun'iy yomg'ir chaqirish uchun bulutlarga nima sepiladi?",
+[
+"Maxsus reagentlar (kumush yodid yoki quruq muz)",
+"Oddiy qum",
+"Shakar",
+"Yog'"
+],
+0
+]
+]
+},
+"15": {
+"title": "Novvot tayyorlash texnologiyasi",
+"kind": "Loyiha ishi",
+"quiz": [
+[
+"Novvot tayyorlash qanday fizik hodisaga asoslangan?",
+[
+"Kristallanish",
+"Bug'lanish",
+"Muzlash",
+"Diffuziya"
+],
+0
+],
+[
+"Novvot kristallari o'sishi uchun qanday eritma tayyorlanadi?",
+[
+"Qaynoq to'yingan shakar eritmasi (qiyom)",
+"Sovuq tuzli suv",
+"Oddiy iliq suv",
+"Suyultirilgan sharbat"
+],
+0
+],
+[
+"Idish ichiga tortilgan iplarning vazifasi nima?",
+[
+"Kristallar o'sishi uchun markaz (asos) bo'lib xizmat qilish",
+"Eritmani aralashtirish",
+"Haroratni o'lchash",
+"Eritmani sovutish"
+],
+0
+],
+[
+"Kristallanish jarayoni yaxshi kechishi uchun eritma qanday sharoitda saqlanadi?",
+[
+"Tinch holatda va asta-sekin sovutiladi",
+"Doimiy ravishda qattiq chayqatiladi",
+"Muzlatkichga qo'yiladi",
+"Qaynatib turiladi"
+],
+0
+]
+]
+},
+"16": {
+"title": "Tirik organizmlar klassifikatsiyasi",
+"kind": "",
+"quiz": [
+[
+"Tirik organizmlarni guruhlarga ajratib o'rganuvchi fan nima?",
+[
+"Sistematika (taksonomiya)",
+"Ekologiya",
+"Genetika",
+"Anatomiya"
+],
+0
+],
+[
+"Tirik tabiat nechta asosiy dunyoga ajratiladi?",
+[
+"5 ta (Bakteriyalar, Protistalar, Zamburug'lar, O'simliklar, Hayvonlar)",
+"2 ta",
+"3 ta",
+"10 ta"
+],
+0
+],
+[
+"Sistematikadagi eng kichik asosiy birlik nima?",
+[
+"Tur",
+"Oila",
+"Sinf",
+"Dunyo"
+],
+0
+],
+[
+"Organizmlarga ikki nomli (binar) ilmiy nom berishni kim fanga kiritgan?",
+[
+"Karl Linney",
+"Charlz Darvin",
+"Abu Ali ibn Sino",
+"Isaak Nyuton"
+],
+0
+]
+]
+},
+"17": {
+"title": "O'simliklar dunyosi",
+"kind": "",
+"quiz": [
+[
+"O'simliklarning boshqa tirik organizmlardan asosiy farqi nimada?",
+[
+"Fotosintez jarayonida noorganik moddalardan organik modda hosil qilishi",
+"Faol harakatlanishi",
+"Tayyor ozuqa bilan oziqlanishi",
+"Hujayra devori yo'qligi"
+],
+0
+],
+[
+"O'simliklar urug' hosil qilishiga ko'ra qanday ikki katta guruhga bo'linadi?",
+[
+"Sporali va urug'li o'simliklar",
+"Daraxtlar va o'tlar",
+"Yovvoyi va madaniy",
+"Bir yillik va ko'p yillik"
+],
+0
+],
+[
+"Quyidagilardan qaysi biri ochiq urug'li o'simliklarga kiradi?",
+[
+"Archa va qarag'ay",
+"Olma va o'rik",
+"Bug'doy va makkajo'xori",
+"Yo'sin va qirqquloq"
+],
+0
+],
+[
+"Gulli (yopiq urug'li) o'simliklarning asosiy ko'payish organi nima?",
+[
+"Gul (va undan hosil bo'ladigan meva hamda urug')",
+"Ildiz",
+"Barg",
+"Poya"
+],
+0
+]
+]
+},
+"18": {
+"title": "Hayvonot dunyosi",
+"kind": "",
+"quiz": [
+[
+"Hayvonlarning oziqlanish usuli qanday?",
+[
+"Geterotrof (tayyor organik moddalar bilan oziqlanadi)",
+"Avtotrof",
+"Fotosintez qiluvchi",
+"Xemosintez qiluvchi"
+],
+0
+],
+[
+"Hayvonlar dunyosi qaysi belgisiga ko'ra umurtqalilar va umurtqasizlarga bo'linadi?",
+[
+"Ichki o'q skelet — umurtqa pog'onasining bor-yo'qligiga ko'ra",
+"Oyoqlarining soniga ko'ra",
+"Yashash muhitiga ko'ra",
+"O'lchamiga ko'ra"
+],
+0
+],
+[
+"Quyidagi hayvonlardan qaysi biri umurtqalilar tipiga kiradi?",
+[
+"Qushlar, baliqlar, sutemizuvchilar",
+"Hasharotlar va o'rgimchaklar",
+"Chuvalchanglar",
+"Mollyuskalar"
+],
+0
+],
+[
+"Yer yuzida turlar soni bo'yicha eng ko'p tarqalgan hayvonlar sinfi qaysi?",
+[
+"Hasharotlar",
+"Sutemizuvchilar",
+"Qushlar",
+"Sudralib yuruvchilar"
+],
+0
+]
+]
+},
+"19": {
+"title": "O'simliklar sistematikasini o'rganish",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Gerbariy nima?",
+[
+"Quritilgan va tizimlashtirilgan o'simliklar kolleksiyasi",
+"Hayvonlar tulumi",
+"Toshlar to'plami",
+"O'simlik rasmlari kitobi"
+],
+0
+],
+[
+"O'simlikning qaysi belgisiga qarab uning sinfini (bir urug'pallali yoki ikki urug'pallali) aniqlash mumkin?",
+[
+"Barg tomirlanishi va ildiz tizimiga qarab",
+"Bo'yining balandligiga qarab",
+"Yashash joyiga qarab",
+"Bargning yashil rangiga qarab"
+],
+0
+],
+[
+"Yo'sinlar va qirqquloqlar nima yordamida ko'payadi?",
+[
+"Sporalar yordamida",
+"Urug'lar yordamida",
+"Gullar yordamida",
+"Mevalar yordamida"
+],
+0
+],
+[
+"O'simliklar sistematikasida \"Oila\" birligi nimadan tashkil topadi?",
+[
+"O'xshash turkumlardan",
+"Sinflardan",
+"Bo'limlardan",
+"Dunyolardan"
+],
+0
+]
+]
+},
+"20": {
+"title": "Hayvonlar sistematikasini o'rganish",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Hasharotlarning necha juft (nechta) oyog'i bo'ladi?",
+[
+"3 juft (6 ta)",
+"4 juft (8 ta)",
+"5 juft (10 ta)",
+"2 juft (4 ta)"
+],
+0
+],
+[
+"O'rgimchaksimonlar hasharotlardan nimasi bilan farq qiladi?",
+[
+"4 juft (8 ta) oyog'i borligi va mo'ylovlari yo'qligi bilan",
+"Qanotlari borligi bilan",
+"6 ta oyog'i borligi bilan",
+"Suvda yashashi bilan"
+],
+0
+],
+[
+"Baliqlar suvda nima yordamida nafas oladi?",
+[
+"Jabralar yordamida",
+"O'pkalar yordamida",
+"Teri orqali",
+"Suv pufagi orqali"
+],
+0
+],
+[
+"Quruqlikda ham, suvda ham yashashga moslashgan umurtqali hayvonlar sinfi qaysi?",
+[
+"Suvda ham quruqlikda yashovchilar (amfibiyalar, masalan, baqa)",
+"Qushlar",
+"Baliqlar",
+"Hasharotlar"
+],
+0
+]
+]
+},
+"21": {
+"title": "Tirik organizmlarning tuzilishi",
+"kind": "",
+"quiz": [
+[
+"Tirik organizmlarning eng kichik tuzilish va hayotiy birligi nima?",
+[
+"Hujayra",
+"To'qima",
+"Organ",
+"Molekula"
+],
+0
+],
+[
+"Hujayraning barcha hayotiy jarayonlarini boshqaruvchi va irsiy axborotni saqlovchi qismi qaysi?",
+[
+"Yadro",
+"Sitoplazma",
+"Vakuola",
+"Hujayra devori"
+],
+2
+],
+[
+"Bir xil tuzilishga va vazifaga ega bo'lgan hujayralar guruhi nima deb ataladi?",
+[
+"To'qima",
+"Organ",
+"Organizm",
+"Sistema"
+],
+0
+],
+[
+"Bir nechta to'qimalardan tashkil topgan va ma'lum vazifani bajaruvchi tana qismi nima?",
+[
+"Organ (a'zo)",
+"Hujayra",
+"Organoid",
+"Sitoplazma"
+],
+0
+]
+]
+},
+"22": {
+"title": "Tirik organizmlarning oziqlanishi",
+"kind": "",
+"quiz": [
+[
+"O'simliklarda quyosh nuri yordamida suv va karbonat angidriddan organik modda hosil bo'lish jarayoni nima?",
+[
+"Fotosintez",
+"Nafas olish",
+"Bug'lanish",
+"Hazm qilish"
+],
+0
+],
+[
+"Fotosintez jarayonida atmosferaga qaysi gaz ajralib chiqadi?",
+[
+"Kislorod ($O_2$)",
+"Karbonat angidrid ($CO_2$)",
+"Azot",
+"Metan"
+],
+0
+],
+[
+"O'ziga kerakli organik moddalarni mustaqil sintezlay oladigan organizmlar nima deyiladi?",
+[
+"Avtotroflar",
+"Geterotroflar",
+"Parazitlar",
+"Saprofitlar"
+],
+0
+],
+[
+"Hayvonlar va zamburug'lar oziqlanish turiga ko'ra qaysi guruhga kiradi?",
+[
+"Geterotroflar",
+"Avtotroflar",
+"Fotosintetiklar",
+"Xemosintetiklar"
+],
+0
+]
+]
+},
+"23": {
+"title": "Odamning ovqat hazm qilish sistemasi",
+"kind": "",
+"quiz": [
+[
+"Ovqat hazm qilishning asosiy vazifasi nimadan iborat?",
+[
+"Murakkab oziq moddalarni qonga so'riladigan oddiy moddalarga parchalash",
+"Kislorodni o'pkaga yetkazish",
+"Qonni tozalash",
+"Tanani harakatga keltirish"
+],
+0
+],
+[
+"Odamda ovqat hazm qilish qayerdan boshlanadi?",
+[
+"Og'iz bo'shlig'idan",
+"Oshqozondan",
+"Qizilo'ngachdan",
+"Ingichka ichakdan"
+],
+0
+],
+[
+"Oziq moddalarning asosiy qismi parchalanib qonga so'riladigan organ qaysi?",
+[
+"Ingichka ichak",
+"Yo'g'on ichak",
+"Oshqozon",
+"Jig'ildon"
+],
+0
+],
+[
+"Ovqat hazm qilishda muhim rol o'ynaydigan o't suyuqligi qaysi organda ishlab chiqariladi?",
+[
+"Jigarda",
+"Oshqozonda",
+"Buyrakda",
+"Talog'da"
+],
+0
+]
+]
+},
+"24": {
+"title": "Ratsional ovqatlanish kunlik ovqat ratsioni tuzish",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Ratsional ovqatlanish nima?",
+[
+"Organizmning energiya sarfi va ehtiyojiga mos ravishda sifatli va me'yorida ovqatlanish",
+"Faqat meva-sabzavot yeyish",
+"Kuniga bir marta to'yib ovqatlanish",
+"Shakar va yog'li ovqatlarni ko'p yeyish"
+],
+0
+],
+[
+"Odam organizmi uchun asosiy qurilish materiali bo'lib xizmat qiluvchi oziq modda qaysi?",
+[
+"Oqsillar",
+"Uglevodlar",
+"Suv",
+"Vitaminlar"
+],
+0
+],
+[
+"Organizm uchun asosiy tezkor energiya manbai bo'lgan oziq moddalar qaysilar?",
+[
+"Uglevodlar va yog'lar",
+"Mineral tuzlar",
+"Suv",
+"Kletchatka"
+],
+0
+],
+[
+"Kunlik ovqatlanish tartibida nonushta taxminan kunlik kaloriyaning necha foizini tashkil etishi maqsadga muvofiq?",
+[
+"25–30%",
+"5%",
+"70%",
+"90%"
+],
+0
+]
+]
+},
+"25": {
+"title": "Tirik organizmlarning nafas olishi. Ildiz organizmlarining nafas olishi",
+"kind": "",
+"quiz": [
+[
+"Nafas olish jarayonining asosiy biologik ahamiyati nimada?",
+[
+"Organik moddalarni kislorod ishtirokida parchalab, hayotiy energiya ajratib olish",
+"Faqat havo yutish va chiqarish",
+"Organik modda hosil qilish",
+"Suvni bug'latish"
+],
+0
+],
+[
+"O'simlik barglarida gaz almashinuvi asosan qaysi tuzilmalar orqali amalga oshadi?",
+[
+"Barg og'izchalari (ustitsalar)",
+"Ildiz tukchalari",
+"Gullar",
+"Po'stloq"
+],
+0
+],
+[
+"O'simlik ildizlarining yaxshi nafas olishi uchun tuproqqa qanday ishlov beriladi?",
+[
+"Tuproq yumshatiladi (chopiq qilinadi)",
+"Tuproq qattiq shibbalanadi",
+"Ustidan asfalt yotqiziladi",
+"Tuproq quritib qo'yiladi"
+],
+0
+],
+[
+"Odamning nafas olish sistemasida gaz almashinuvi qayerda sodir bo'ladi?",
+[
+"O'pka pufakchalari (alveolalar)da",
+"Burun bo'shlig'ida",
+"Traxeyada",
+"Hiqildoqda"
+],
+0
+]
+]
+},
+"26": {
+"title": "Tirik organizmlarda oziq moddalar transporti",
+"kind": "",
+"quiz": [
+[
+"O'simliklarda ildizdan so'rilgan suv va mineral tuzlarni yuqoriga tashuvchi to'qima qaysi?",
+[
+"Ksilema (yog'ochlik naylari)",
+"Floema (lub naylari)",
+"Po'stloq",
+"O'zak"
+],
+0
+],
+[
+"Barglarda fotosintez natijasida hosil bo'lgan organik moddalar o'simlikning boshqa qismlariga qaysi naylar orqali yetkaziladi?",
+[
+"Floema (lub naylari)",
+"Ksilema",
+"Ildiz qini",
+"Tikanlar"
+],
+0
+],
+[
+"Odam va umurtqali hayvonlarda moddalar transportini qaysi tizim amalga oshiradi?",
+[
+"Qon aylanish sistemasi (yurak va qon tomirlari)",
+"Nafas olish sistemasi",
+"Suyak sistemasi",
+"Nerv sistemasi"
+],
+0
+],
+[
+"Qonni tomirlar bo'ylab harakatga keltiruvchi asosiy markaziy organ qaysi?",
+[
+"Yurak",
+"O'pka",
+"Jigar",
+"Miya"
+],
+0
+]
+]
+},
+"27": {
+"title": "Tirik organizmlarning ayirishi",
+"kind": "",
+"quiz": [
+[
+"Ayirish jarayoni nima uchun zarur?",
+[
+"Organizmdan moddalar almashinuvining zararli va ortiqcha mahsulotlarini chiqarib tashlash uchun",
+"Oziq moddalarni to'plash uchun",
+"Tana haroratini oshirish uchun",
+"Kislorod yutish uchun"
+],
+0
+],
+[
+"Odam organizmida qonni filtrlab, siydik hosil qiluvchi juft organ qaysi?",
+[
+"Buyraklar",
+"O'pkalar",
+"Oshqozon",
+"Yurak"
+],
+0
+],
+[
+"Odam organizmidan ortiqcha suv, tuzlar va issiqlik yana qaysi organ orqali ter ko'rinishida chiqariladi?",
+[
+"Teri (ter bezlari) orqali",
+"Ko'z orqali",
+"Quloq orqali",
+"Tirnoqlar orqali"
+],
+0
+],
+[
+"O'simliklar zararli va keraksiz moddalardan qanday xalos bo'ladi?",
+[
+"Kuzda xazonrezgilik (barg to'kish) va po'stloq tashlash orqali",
+"Buyraklari orqali",
+"Terlash orqali",
+"Harakatlanish orqali"
+],
+0
+]
+]
+},
+"28": {
+"title": "Tirik organizmlarning ta'sirlanishi",
+"kind": "",
+"quiz": [
+[
+"Tirik organizmlarning tashqi va ichki muhit o'zgarishlariga javob qaytarish xususiyati nima deyiladi?",
+[
+"Ta'sirlanish (sezuvchanlik)",
+"Oziqlanish",
+"Ko'payish",
+"Nafas olish"
+],
+0
+],
+[
+"O'simliklarning yorug'lik manbaiga qarab egilishi (fototropizm) nimaning namunasidir?",
+[
+"Ta'sirlanishning",
+"Ayirishning",
+"Qon aylanishining",
+"Hazm qilishning"
+],
+0
+],
+[
+"Odam va hayvonlarda ta'sirlanishga javob reaksiyasini qaysi sistema boshqaradi?",
+[
+"Nerv sistemasi",
+"Hazm qilish sistemasi",
+"Ayirish sistemasi",
+"Tayanch sistemasi"
+],
+0
+],
+[
+"Odamning atrof-muhitdan axborot qabul qiluvchi sezgi organlariga qaysilar kiradi?",
+[
+"Ko'z, quloq, burun, til, teri",
+"Yurak va o'pka",
+"Oshqozon va ichak",
+"Buyrak va jigar"
+],
+0
+]
+]
+},
+"29": {
+"title": "Tirik organizm — yaxlit sistema",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Nima uchun tirik organizm yaxlit sistema hisoblanadi?",
+[
+"Barcha hujayra, to'qima va organlar o'zaro bog'liq bo'lib, bir-birining ishini to'ldiradi",
+"Har bir organ alohida mustaqil yashay oladi",
+"Faqat bitta organ ishlaydi",
+"Tashqi muhit bilan aloqasi yo'q"
+],
+0
+],
+[
+"Jismoniy mashqlar bajarganda nafas olish va yurak urishining tezlashishi nimani ko'rsatadi?",
+[
+"Organlar tizimlarining o'zaro uyg'unlashgan holda ishlashini",
+"Organizm kasal ekanligini",
+"Ovqat hazm qilish to'xtaganini",
+"Kislorod kerak emasligini"
+],
+0
+],
+[
+"O'simlik ildizi shikastlansa, uning barglari nima uchun so'lib qoladi?",
+[
+"Ildiz barglarga suv va mineral moddalar yetkazib bera olmagani uchun",
+"Barglar yorug'lik olmagani uchun",
+"Havo yetishmagani uchun",
+"Ildiz fotosintez qilmagani uchun"
+],
+0
+],
+[
+"Organizmning ichki muhit doimiyligini saqlash qobiliyati nima deb ataladi?",
+[
+"Gomeostaz",
+"Fotosintez",
+"Diffuziya",
+"Mutatsiya"
+],
+0
+]
+]
+},
+"30": {
+"title": "Iqlim",
+"kind": "",
+"quiz": [
+[
+"Ob-havo va iqlim o'rtasidagi asosiy farq nimada?",
+[
+"Ob-havo — qisqa muddatli holat, iqlim — ma'lum hududning ko'p yillik o'rtacha ob-havo rejimi",
+"Ular bir xil tushunchalar",
+"Iqlim bir kunda o'zgaradi, ob-havo o'zgarmaydi",
+"Ob-havo faqat qishda bo'ladi"
+],
+0
+],
+[
+"Yer yuzida asosiy iqlim mintaqalarining shakllanishiga nima sabab bo'ladi?",
+[
+"Yerning sharsimonligi va Quyosh nurlarining tushish burchagi turlichaligi",
+"Oyning harakati",
+"Shamollar yo'nalishi",
+"Shaharlar joylashuvi"
+],
+0
+],
+[
+"Ekvator atrofida qanday iqlim mintaqasi joylashgan?",
+[
+"Ekvatorial (doimiy issiq va sernam)",
+"Arktik (doimiy sovuq)",
+"Mo'tadil",
+"Subarktik"
+],
+0
+],
+[
+"O'zbekiston hududi asosan qaysi iqlim mintaqasida joylashgan?",
+[
+"Mo'tadil va subtropik mintaqalar tutashgan hududda (keskin kontinental)",
+"Ekvatorial mintaqada",
+"Arktik mintaqada",
+"Antarktik mintaqada"
+],
+0
+]
+]
+},
+"31": {
+"title": "Iqlimga ta'sir etuvchi omillar",
+"kind": "",
+"quiz": [
+[
+"Quyidagi omillarning qaysi biri hudud iqlimiga bevosita ta'sir ko'rsatadi?",
+[
+"Geografik kenglik, dengiz sathidan balandlik, okeanlardan uzoq-yaqinlik",
+"Aholining tili",
+"Mamlakat bayrog'i",
+"Yo'llarning uzunligi"
+],
+0
+],
+[
+"Dengiz sathidan balandga ko'tarilgan sari havo harorati qanday o'zgaradi?",
+[
+"Har 1000 metrga ko'tarilganda taxminan $6^\\circ C$ ga pasayadi",
+"Ortib boradi",
+"O'zgarmaydi",
+"Ikki barobar oshadi"
+],
+0
+],
+[
+"Okean va dengizlarga yaqin hududlarning iqlimi qanday bo'ladi?",
+[
+"Yumshoq, nam va harorat farqi kichik (dengiz iqlimi)",
+"Juda quruq va keskin o'zgaruvchan",
+"Doimiy muzlik",
+"Sahro iqlimi"
+],
+0
+],
+[
+"Tog' tizmalari hudud iqlimiga qanday ta'sir ko'rsatadi?",
+[
+"Nam havo massalari va sovuq shamollar yo'lini to'sib, yog'ingarchilik taqsimotini o'zgartiradi",
+"Hech qanday ta'sir ko'rsatmaydi",
+"Faqat haroratni oshiradi",
+"Okean hosil qiladi"
+],
+0
+]
+]
+},
+"32": {
+"title": "Iqlim o'zgarishining yer tabiatiga ta'siri",
+"kind": "",
+"quiz": [
+[
+"Hozirgi davrdagi global isishning asosiy sababi nima?",
+[
+"Inson faoliyati natijasida atmosferada issiqxona gazlari ($CO_2$, metan) ko'payishi",
+"Yerning Quyoshga yaqinlashishi",
+"Vulqonlarning kamayishi",
+"O'rmonlarning ko'payishi"
+],
+0
+],
+[
+"Global iqlim isishi natijasida qutblardagi va tog'lardagi muzliklar bilan nima sodir bo'lmoqda?",
+[
+"Tez sur'atlar bilan erimoqda va Dunyo okeani sathi ko'tarilmoqda",
+"Kengayib bormoqda",
+"O'zgarmay turibdi",
+"Qattiqlashmoqda"
+],
+0
+],
+[
+"Iqlim o'zgarishi O'zbekiston va Markaziy Osiyo tabiatiga qanday xavf tug'dirmoqda?",
+[
+"Suv tanqisligi, qurg'oqchilik va cho'llanishning kuchayishi",
+"Doimiy suv toshqinlari",
+"Abadiy muzliklar hosil bo'lishi",
+"Okean paydo bo'lishi"
+],
+0
+],
+[
+"Iqlim o'zgarishining salbiy oqibatlarini kamaytirish uchun nima qilish kerak?",
+[
+"Yashil hududlarni kengaytirish, qayta tiklanuvchi energiyadan foydalanish va suvni tejash",
+"Ko'proq ko'mir va neft yoqish",
+"O'rmonlarni kesish",
+"Zavodlarni ko'paytirish"
+],
+0
+]
+]
+},
+"33": {
+"title": "Ekosistemalardagi o'zaro munosabatlar",
+"kind": "",
+"quiz": [
+[
+"Ekosistema (ekotizim) nima?",
+[
+"Bir hududda yashovchi tirik organizmlar va ularning yashash muhiti birligi",
+"Faqat o'simliklar guruhi",
+"Hayvonot bog'i",
+"Laboratoriya xonasi"
+],
+0
+],
+[
+"Ekosistemada bir turning boshqa turni tutib yeyishi qanday munosabat deyiladi?",
+[
+"Yirtqichlik",
+"Simbioz",
+"Raqobat",
+"Neytralizm"
+],
+0
+],
+[
+"Ikki xil organizmning bir-biriga foyda keltirib birga yashashi nima deb ataladi?",
+[
+"Simbioz (mutualizm)",
+"Parazitizm",
+"Yirtqichlik",
+"Raqobat"
+],
+0
+],
+[
+"Bir organizmning boshqa tirik organizm hisobiga yashab, unga zarar yetkazishi nima?",
+[
+"Parazitizm",
+"Simbioz",
+"Fotosintez",
+"Produsentlik"
+],
+0
+]
+]
+},
+"34": {
+"title": "Ekosistemalarda energiya oqimi",
+"kind": "",
+"quiz": [
+[
+"Ekosistemalarda energiyaning asosiy birlamchi manbai nima?",
+[
+"Quyosh nuri",
+"Shamol",
+"Tuproq",
+"Suv"
+],
+0
+],
+[
+"Oziq zanjirida birinchi bo'g'inni har doim qaysi organizmlar egallaydi?",
+[
+"Produsentlar (yashil o'simliklar)",
+"Yirtqich hayvonlar",
+"Zamburug'lar",
+"O'txo'r hayvonlar"
+],
+0
+],
+[
+"Nobud bo'lgan organizmlar qoldiqlarini parchalab, mineral moddalarga aylantiruvchi bakteriya va zamburug'lar nima deyiladi?",
+[
+"Redusentlar",
+"Produsentlar",
+"Konsumentlar",
+"Yirtqichlar"
+],
+0
+],
+[
+"Oziq zanjirida bir bo'g'indan ikkinchisiga o'tganda energiyaning taxminan necha foizi o'zlashtiriladi (10% qoidasi)?",
+[
+"Taxminan 10%",
+"100%",
+"90%",
+"50%"
+],
+0
+]
+]
+},
+"35": {
+"title": "Toza ichimlik suvni olish",
+"kind": "Loyiha ishi",
+"quiz": [
+[
+"Tabiatdagi loyqa suvni tozalashning eng birinchi mexanik bosqichi nima?",
+[
+"Tindirilishi va filtrlash",
+"Shakar qo'shish",
+"Muzlatish",
+"Bo'yash"
+],
+0
+],
+[
+"Qo'lbola suv filtrida yirik zarralar va loyqani ushlab qolish uchun qanday qatlamlar ishlatiladi?",
+[
+"Shag'al, toza qum va paxta (mato)",
+"Tuproq va loy",
+"Tuz va un",
+"Qog'oz bo'laklari"
+],
+0
+],
+[
+"Filtr tarkibidagi faollashtirilgan ko'mirning asosiy vazifasi nima?",
+[
+"Suvdagi zararli kimyoviy moddalar va noxush hidlarni o'ziga shimib olish (adsorbsiya)",
+"Suvni isitish",
+"Suvga rang berish",
+"Suvni muzlatish"
+],
+0
+],
+[
+"Filtrlangan suvni ichishga yaroqli qilish (mikroblardan tozalash) uchun oxirida nima qilish tavsiya etiladi?",
+[
+"Qaynatish",
+"Qorong'ida saqlash",
+"Shakar solish",
+"Sovuq suv qo'shish"
+],
+0
+]
+]
+},
+"36": {
+"title": "Quyosh sistemasi",
+"kind": "",
+"quiz": [
+[
+"Quyosh sistemasining markazida qaysi osmon jismi joylashgan?",
+[
+"Quyosh",
+"Yer",
+"Oy",
+"Yupiter"
+],
+0
+],
+[
+"Quyosh sistemasida nechta sayyora Quyosh atrofida aylanadi?",
+[
+"8 ta",
+"7 ta",
+"9 ta",
+"12 ta"
+],
+0
+],
+[
+"Yer guruhi sayyoralariga qaysilar kiradi?",
+[
+"Merkuriy, Venera, Yer, Mars",
+"Yupiter, Saturn, Uran, Neptun",
+"Pluton va Serera",
+"Oy va Quyosh"
+],
+0
+],
+[
+"Gigant (gazli) sayyoralar guruhiga qaysilar kiradi?",
+[
+"Yupiter, Saturn, Uran, Neptun",
+"Merkuriy va Venera",
+"Yer va Mars",
+"Barcha sayyoralar"
+],
+0
+]
+]
+},
+"37": {
+"title": "Yulduzlar",
+"kind": "",
+"quiz": [
+[
+"Yulduzlar qanday osmon jismlari?",
+[
+"O'zidan ulkan miqdorda yorug'lik va issiqlik tarqatuvchi qizigan gaz sharlari",
+"Sovuq tosh jismlar",
+"Quyosh nurini qaytaruvchi sayyoralar",
+"Muz bo'laklari"
+],
+0
+],
+[
+"Yerga eng yaqin bo'lgan yulduz qaysi?",
+[
+"Quyosh",
+"Qutb yulduzi",
+"Sirius",
+"Vega"
+],
+0
+],
+[
+"Yulduzlarning rangi nimaga bog'liq?",
+[
+"Ularning sirt haroratiga (eng issiqlari zangori-oq, nisbatan sovuqlari qizil)",
+"Yerdan uzoqligiga",
+"Shakliga",
+"Aylanish tezligiga"
+],
+0
+],
+[
+"Osmonda ma'lum shakllarni hosil qiluvchi yulduzlar guruhi nima deb ataladi?",
+[
+"Yulduz turkumlari",
+"Sayyoralar",
+"Kometalar",
+"Asteroidlar"
+],
+0
+]
+]
+},
+"38": {
+"title": "Qutb yulduziga qarab mo'ljal olish",
+"kind": "",
+"quiz": [
+[
+"Qutb yulduzi qaysi yulduz turkumida joylashgan?",
+[
+"Kichik Ayiq",
+"Katta Ayiq",
+"Orion",
+"Arslon"
+],
+0
+],
+[
+"Tunda Qutb yulduziga yuzlanib turgan odamning old tomoni ufqning qaysi tomonini ko'rsatadi?",
+[
+"Shimolni",
+"Janubni",
+"Sharqni",
+"G'arbni"
+],
+0
+],
+[
+"Agar Qutb yulduzi oldimizda bo'lsa, o'ng qo'limiz qaysi tomonni ko'rsatadi?",
+[
+"Sharqni",
+"G'arbni",
+"Janubni",
+"Shimolni"
+],
+0
+],
+[
+"Qutb yulduzini osmondan oson topish uchun qaysi mashhur yulduz turkumidan foydalaniladi?",
+[
+"Katta Ayiq (cho'mich shaklidagi yetti yulduz)",
+"Chayon",
+"Tarozi",
+"Qisqichbaqa"
+],
+0
+]
+]
+},
+"39": {
+"title": "Oy — Yerning tabiiy yo'ldoshi",
+"kind": "",
+"quiz": [
+[
+"Oy qanday osmon jismi?",
+[
+"Yerning yagona tabiiy yo'ldoshi",
+"Yulduz",
+"Sayyora",
+"Kometa"
+],
+0
+],
+[
+"Oy yuzasida nima uchun atmosfera (havo) va suyuq suv yo'q?",
+[
+"Oyning massasi va tortishish kuchi kichik bo'lgani uchun",
+"Quyoshga juda yaqinligi uchun",
+"Juda tez aylangani uchun",
+"Muzlab qolgani uchun"
+],
+0
+],
+[
+"Oy yuzasidagi chuqurliklar (kraterlar) qanday hosil bo'lgan?",
+[
+"Meteoritlarning kelib urilishi natijasida",
+"Daryolar oqishi natijasida",
+"Shamol esishi natijasida",
+"Odamlar qazishi natijasida"
+],
+0
+],
+[
+"Oyning bir tomoni doimo Yerga qarab turishining sababi nima?",
+[
+"Oyning o'z o'qi atrofida aylanish davri Yer atrofida aylanish davriga tengligi",
+"Oy o'z o'qi atrofida umuman aylanmasligi",
+"Oy yopishib qolgani",
+"Quyosh tortib turgani"
+],
+0
+]
+]
+},
+"40": {
+"title": "Oy holatini kuzatish",
+"kind": "Loyiha ishi",
+"quiz": [
+[
+"Oy fazalari (ko'rinishining o'zgarishi) nimaga bog'liq?",
+[
+"Oyning Yer va Quyoshga nisbatan egallagan vaziyatiga",
+"Oy shaklining haqiqatdan o'zgarishiga",
+"Bulutlar to'sib qolishiga",
+"Yerning o'z o'qi atrofida aylanishiga"
+],
+0
+],
+[
+"Oyning Yerga qaragan tomoni to'liq yoritilgan faza nima deb ataladi?",
+[
+"To'linoy",
+"Yangi oy",
+"Birinchi chorak",
+"Oxirgi chorak"
+],
+0
+],
+[
+"Oy Yer va Quyosh orasiga kirib qolganda, Oyning qorong'i tomoni Yerga qaraydi. Bu qaysi faza?",
+[
+"Yangi oy",
+"To'linoy",
+"Yarim oy",
+"Oy tutilishi"
+],
+0
+],
+[
+"Oyning bir yangi oydan keyingi yangi oygacha bo'lgan to'liq fazalar davri necha kun davom etadi?",
+[
+"Taxminan 29.5 kun",
+"7 kun",
+"14 kun",
+"365 kun"
+],
+0
+]
+]
+},
+"41": {
+"title": "Geografik xaritalar",
+"kind": "",
+"quiz": [
+[
+"Geografik xarita nima?",
+[
+"Yer yuzasining yoki uning bir qismining shartli belgilar yordamida tekislikda kichraytirilgan tasviri",
+"Yerning kichraytirilgan sharsimon modeli",
+"Oddiy fotosurat",
+"Ob-havo ma'lumoti"
+],
+0
+],
+[
+"Xaritadagi shartli belgilarning izohi berilgan qism nima deyiladi?",
+[
+"Xarita legendasi",
+"Masshtab",
+"Gradus to'ri",
+"Ramka"
+],
+0
+],
+[
+"Mazmuniga ko'ra xaritalar qanday asosiy turlarga bo'linadi?",
+[
+"Umumgeografik (tabiiy) va mavzuli (siyosiy, iqlim va b.) xaritalar",
+"Katta va kichik",
+"Rangli va oq-qora",
+"Eski va yangi"
+],
+0
+],
+[
+"Xaritaning globusdan asosiy afzalligi nimada?",
+[
+"Foydalanishga qulayligi, ixchamligi va alohida hududlarni batafsil tasvirlash imkoniyati",
+"Yer shaklini buzmasdan ko'rsatishi",
+"Dumaloq ekanligi",
+"Masshtabi yo'qligi"
+],
+0
+]
+]
+},
+"42": {
+"title": "Masshtab",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Masshtab nimani ko'rsatadi?",
+[
+"Xaritadagi chiziqlar yer yuzidagi haqiqiy masofadan necha marta kichraytirilganini",
+"Joyning balandligini",
+"Havo haroratini",
+"Aholi sonini"
+],
+0
+],
+[
+"Masshtab necha xil ko'rinishda yoziladi?",
+[
+"3 xil: sonli, nomli va chiziqli",
+"1 xil: faqat sonli",
+"2 xil: katta va kichik",
+"4 xil"
+],
+0
+],
+[
+"$1:50\\,000$ sonli masshtabni nomli masshtabga aylantiring.",
+[
+"$1\\text{ sm}$ da $500\\text{ m}$",
+"$1\\text{ sm}$ da $50\\text{ km}$",
+"$1\\text{ sm}$ da $5\\text{ km}$",
+"$1\\text{ sm}$ da $50\\text{ m}$"
+],
+0
+],
+[
+"Agar xaritada ikki shahar orasidagi masofa $4\\text{ sm}$ bo'lib, masshtab $1\\text{ sm}$ da $10\\text{ km}$ bo'lsa, haqiqiy masofa qancha?",
+[
+"$40\\text{ km}$",
+"$4\\text{ km}$",
+"$14\\text{ km}$",
+"$2.5\\text{ km}$"
+],
+0
+]
+]
+},
+"43": {
+"title": "Geografik koordinatalar",
+"kind": "",
+"quiz": [
+[
+"Geografik koordinatalar nimani tashkil qiladi?",
+[
+"Geografik kenglik va geografik uzunlikni",
+"Balandlik va chuqurlikni",
+"Masshtab va shartli belgilarni",
+"Shimol va janubni"
+],
+0
+],
+[
+"Ekvator chizig'i nechanchi gradus parallel hisoblanadi?",
+[
+"$0^\\circ$ kenglik",
+"$90^\\circ$ kenglik",
+"$180^\\circ$ uzunlik",
+"$45^\\circ$ kenglik"
+],
+0
+],
+[
+"Boshlang'ich meridian (Grinvich) nechanchi gradus uzunlikdan o'tadi?",
+[
+"$0^\\circ$ uzunlik",
+"$90^\\circ$ uzunlik",
+"$180^\\circ$ uzunlik",
+"$60^\\circ$ uzunlik"
+],
+0
+],
+[
+"O'zbekiston Respublikasi qaysi yarimsharlarda joylashgan?",
+[
+"Shimoliy va Sharqiy yarimsharlarda",
+"Janubiy va G'arbiy yarimsharlarda",
+"Shimoliy va G'arbiy yarimsharlarda",
+"Janubiy va Sharqiy yarimsharlarda"
+],
+0
+]
+]
+},
+"44": {
+"title": "Joy balandligini o'lchash",
+"kind": "",
+"quiz": [
+[
+"Mutlaq balandlik qayerdan boshlab o'lchanadi?",
+[
+"Dunyo okeani (dengiz) sathidan",
+"Tog' etagidan",
+"Daryo tubidan",
+"Eng yaqin tepalikdan"
+],
+0
+],
+[
+"Yer yuzasidagi bir nuqtaning ikkinchi nuqtadan necha metr baland yoki past ekanligi nima deyiladi?",
+[
+"Nisbiy balandlik",
+"Mutlaq balandlik",
+"Chuqurlik",
+"Kenglik"
+],
+0
+],
+[
+"Joyning nisbiy balandligini o'lchaydigan oddiy asbob nima deb ataladi?",
+[
+"Nivelir",
+"Barometr",
+"Kompas",
+"Termometr"
+],
+0
+],
+[
+"Tabiiy xaritalarda pasttekisliklar (0–200 m) odatda qaysi rang bilan tasvirlanadi?",
+[
+"Yashil",
+"Jigarrang",
+"Ko'k",
+"Qizil"
+],
+0
+]
+]
+},
+"45": {
+"title": "Relyefning xaritalarda gorizontallar bilan tasvirlanishi",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Gorizontallar (izogipslar) nima?",
+[
+"Xaritada bir xil mutlaq balandlikka ega nuqtalarni tutashtiruvchi egri chiziqlar",
+"Meridian chiziqlari",
+"Daryo o'zanlari",
+"Davlat chegaralari"
+],
+0
+],
+[
+"Gorizontallar bir-biriga qanchalik yaqin chizilgan bo'lsa, yonbag'ir qanday bo'ladi?",
+[
+"Shunchalik tik (tikka) bo'ladi",
+"Shunchalik yotiq (tekis) bo'ladi",
+"Chuqur bo'ladi",
+"Suv bilan qoplangan bo'ladi"
+],
+0
+],
+[
+"Gorizontal chiziqlarga perpendikulyar chizilgan kichik chiziqcha — bergshtrix nimani ko'rsatadi?",
+[
+"Yonbag'irning qaysi tomonga pasayib borishini",
+"Shimol tomonni",
+"Shamol yo'nalishini",
+"Masofani"
+],
+0
+],
+[
+"Agar bergshtrixlar berk gorizontal chiziqning tashqi tomoniga qaratilgan bo'lsa, bu qanday relyef shakli?",
+[
+"Tepalik (tog')",
+"Botqoqlik (chuqurlik)",
+"Tekislik",
+"Daryo"
+],
+0
+]
+]
+},
+"46": {
+"title": "Litosfera plitalari",
+"kind": "",
+"quiz": [
+[
+"Litosfera nima?",
+[
+"Yer po'sti va yuqori mantiyaning qattiq qismini o'z ichiga olgan Yerning tosh qobig'i",
+"Yerning suv qobig'i",
+"Havo qobig'i",
+"Tirik organizmlar qobig'i"
+],
+0
+],
+[
+"Litosfera yaxlitmi yoki bo'laklarga bo'linganmi?",
+[
+"Yirik va mayda litosfera plitalariga bo'lingan",
+"Mutlaqo yaxlit",
+"Ikki yarimsharga bo'lingan",
+"Suyuq holatda"
+],
+0
+],
+[
+"Litosfera plitalari nima ustida sekin-asta harakatlanadi?",
+[
+"Mantiyaning yumshoq, plastik qatlami (astenosfera) ustida",
+"Okean suvi ustida",
+"Havo qatlami ustida",
+"Muz ustida"
+],
+0
+],
+[
+"Litosfera plitalari to'qnashgan hududlarda nimalar hosil bo'ladi?",
+[
+"Baland tog' tizmalari va kuchli zilzilalar",
+"Cho'llar",
+"Ko'llar",
+"Muzliklar"
+],
+0
+]
+]
+},
+"47": {
+"title": "Vulqon maketini yasash",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Yer mantiyasidan yer yuzasiga otilib chiqadigan olovli suyuq massa nima deyiladi?",
+[
+"Lava (yer ostida magma)",
+"Loy",
+"Qaynoq suv",
+"Bug'"
+],
+0
+],
+[
+"Vulqon cho'qqisidagi voronkasimon chuqurlik nima deb ataladi?",
+[
+"Krater",
+"Jerlo (bo'g'iz)",
+"Geyzer",
+"G'or"
+],
+0
+],
+[
+"Vulqon maketi tajribasida \"lava\" otilishini hosil qilish uchun qaysi ikki modda aralashtiriladi?",
+[
+"Iste'mol sodasi va sirka kislotasi",
+"Tuz va shakar",
+"Qum va suv",
+"Un va yog'"
+],
+0
+],
+[
+"Vaqti-vaqti bilan issiq suv va bug' otib turuvchi buloqlar nima deyiladi?",
+[
+"Geyzerlar",
+"Sharsharalar",
+"Soylar",
+"Ko'llar"
+],
+0
+]
+]
+},
+"48": {
+"title": "Gidrosfera va uning qismlari",
+"kind": "",
+"quiz": [
+[
+"Gidrosfera nima?",
+[
+"Yerning barcha suvlarini o'z ichiga oluvchi suv qobig'i",
+"Tosh qobig'i",
+"Gaz qobig'i",
+"Tuproq qatlami"
+],
+0
+],
+[
+"Gidrosferaning eng katta qismini nima tashkil etadi?",
+[
+"Dunyo okeani (okean va dengizlar — 97%)",
+"Daryolar",
+"Ko'llar",
+"Yer osti suvlari"
+],
+0
+],
+[
+"Chuchuk suv zaxiralarining asosiy qismi qayerda to'plangan?",
+[
+"Muzliklarda (Antarktida, Grenlandiya va tog' muzliklari)",
+"Daryolarda",
+"Botqoqliklarda",
+"Atmosferada"
+],
+0
+],
+[
+"Suvning okeandan atmosferaga, undan quruqlikka va yana okeanga qaytish jarayoni nima deyiladi?",
+[
+"Tabiatda suvning katta aylanishi",
+"Bug'lanish",
+"Daryo oqimi",
+"Suv toshqini"
+],
+0
+]
+]
+},
+"49": {
+"title": "Atmosfera tuzilishi",
+"kind": "",
+"quiz": [
+[
+"Atmosfera nima?",
+[
+"Yerni o'rab turgan havo qobig'i",
+"Suv qobig'i",
+"Qattiq qobiq",
+"Magnit maydon"
+],
+0
+],
+[
+"Atmosfera havosining asosiy qismini qaysi ikki gaz tashkil etadi?",
+[
+"Azot ($78\\%$) va Kislorod ($21\\%$)",
+"Kislorod va Vodorod",
+"Karbonat angidrid va Azot",
+"Geliy va Argon"
+],
+0
+],
+[
+"Atmosferaning eng quyi, bulutlar hosil bo'ladigan va ob-havo o'zgaradigan qatlami qaysi?",
+[
+"Troposfera",
+"Stratosfera",
+"Mezosfera",
+"Ekzosfera"
+],
+0
+],
+[
+"Quyoshning zararli ultrabinafsha nurlarini tutib qoluvchi ozon qatlami qayerda joylashgan?",
+[
+"Stratosferada",
+"Troposferada",
+"Litosferada",
+"Gidrosferada"
+],
+0
+]
+]
+},
+"50": {
+"title": "Havo bosimi",
+"kind": "",
+"quiz": [
+[
+"Atmosfera bosimi nima?",
+[
+"Havoning Yer yuzasiga va undagi barcha jismlarga ko'rsatadigan bosim kuchi",
+"Shamol tezligi",
+"Havo harorati",
+"Suv bosimi"
+],
+0
+],
+[
+"Havo bosimini o'lchaydigan asbob qaysi?",
+[
+"Barometr",
+"Termometr",
+"Kompас",
+"Gigrometr"
+],
+0
+],
+[
+"Dengiz sathida normal atmosfera bosimi necha millimetr simob ustuniga teng?",
+[
+"$760\\text{ mm sim. ust.}$",
+"$700\\text{ mm sim. ust.}$",
+"$800\\text{ mm sim. ust.}$",
+"$600\\text{ mm sim. ust.}$"
+],
+0
+],
+[
+"Baland tog' cho'qqisiga chiqqanda havo bosimi qanday o'zgaradi?",
+[
+"Pasayadi (chunki havo qatlami yupqalashadi)",
+"Ortadi",
+"O'zgarmaydi",
+"Ikki barobar ko'payadi"
+],
+0
+]
+]
+},
+"51": {
+"title": "Havo harorati",
+"kind": "",
+"quiz": [
+[
+"Atmosfera havosi asosan nimadan isiydi?",
+[
+"Quyosh nurlaridan isigan Yer yuzasidan",
+"To'g'ridan-to'g'ri Quyosh nurlaridan",
+"Yulduzlardan",
+"Oydan"
+],
+0
+],
+[
+"Havo haroratini o'lchaydigan asbob nima?",
+[
+"Termometr",
+"Barometr",
+"Flyuger",
+"Nivelir"
+],
+0
+],
+[
+"Sutka davomida eng past havo harorati odatda qachon kuzatiladi?",
+[
+"Quyosh chiqishidan oldin (tongda)",
+"Yarim tunda",
+"Peshinda",
+"Kechqurun"
+],
+0
+],
+[
+"Eng yuqori havo harorati odatda soat nechada kuzatiladi?",
+[
+"Soat 14:00–15:00 atrofida",
+"Soat 12:00 da",
+"Soat 18:00 da",
+"Soat 10:00 da"
+],
+0
+]
+]
+},
+"52": {
+"title": "Havo haroratining sutkalik va yillik amplitudasini aniqlash",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Haroratning sutkalik amplitudasi nima?",
+[
+"Sutka davomidagi eng yuqori va eng past havo harorati o'rtasidagi farq",
+"Kunlik haroratlar yig'indisi",
+"O'rtacha harorat",
+"Eng sovuq harorat"
+],
+0
+],
+[
+"Agar kunduzi harorat $+28^\\circ C$, tunda $+12^\\circ C$ bo'lsa, sutkalik amplituda necha gradusga teng?",
+[
+"$16^\\circ C$",
+"$40^\\circ C$",
+"$20^\\circ C$",
+"$14^\\circ C$"
+],
+0
+],
+[
+"Haroratning yillik amplitudasi qanday topiladi?",
+[
+"Eng issiq oyning o'rtacha haroratidan eng sovuq oyning o'rtacha haroratini ayirish orqali",
+"12 oy haroratini qo'shish orqali",
+"Yanvar haroratini 12 ga bo'lish orqali",
+"Iyul haroratiga 10 qo'shish orqali"
+],
+0
+],
+[
+"Qaysi hududlarda haroratning yillik amplitudasi eng katta bo'ladi?",
+[
+"Okeanlardan uzoq bo'lgan keskin kontinental hududlarda",
+"Ekvator bo'yida",
+"Okean orollarida",
+"Dengiz sohillarida"
+],
+0
+]
+]
+},
+"53": {
+"title": "Biosfera",
+"kind": "",
+"quiz": [
+[
+"Biosfera qaysi qobiqlar bilan tutashadi va ularni qamrab oladi?",
+[
+"Atmosferaning quyi qismi, gidrosfera va litosferaning yuqori qismi",
+"Faqat yer yadrosi",
+"Faqat stratosfera",
+"Faqat okean tubi"
+],
+0
+],
+[
+"Biosfera haqidagi ta'limotni rivojlantirgan mashhur olim kim?",
+[
+"V.I. Vernadskiy",
+"I. Nyuton",
+"G. Galiley",
+"D. Mendeleyev"
+],
+0
+],
+[
+"Tirik organizmlar biosferada qanday muhim rol o'ynaydi?",
+[
+"Havo tarkibini (kislorod va $CO_2$) boshqaradi, tuproq va tog' jinslarini hosil qiladi",
+"Hech qanday rol o'ynamaydi",
+"Faqat suvni kamaytiradi",
+"Zilzilalarni keltirib chiqaradi"
+],
+0
+],
+[
+"Tuproq biosferaning qanday qismi hisoblanadi?",
+[
+"Tirik va jonsiz tabiatning o'zaro ta'siridan hosil bo'lgan unumdor ustki qatlam",
+"Oddiy qum",
+"Qattiq granit toshi",
+"Suv qatlami"
+],
+0
+]
+]
+},
+"54": {
+"title": "O'zbekiston dunyo xaritasida",
+"kind": "",
+"quiz": [
+[
+"O'zbekiston Respublikasi qaysi materikda joylashgan?",
+[
+"Yevrosiyo materigining markaziy qismida (Markaziy Osiyo)",
+"Afrika materigida",
+"Shimoliy Amerikada",
+"Avstraliyada"
+],
+0
+],
+[
+"O'zbekistonning Dunyo okeaniga chiqish holati qanday?",
+[
+"Dunyo okeaniga bevosita chiqish yo'liga ega emas",
+"Tinch okeani sohilida joylashgan",
+"Hind okeani bilan chegaradosh",
+"Atlantika okeaniga chiqadi"
+],
+0
+],
+[
+"O'zbekiston hududining maydoni taxminan qanchaga teng?",
+[
+"$448.9\\text{ ming km}^2$",
+"$100\\text{ ming km}^2$",
+"$1\\text{ million km}^2$",
+"$50\\text{ ming km}^2$"
+],
+0
+],
+[
+"O'zbekistonning g'arbidan sharqigacha bo'lgan masofa taxminan necha kilometr?",
+[
+"$1425\\text{ km}$",
+"$500\\text{ km}$",
+"$3000\\text{ km}$",
+"$200\\text{ km}$"
+],
+0
+]
+]
+},
+"55": {
+"title": "O'zbekistonning ma'muriy-hududiy bo'linishi va chegaradosh davlatlari mozaikasini yasash",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"O'zbekiston Respublikasi nechta davlat bilan chegaradosh?",
+[
+"5 ta",
+"4 ta",
+"6 ta",
+"3 ta"
+],
+0
+],
+[
+"O'zbekiston shimolda va shimoli-g'arbda qaysi davlat bilan chegaradosh?",
+[
+"Qozog'iston",
+"Turkmaniston",
+"Tojikiston",
+"Afg'oniston"
+],
+0
+],
+[
+"O'zbekiston tarkibiga nechta viloyat kiradi?",
+[
+"12 ta viloyat (shuningdek, Qoraqalpog'iston Respublikasi va Toshkent shahri)",
+"10 ta viloyat",
+"14 ta viloyat",
+"8 ta viloyat"
+],
+0
+],
+[
+"O'zbekistonning maydoni jihatidan eng katta ma'muriy hududi qaysi?",
+[
+"Qoraqalpog'iston Respublikasi (viloyatlar ichida Navoiy viloyati)",
+"Andijon viloyati",
+"Sirdaryo viloyati",
+"Xorazm viloyati"
+],
+0
+]
+]
+},
+"56": {
+"title": "Mamlakatimizdagi mashhur tabiiy obyektlar",
+"kind": "",
+"quiz": [
+[
+"O'zbekistonning eng yirik daryolari qaysilar?",
+[
+"Amudaryo va Sirdaryo",
+"Zarafshon va Qashqadaryo",
+"Chirchiq va Ohangaron",
+"Surxondaryo va Sherobod"
+],
+0
+],
+[
+"O'zbekiston hududining katta qismini egallagan mashhur cho'l qaysi?",
+[
+"Qizilqum cho'li",
+"Sahroi Kabir",
+"Gobi cho'li",
+"Atakama"
+],
+0
+],
+[
+"O'zbekistondagi mashhur tog' tizmalarini ko'rsating.",
+[
+"Tyanshan va Hisor-Oloy tog' tizmalari",
+"Alp va Karpat",
+"And va Kordilyera",
+"Himolay"
+],
+0
+],
+[
+"O'zbekistondagi mashhur tabiiy ko'llardan birini belgilang.",
+[
+"Aydarko'l (shuningdek, Sudochye)",
+"Baykal",
+"Viktoriya",
+"Kaspiy"
+],
+0
+]
+]
+},
+"57": {
+"title": "Vatanimizning muhofaza etiladigan tabiiy obyektlari",
+"kind": "",
+"quiz": [
+[
+"Noyob tabiat majmualari, o'simlik va hayvonlarni saqlab qolish uchun tashkil etilgan alohida muhofaza etiladigan hudud nima?",
+[
+"Davlat qo'riqxonasi",
+"Sanoat zonasi",
+"Aholi punkti",
+"Ekin maydoni"
+],
+0
+],
+[
+"O'zbekistondagi eng qadimiy qo'riqxonalardan biri bo'lib, Toshkent viloyatida joylashgan qo'riqxona qaysi?",
+[
+"Chotqol davlat biosfera qo'riqxonasi",
+"Baday-to'qay",
+"Qizilqum",
+"Surxon"
+],
+0
+],
+[
+"Noyob va yo'qolib ketish xavfi ostidagi o'simlik va hayvon turlari kiritilgan rasmiy hujjat nima deb ataladi?",
+[
+"Qizil kitob",
+"Yashil kitob",
+"Geografik atlas",
+"Konstitutsiya"
+],
+0
+],
+[
+"Buxoro bug'usi (xongul) asosan qaysi qo'riqxonada muhofaza qilinadi?",
+[
+"Qizilqum va Baday-to'qay (Quyi Amudaryo biosfera rezervati)",
+"Zomin",
+"Hisor",
+"Nurota"
+],
+0
+]
+]
+},
+"58": {
+"title": "O'zbekiston iqlimining o'ziga xos jihatlari",
+"kind": "",
+"quiz": [
+[
+"O'zbekiston iqlimining asosiy xususiyati qanday?",
+[
+"Keskin kontinental, quyoshli kunlar ko'p, yog'ingarchilik kam",
+"Doimiy yomg'irli va salqin",
+"Nam dengiz iqlimi",
+"Arktik sovuq"
+],
+0
+],
+[
+"O'zbekistonda yog'ingarchilik asosan yilning qaysi fasllarida ko'proq kuzatiladi?",
+[
+"Qish va bahor oylarida",
+"Faqat yozda",
+"Kuz boshida",
+"Barcha faslda bir xil"
+],
+0
+],
+[
+"O'zbekistonning qaysi hududida yog'ingarchilik eng ko'p yog'adi?",
+[
+"Tog'li va tog'oldi hududlarda (G'arbiy Tyanshan va Hisor yonbag'irlarida)",
+"Qizilqum cho'lida",
+"Ustyurt platosida",
+"Orolbo'yida"
+],
+0
+],
+[
+"Yoz oylarida O'zbekiston hududiga janubdan kirib keladigan issiq va quruq shamol nima deb ataladi?",
+[
+"Garmsel",
+"Briz",
+"Musson",
+"Passat"
+],
+0
+]
+]
+},
+"59": {
+"title": "Harakat turlari",
+"kind": "",
+"quiz": [
+[
+"Mexanik harakat nima?",
+[
+"Jismning vaqt o'tishi bilan boshqa jismlarga nisbatan fazodagi vaziyatining o'zgarishi",
+"Jismning qizishi",
+"Jismning erishi",
+"Jismning elektrlanishi"
+],
+0
+],
+[
+"Harakatlanayotgan jismning fazoda chizgan izi nima deyiladi?",
+[
+"Trayektoriya",
+"Tezlik",
+"Vaqt",
+"Kuch"
+],
+0
+],
+[
+"Trayektoriyasining shakliga ko'ra harakat qanday ikki turga bo'linadi?",
+[
+"To'g'ri chiziqli va egri chiziqli harakat",
+"Tez va sekin",
+"Yuqoriga va pastga",
+"Katta va kichik"
+],
+0
+],
+[
+"Jism teng vaqt oraliqlarida bir xil masofani bosib o'tsa, bunday harakat nima deyiladi?",
+[
+"Tekis harakat",
+"Notekis harakat",
+"Tebranma harakat",
+"Aylanma harakat"
+],
+0
+]
+]
+},
+"60": {
+"title": "Kuch",
+"kind": "",
+"quiz": [
+[
+"Jismlarning tezligini o'zgartiruvchi yoki ularni deformatsiyalaydigan fizik kattalik nima?",
+[
+"Kuch ($F$)",
+"Massa ($m$)",
+"Zichlik ($\\rho$)",
+"Hajm ($V$)"
+],
+0
+],
+[
+"Kuchning SI tizimidagi o'lchov birligi nima?",
+[
+"Nyuton ($N$)",
+"Kilogramm ($kg$)",
+"Metr ($m$)",
+"Sekund ($s$)"
+],
+0
+],
+[
+"Kuchni o'lchaydigan asbob qaysi?",
+[
+"Dinamometr",
+"Tarozi",
+"Barometr",
+"Spidometr"
+],
+0
+],
+[
+"Jismning harakatiga qarshilik ko'rsatuvchi va sirtlar orasida yuzaga keladigan kuch nima?",
+[
+"Ishqalanish kuchi",
+"Og'irlik kuchi",
+"Tortishish kuchi",
+"Arximed kuchi"
+],
+0
+]
+]
+},
+"61": {
+"title": "Oddiy mexanizmlar",
+"kind": "",
+"quiz": [
+[
+"Oddiy mexanizmlarning asosiy vazifasi nimadan iborat?",
+[
+"Kuchdan yutish yoki kuch yo'nalishini o'zgartirib ishni yengillashtirish",
+"Energiya ishlab chiqarish",
+"Issiqlik hosil qilish",
+"Vaqtdan yutish"
+],
+0
+],
+[
+"Tayanch nuqtasi atrofida aylana oladigan qattiq jism (sterjen) nima deb ataladi?",
+[
+"Richag (ling)",
+"Blok",
+"Qiya tekislik",
+"Pona"
+],
+0
+],
+[
+"Kundalik hayotda richag prinsipida ishlaydigan asbobga misol keltiring.",
+[
+"Qaychi, ombur, belkurak, arracha",
+"Termometr",
+"Kompas",
+"Lampochka"
+],
+0
+],
+[
+"Qo'zg'almas blokdan foydalanish nimaga imkon beradi?",
+[
+"Kuchdan yutuq bermaydi, lekin kuch yo'nalishini qulay tomonga o'zgartiradi",
+"Kuchdan 2 marta yutuq beradi",
+"Kuchdan 4 marta yutuq beradi",
+"Ishqalanishni oshiradi"
+],
+0
+]
+]
+},
+"62": {
+"title": "Odamning tayanch-harakat sistemasi",
+"kind": "",
+"quiz": [
+[
+"Odamning tayanch-harakat sistemasi nimalardan tashkil topgan?",
+[
+"Skelet (suyaklar) va muskullardan",
+"Yurak va qon tomirlaridan",
+"O'pka va bronxlardan",
+"Miya va nervlardan"
+],
+0
+],
+[
+"Skeletning asosiy vazifalari qaysilar?",
+[
+"Tanaga tayanch va shakl berish, ichki organlarni himoya qilish",
+"Ovqat hazm qilish",
+"Qonni tozalash",
+"Havo yutish"
+],
+0
+],
+[
+"Tana qismlarini harakatga keltiruvchi asosiy faol organlar nima?",
+[
+"Muskullar (qisqarish va bo'shashish xususiyatiga ega)",
+"Suyaklar",
+"Tog'aylar",
+"Teri"
+],
+0
+],
+[
+"Odam skeletida suyaklarning bir-biriga harakatchan birikishi nima deb ataladi?",
+[
+"Bo'g'im",
+"Chok",
+"Pay",
+"Qovurg'a"
+],
+0
+]
+]
+},
+"63": {
+"title": "Richagni muvozanatga keltirish",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Richag muvozanatda bo'lishi uchun qanday shart bajarilishi kerak?",
+[
+"Kichik kuch uzun yelkaga, katta kuch qisqa yelkaga qo'yilishi kerak ($F_1 \\cdot l_1 = F_2 \\cdot l_2$)",
+"Ikkala tomonga teng yuk bir xil masofaga qo'yilishi shart",
+"Katta kuch uzun yelkaga qo'yilishi kerak",
+"Tayanch nuqtasi chetda bo'lishi kerak"
+],
+0
+],
+[
+"Kuch yelkasi nima?",
+[
+"Tayanch nuqtasidan kuch ta'sir chizig'igacha bo'lgan eng qisqa masofa",
+"Richagning umumiy uzunligi",
+"Yukning og'irligi",
+"Tayanchning balandligi"
+],
+0
+],
+[
+"Agar richagning bir yelkasiga $10\\text{ N}$ kuch $20\\text{ sm}$ masofaga qo'yilgan bo'lsa, muvozanat uchun $40\\text{ sm}$ masofaga necha Nyuton kuch qo'yish kerak?",
+[
+"$5\\text{ N}$",
+"$20\\text{ N}$",
+"$10\\text{ N}$",
+"$40\\text{ N}$"
+],
+0
+],
+[
+"Richag yordamida kuchdan necha marta yutsak, masofadan shuncha marta nima qilamiz?",
+[
+"Yutqazamiz (ko'proq yo'l bosamiz)",
+"Yutamiz",
+"O'zgarmaydi",
+"Tezlashamiz"
+],
+0
+]
+]
+},
+"64": {
+"title": "Suyuqlik va gazlarda bosim",
+"kind": "",
+"quiz": [
+[
+"Bosim qanday aniqlanadi?",
+[
+"Sirtga tik ta'sir etuvchi kuchning yuza maydoniga nisbati bilan ($P = \\frac{F}{S}$)",
+"Kuchni yuzaga ko'paytirish orqali",
+"Massani hajmga bo'lish orqali",
+"Tezlikni vaqtga bo'lish orqali"
+],
+0
+],
+[
+"Bosimning SI tizimidagi o'lchov birligi nima?",
+[
+"Paskal ($Pa$)",
+"Nyuton ($N$)",
+"Joul ($J$)",
+"Vatt ($W$)"
+],
+0
+],
+[
+"Suyuqlik va gazlar o'ziga tushirilgan bosimni qanday uzatadi?",
+[
+"Barcha yo'nalishlarda bir xil (Paskal qonuni)",
+"Faqat pastga",
+"Faqat yon tomonlarga",
+"Faqat yuqoriga"
+],
+0
+],
+[
+"Gaz bosimi nima sababdan yuzaga keladi?",
+[
+"Gaz molekulalarining idish devorlariga tartibsiz urilishi natijasida",
+"Gazning og'irligidan",
+"Gazning rangidan",
+"Sovuq haroratdan"
+],
+0
+]
+]
+},
+"65": {
+"title": "Bosim tirik organizmlar hayotida (amaliy mashg'ulot)",
+"kind": "",
+"quiz": [
+[
+"Nima uchun tuyaning oyoq kafti keng va yassi tuzilgan?",
+[
+"Qumga botib ketmaslik (yerga tushadigan bosimni kamaytirish) uchun",
+"Tez yugurish uchun",
+"Suvda suzish uchun",
+"Dushmandan himoyalanish uchun"
+],
+0
+],
+[
+"Yirtqich hayvonlarning tishlari va tirnoqlari nima uchun o'tkir (uchi ingichka)?",
+[
+"Yuza maydonini kichraytirib, katta bosim hosil qilish uchun",
+"Chiroyli ko'rinish uchun",
+"Bosimni kamaytirish uchun",
+"Og'irligini yengillashtirish uchun"
+],
+0
+],
+[
+"Chuqur okean tubida yashovchi baliqlar qanday sharoitga moslashgan?",
+[
+"Juda katta gidrostatik suv bosimiga",
+"Havosiz bo'shliqqa",
+"Yuqori haroratga",
+"Quruqlikda yurishga"
+],
+0
+],
+[
+"Odam organizmida qonning tomirlar devoriga ko'rsatadigan bosimi nima deb ataladi?",
+[
+"Arterial qon bosimi",
+"Atmosfera bosimi",
+"Osmotik bosim",
+"Gaz bosimi"
+],
+0
+]
+]
+},
+"66": {
+"title": "Suyuqliklarda bosim",
+"kind": "",
+"quiz": [
+[
+"Suyuqlik ustunining idish tubiga ko'rsatadigan bosimi nimaga bog'liq?",
+[
+"Suyuqlik zichligi va ustun balandligiga ($P = \\rho \\cdot g \\cdot h$)",
+"Idish tubining yuzasiga",
+"Idishning shakliga",
+"Suyuqlikning umumiy massasiga"
+],
+0
+],
+[
+"Suyuqlik ichida chuqurlik ortgan sari bosim qanday o'zgaradi?",
+[
+"Ortib boradi",
+"Kamayadi",
+"O'zgarmaydi",
+"Yo'qoladi"
+],
+0
+],
+[
+"Bir xil chuqurlikda suvning va yog'ning bosimi bir xilmi?",
+[
+"Yo'q, suvning zichligi katta bo'lgani uchun bosimi ham katta",
+"Ha, bir xil",
+"Yog'ning bosimi katta",
+"Ikkalasida ham nolga teng"
+],
+0
+],
+[
+"Suv omborlari to'g'onlari nima uchun pastki qismida juda qalin qilib quriladi?",
+[
+"Chuqurlik ortgani sari suv bosimi juda katta bo'lgani uchun",
+"Chiroyli ko'rinishi uchun",
+"Tosh ko'p bo'lgani uchun",
+"Baliqlar o'tmasligi uchun"
+],
+0
+]
+]
+},
+"67": {
+"title": "Tutash idishlar",
+"kind": "",
+"quiz": [
+[
+"Tutash idishlar nima?",
+[
+"Pastki qismidan o'zaro birlashtirilgan idishlar",
+"Ustma-ust qo'yilgan idishlar",
+"Yopiq bankalar",
+"Turli joyda turgan stakanlar"
+],
+0
+],
+[
+"Tutash idishlarga bir xil suyuqlik quyilsa, uning sathlari qanday joylashadi?",
+[
+"Idishlarning shakli va kengligidan qat'i nazar, bir xil balandlikda",
+"Keng idishda balandroq",
+"Tor idishda balandroq",
+"Egri idishda pastroq"
+],
+0
+],
+[
+"Kundalik hayotda tutash idishlar qonuniga asoslanib ishlaydigan buyumga misol keltiring.",
+[
+"Choynak, suv minorasi, favvora, shlyuz",
+"Termometr",
+"Dinamometr",
+"Kompas"
+],
+0
+],
+[
+"Agar tutash idishlarga aralashmaydigan ikki xil suyuqlik (masalan, suv va kerosin) quyilsa, qaysi suyuqlik ustuni balandroq turadi?",
+[
+"Zichligi kichik bo'lgan suyuqlik (kerosin) ustuni",
+"Zichligi katta bo'lgan suyuqlik (suv) ustuni",
+"Ikkalasi teng turadi",
+"Ikkalasi ham to'kilib ketadi"
+],
+0
+]
+]
+},
+"68": {
+"title": "Tutash idishlarda suyuqliklarning joylashuvi",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Egiluvchan shlang yordamida ulangan ikkita voronkadan birini yuqoriga ko'tarsak, ikkinchi voronkadagi suv sathi nima bo'ladi?",
+[
+"Suv ikkinchi voronkaga oqib o'tib, sathlar yana bir xil balandlikka tenglashadi",
+"O'zgarmay turaveradi",
+"Suv muzlaydi",
+"Pastga tushib ketadi"
+],
+0
+],
+[
+"Qurilishda devorlarning gorizontal tekisligini tekshirish uchun ishlatiladigan \"suv tarozi\" (gidrouroven) qaysi qonunga asoslangan?",
+[
+"Tutash idishlar qonuniga",
+"Diffuziya hodisasiga",
+"Gravitatsiyaga",
+"Elektr zanjiriga"
+],
+0
+],
+[
+"Choynakning jo'mragi nima uchun choynakning yuqori cheti bilan bir xil balandlikda yasaladi?",
+[
+"Choynak to'ldirilganda jo'mrakdan suv toshib ketmasligi uchun",
+"Chiroyli ko'rinishi uchun",
+"Tez sovushi uchun",
+"Choy yaxshi damlanishi uchun"
+],
+0
+],
+[
+"Tutash idishlarda suyuqliklar muvozanatda turganda ularning tubiga tushadigan bosimlari qanday bo'ladi?",
+[
+"Bir-biriga teng bo'ladi",
+"Har xil bo'ladi",
+"Nolga teng bo'ladi",
+"Chap tomonda katta bo'ladi"
+],
+0
+]
+]
+},
+"69": {
+"title": "Nima uchun kemalar cho'kmaydi?",
+"kind": "",
+"quiz": [
+[
+"Suyuqlikka botirilgan jismga ta'sir etuvchi yuqoriga yo'nalgan itarib chiqaruvchi kuch nima deyiladi?",
+[
+"Arximed kuchi ($F_A$)",
+"Og'irlik kuchi",
+"Ishqalanish kuchi",
+"Elastiklik kuchi"
+],
+0
+],
+[
+"Arximed kuchi nimaga teng?",
+[
+"Jism tomonidan siqib chiqarilgan suyuqlikning og'irligiga",
+"Jismning o'z massasiga",
+"Suyuqlikning haroratiga",
+"Idishning og'irligiga"
+],
+0
+],
+[
+"Po'latdan yasalgan ulkan kemalar nima uchun suvda cho'kmaydi?",
+[
+"Kemaning ichi bo'sh bo'lgani uchun uning o'rtacha zichligi suv zichligidan kichik bo'ladi",
+"Po'lat suvdan yengil",
+"Dengiz suvi juda issiq",
+"Kemaning dvigateli ushlab turadi"
+],
+0
+],
+[
+"Kemaning suvga botish chuqurligi chegarasini ko'rsatuvchi chiziq nima deyiladi?",
+[
+"Vatersiziq (vaterliniya)",
+"Gorizontal",
+"Meridian",
+"Ekvator"
+],
+0
+]
+]
+},
+"70": {
+"title": "Jismlarning suzish shartlari",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Jism suyuqlik tubiga cho'kishi uchun qanday shart bajariladi?",
+[
+"Jismning zichligi suyuqlik zichligidan katta bo'lsa ($\\rho_{\\text{jism}} > \\rho_{\\text{suyuq}}$)",
+"Jismning zichligi kichik bo'lsa",
+"Zichliklar teng bo'lsa",
+"Jism yassi bo'lsa"
+],
+0
+],
+[
+"Jism suyuqlik sirtida suzib yurishi uchun qanday shart bajarilishi kerak?",
+[
+"Jismning zichligi suyuqlik zichligidan kichik bo'lsa ($\\rho_{\\text{jism}} < \\rho_{\\text{suyuq}}$)",
+"Jismning zichligi katta bo'lsa",
+"Suyuqlik qaynayotgan bo'lsa",
+"Jism shar shaklida bo'lsa"
+],
+0
+],
+[
+"Tovuq tuxumi toza suvda cho'kadi, lekin suvga ko'p tuz eritilsa tuxum suv yuzasiga qalqib chiqadi. Sababi nima?",
+[
+"Tuzli suvning zichligi ortib, tuxum zichligidan kattalashadi",
+"Tuxum yengillashib qoladi",
+"Tuz tuxumni itaradi",
+"Suv isiydi"
+],
+0
+],
+[
+"Jism suyuqlik ichida istalgan joyda muallaq suzib yurishi uchun zichliklar qanday bo'lishi kerak?",
+[
+"Jismning zichligi suyuqlik zichligiga teng ($\\rho_{\\text{jism}} = \\rho_{\\text{suyuq}}$)",
+"Jism zichligi ikki barobar katta",
+"Suyuqlik zichligi nolga teng",
+"Farqi yo'q"
+],
+0
+]
+]
+},
+"71": {
+"title": "Yorug'lik hodisalari",
+"kind": "",
+"quiz": [
+[
+"Yorug'lik manbalari qanday ikki turga bo'linadi?",
+[
+"Tabiiy (Quyosh, yulduzlar) va sun'iy (lampochka, sham)",
+"Issiq va sovuq",
+"Katta va kichik",
+"Rangli va oq"
+],
+0
+],
+[
+"Bir jinsli shaffof muhitda yorug'lik qanday tarqaladi?",
+[
+"To'g'ri chiziq bo'ylab",
+"Egri chiziq bo'ylab",
+"Aylana bo'ylab",
+"Siniq chiziq bo'ylab"
+],
+0
+],
+[
+"Quyosh va Oy tutilishi yorug'likning qaysi qonuniga asoslanadi?",
+[
+"Yorug'likning to'g'ri chiziq bo'ylab tarqalishi va soya hosil bo'lishiga",
+"Yorug'likning sinishiga",
+"Yorug'likning yutilishiga",
+"Diffuziyaga"
+],
+0
+],
+[
+"Yorug'lik nurining bir muhitdan ikkinchi muhitga (masalan, havodan suvga) o'tganda yo'nalishini o'zgartirishi nima deyiladi?",
+[
+"Yorug'likning sinishi",
+"Yorug'likning qaytishi",
+"Yorug'likning yutilishi",
+"Soyalanish"
+],
+0
+]
+]
+},
+"72": {
+"title": "Linzalar",
+"kind": "",
+"quiz": [
+[
+"Linza nima?",
+[
+"Ikki tomoni sferik sirt bilan chegaralangan shaffof jism (shisha yoki plastik)",
+"Yassi ko'zgu",
+"Metall plastinka",
+"Qora qog'oz"
+],
+0
+],
+[
+"Linzalar shakliga ko'ra qanday ikki asosiy turga bo'linadi?",
+[
+"Qavariq (yig'uvchi) va botiq (sochuvchi) linzalar",
+"Dumaloq va kvadrat",
+"Katta va kichik",
+"Qalin va yupqa"
+],
+0
+],
+[
+"Qavariq linza o'ziga tushgan parallel yorug'lik nurlarini nima qiladi?",
+[
+"Bir nuqtaga (fokusga) yig'adi",
+"Har tomonga sochib yuboradi",
+"Orqaga qaytaradi",
+"Yutib yuboradi"
+],
+0
+],
+[
+"Yaqindan ko'rish va uzoqdan ko'rish nuqsonlarini tuzatish uchun ko'zoynaklarda nimadan foydalaniladi?",
+[
+"Linzalardan",
+"Prizmalardan",
+"Yassi ko'zgulardan",
+"Filtrdan"
+],
+0
+]
+]
+},
+"73": {
+"title": "Shisha prizmada yorug'likning o'tishi",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Oq yorug'lik nuri shisha prizmadan o'tganda nechta rangga ajraladi?",
+[
+"7 ta asosiy rangga (qizil, zarg'aldoq, sariq, yashil, havorang, ko'k, binafsha)",
+"3 ta rangga",
+"2 ta rangga",
+"5 ta rangga"
+],
+0
+],
+[
+"Oq yorug'likning tarkibiy ranglarga ajralish hodisasi nima deb ataladi?",
+[
+"Yorug'lik dispersiyasi",
+"Yorug'lik qaytishi",
+"Soya hosil bo'lishi",
+"Elektrlanish"
+],
+0
+],
+[
+"Prizmadan o'tganda qaysi rangli nur eng kam sinadi?",
+[
+"Qizil nur",
+"Binafsha nur",
+"Ko'k nur",
+"Yashil nur"
+],
+0
+],
+[
+"Tabiatda yomg'irdan keyin kamalak hosil bo'lishi qaysi hodisaga asoslangan?",
+[
+"Quyosh nurlarining yomg'ir tomchilarida sinishi va dispersiyasiga",
+"Bulutlarning bo'yalishiga",
+"Shamol esishiga",
+"Havoning sovishiga"
+],
+0
+]
+]
+},
+"74": {
+"title": "Jismlarning issiqlikdan kengayishi",
+"kind": "",
+"quiz": [
+[
+"Jismlar qizdirilganda nima uchun kengayadi (hajmi ortadi)?",
+[
+"Zarralarning harakat tezligi ortib, ular orasidagi masofa kengaygani uchun",
+"Zarralar soni ko'paygani uchun",
+"Zarralarning o'zi kattalashgani uchun",
+"Jismga havo kirgani uchun"
+],
+0
+],
+[
+"Qaysi holatdagi moddalar qizdirilganda eng ko'p kengayadi?",
+[
+"Gazlar",
+"Suyuqliklar",
+"Qattiq jismlar",
+"Barchasi bir xil"
+],
+0
+],
+[
+"Temir yo'l relslari orasida nima uchun kichik tirqish (bo'shliq) qoldiriladi?",
+[
+"Yozda relslar qizib kengayganda qiyshayib ketmasligi uchun",
+"Poyezd g'ildiraklari taqillashi uchun",
+"Suv oqib ketishi uchun",
+"Temirni tejash uchun"
+],
+0
+],
+[
+"Elektr uzatish simlari yozda osilib qolib, qishda taranglashib qolishiga sabab nima?",
+[
+"Harorat o'zgarishi bilan metall simlarning kengayishi va torayishi",
+"Shamol esishi",
+"Qushlar qo'nishi",
+"Elektr toki oqishi"
+],
+0
+]
+]
+},
+"75": {
+"title": "Issiqlikning uzatilishi. Qanday jismlar issiqlikni yaxshi o'tkazadi?",
+"kind": "",
+"quiz": [
+[
+"Issiqlik har doim qaysi yo'nalishda uzatiladi?",
+[
+"Harorati yuqori (issiq) jismdan harorati past (sovuq) jismga",
+"Sovuq jismdan issiq jismga",
+"Faqat yuqoriga",
+"Faqat pastga"
+],
+0
+],
+[
+"Issiqlik uzatilishining nechta asosiy turi mavjud?",
+[
+"3 ta: issiqlik o'tkazuvchanlik, konveksiya va nurlanish",
+"1 ta",
+"2 ta",
+"5 ta"
+],
+0
+],
+[
+"Quyidagi moddalarning qaysi biri issiqlikni eng yaxshi o'tkazadi?",
+[
+"Metallar (mis, alyuminiy, kumush)",
+"Yog'och",
+"Plastmassa",
+"Jun"
+],
+0
+],
+[
+"Qishda qalin jun kiyimlar va mo'ynalar odamni nima uchun issiq tutadi?",
+[
+"Tolalar orasida issiqlikni yomon o'tkazuvchi havo bo'lgani uchun (tana issiqligini tashqariga chiqarmaydi)",
+"Jun o'zidan issiqlik chiqargani uchun",
+"Og'ir bo'lgani uchun",
+"Quyosh nurini yutgani uchun"
+],
+0
+]
+]
+},
+"76": {
+"title": "Energiya va ekologiya",
+"kind": "",
+"quiz": [
+[
+"Qazilma yoqilg'ilarni (ko'mir, neft, gaz) ko'p yoqish ekologiyaga qanday zarar yetkazadi?",
+[
+"Atmosferani zararli gazlar bilan ifloslantiradi va global isishga olib keladi",
+"Havoni tozalaydi",
+"O'rmonlarni ko'paytiradi",
+"Suvni ko'paytiradi"
+],
+0
+],
+[
+"Ekologik toza (yashil) energiya manbalariga qaysilar kiradi?",
+[
+"Quyosh, shamol va gidro (suv) energiyasi",
+"Toshko'mir",
+"Mazut",
+"Torf"
+],
+0
+],
+[
+"Quyosh panellari qanday vazifani bajaradi?",
+[
+"Quyosh nuri energiyasini elektr energiyasiga aylantiradi",
+"Suvni muzlatadi",
+"Shamol hosil qiladi",
+"Havoni sovutadi"
+],
+0
+],
+[
+"Qayta tiklanuvchi energiya manbalarining asosiy afzalligi nimada?",
+[
+"Tugamaydi va atrof-muhitga zararli chiqindilar chiqarmaydi",
+"Juda qimmat va xavfli",
+"Faqat tunda ishlaydi",
+"Tez tugab qoladi"
+],
+0
+]
+]
+},
+"77": {
+"title": "Energiyani tejash",
+"kind": "",
+"quiz": [
+[
+"Energiyani tejash nima uchun muhim?",
+[
+"Tabiiy resurslarni asrash, ekologiyani himoya qilish va oila byudjetini tejash uchun",
+"Elektr stansiyalarini yopish uchun",
+"Qorong'ida o'tirish uchun",
+"Texnikadan voz kechish uchun"
+],
+0
+],
+[
+"Uyda elektr energiyasini tejashning eng samarali usullaridan biri qaysi?",
+[
+"Oddiy cho'g'lanma lampalarni energiya tejamkor LED lampalarga almashtirish",
+"Barcha chiroqlarni yoqib qo'yish",
+"Televizorni o'chirmasdan uxlash",
+"Muzlatkich eshigini ochiq qoldirish"
+],
+0
+],
+[
+"Binolarda issiqlik energiyasini tejash uchun nima qilish kerak?",
+[
+"Deraza va eshiklarni zichlash (issiqlik izolyatsiyasi)",
+"Qishda derazalarni ochib qo'yish",
+"Devorlarni yupqa qilish",
+"Isitish tizimini o'chirish"
+],
+0
+],
+[
+"Foydalanilmayotgan elektr jihozlarini (quvvatlagichlar, televizor) rozetkadan uzib qo'yish nimaga yordam beradi?",
+[
+"Kutish rejimida sarflanadigan ortiqcha elektr energiyasini tejashga",
+"Jihozni buzishga",
+"Tok kuchlanishini oshirishga",
+"Hech narsaga yordam bermaydi"
+],
+0
+]
+]
+},
+"78": {
+"title": "Energiya turlari",
+"kind": "",
+"quiz": [
+[
+"Energiya nima?",
+[
+"Jismning ish bajarish qobiliyatini xarakterlovchi fizik kattalik",
+"Jismning massasi",
+"Jismning hajmi",
+"Moddaning zichligi"
+],
+0
+],
+[
+"Harakatlanayotgan jism ega bo'lgan energiya nima deb ataladi?",
+[
+"Kinetik energiya",
+"Potensial energiya",
+"Kimyoviy energiya",
+"Yadro energiyasi"
+],
+0
+],
+[
+"Yer sathidan ma'lum balandlikka ko'tarilgan yoki siqilgan prujina ega bo'lgan energiya nima?",
+[
+"Potensial energiya",
+"Kinetik energiya",
+"Yorug'lik energiyasi",
+"Tovush energiyasi"
+],
+0
+],
+[
+"Oziq-ovqat mahsulotlari va yoqilg'ilarda qanday energiya saqlanadi?",
+[
+"Kimyoviy energiya",
+"Magnit energiyasi",
+"Yorug'lik energiyasi",
+"Shamol energiyasi"
+],
+0
+]
+]
+},
+"79": {
+"title": "Energiya almashinuvi",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Energiyaning saqlanish va aylanish qonuni nimani anglatadi?",
+[
+"Energiya yo'qdan bor bo'lmaydi va bordan yo'q bo'lmaydi, faqat bir turdan ikkinchi turga aylanadi",
+"Energiya doim kamayib yo'qoladi",
+"Energiya o'z-o'zidan paydo bo'ladi",
+"Energiya faqat issiqlikka aylanadi"
+],
+0
+],
+[
+"Elektr dazmoli va elektr choynakda elektr energiyasi qanday energiyaga aylanadi?",
+[
+"Issiqlik energiyasiga",
+"Mexanik energiyaga",
+"Yorug'lik energiyasiga",
+"Kimyoviy energiyaga"
+],
+0
+],
+[
+"O'simliklarda fotosintez jarayonida Quyoshning yorug'lik energiyasi qanday energiyaga aylanadi?",
+[
+"Organik moddalarning kimyoviy energiyasiga",
+"Elektr energiyasiga",
+"Tovush energiyasiga",
+"Mexanik energiyaga"
+],
+0
+],
+[
+"Gidroelektr stansiyalarda (GES) suv oqimining mexanik energiyasi qanday energiyaga aylantiriladi?",
+[
+"Elektr energiyasiga",
+"Kimyoviy energiyaga",
+"Yadro energiyasiga",
+"Quyosh energiyasiga"
+],
+0
+]
+]
+},
+"80": {
+"title": "Jismlarning elektrlanishi",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Plastmassa taroqni quruq sochga ishqalaganda u mayda qog'oz bo'laklarini o'ziga tortadi. Bu hodisa nima?",
+[
+"Jismlarning elektrlanishi",
+"Magnitlanish",
+"Gravitatsiya",
+"Diffuziya"
+],
+0
+],
+[
+"Tabiatda necha xil elektr zaryadi mavjud?",
+[
+"2 xil: musbat ($+$) va manfiy ($-$)",
+"1 xil: faqat musbat",
+"3 xil",
+"4 xil"
+],
+0
+],
+[
+"Bir xil ishorali zaryadlangan jismlar o'zaro qanday ta'sirlashadi?",
+[
+"Bir-biridan itarishadi",
+"Bir-biriga tortishadi",
+"Ta'sirlashmaydi",
+"Yopishib qoladi"
+],
+0
+],
+[
+"Har xil ishorali ($+$ va $-$) zaryadlar o'zaro qanday ta'sirlashadi?",
+[
+"Bir-biriga tortishadi",
+"Bir-biridan itarishadi",
+"Ta'sirlashmaydi",
+"Yo'qoladi"
+],
+0
+]
+]
+},
+"81": {
+"title": "Meva va sabzavotlardan elektr olish",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Limon yoki kartoshkadan oddiy batareya yasash uchun unga qanday ikki xil metall plastinka suqiladi?",
+[
+"Mis (musbat elektrod) va rux (manfiy elektrod)",
+"Ikkita bir xil temir mix",
+"Ikkita yog'och cho'p",
+"Plastmassa va shisha"
+],
+0
+],
+[
+"Meva va sabzavotlar ichida elektr toki hosil bo'lishiga nima yordam beradi?",
+[
+"Ularning tarkibidagi kislota va tuzli sharbat (elektrolit)",
+"Ularning rangi",
+"Qattiqligi",
+"Shakli"
+],
+0
+],
+[
+"Meva batareyasida qaysi energiya elektr energiyasiga aylanadi?",
+[
+"Kimyoviy energiya",
+"Mexanik energiya",
+"Yorug'lik energiyasi",
+"Issiqlik energiyasi"
+],
+0
+],
+[
+"Tok kuchlanishini oshirish uchun bir nechta limon elementlarini qanday ulash kerak?",
+[
+"Ketma-ket (birining misini ikkinchisining ruxiga)",
+"Faqat bittasini ishlatish",
+"Bir-biriga tegizmasdan qo'yish",
+"Suvga solib qo'yish"
+],
+0
+]
+]
+},
+"82": {
+"title": "Sodda elektr zanjiri",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Elektr toki nima?",
+[
+"Zaryadlangan zarralarning tartibli (yo'nalgan) harakati",
+"Jismlarning isishi",
+"Magnitlarning tortishishi",
+"Atomlarning tinch turishi"
+],
+0
+],
+[
+"Sodda elektr zanjirining asosiy elementlari qaysilar?",
+[
+"Tok manbai, iste'molchi (lampochka), kalit va ulovchi simlar",
+"Faqat sim va batareya",
+"Lampochka va shisha",
+"Magnit va temir"
+],
+0
+],
+[
+"Elektr zanjirida tok oqishi uchun kalit qanday holatda bo'lishi kerak?",
+[
+"Yopiq (ulangan) holatda",
+"Ochiq (uzilgan) holatda",
+"Kalitning ahamiyati yo'q",
+"Singan holatda"
+],
+0
+],
+[
+"Elektr tokini yaxshi o'tkazadigan moddalar nima deyiladi?",
+[
+"O'tkazgichlar (metallar)",
+"Izolyatorlar (dielektriklar)",
+"Yarimo'tkazgichlar",
+"Plastmassalar"
+],
+0
+]
+]
+},
+"83": {
+"title": "Lampochkalarning ulanish shakllari",
+"kind": "",
+"quiz": [
+[
+"Elektr zanjirida iste'molchilarni (lampochkalarni) ulashning necha xil asosiy usuli bor?",
+[
+"2 xil: ketma-ket va parallel ulash",
+"1 xil: faqat ketma-ket",
+"3 xil",
+"4 xil"
+],
+0
+],
+[
+"Ketma-ket ulangan ikkita lampochkadan biri burab olinsa, ikkinchi lampochka nima bo'ladi?",
+[
+"O'chadi (chunki zanjir uziladi)",
+"Yonishda davom etadi",
+"Yorug'roq yonadi",
+"Kuyib qoladi"
+],
+0
+],
+[
+"Parallel ulangan lampochkalardan biri kuyib qolsa, qolganlari nima bo'ladi?",
+[
+"Odatdagidek yonishda davom etadi",
+"Barchasi o'chadi",
+"Miltillaydi",
+"Qizib ketadi"
+],
+0
+],
+[
+"Uyimizdagi barcha elektr jihozlari (chiroq, muzlatkich, televizor) tarmoqqa qanday ulangan?",
+[
+"Parallel",
+"Ketma-ket",
+"Aralash",
+"Magnit orqali"
+],
+0
+]
+]
+},
+"84": {
+"title": "Elektr xavfsizligi choralari",
+"kind": "",
+"quiz": [
+[
+"Elektr jihozlaridan foydalanganda nima uchun qo'l quruq bo'lishi shart?",
+[
+"Suv (ayniqsa tuzli ter) elektr tokini yaxshi o'tkazadi va tok urish xavfini oshiradi",
+"Jihoz ho'l bo'lmasligi uchun",
+"Qo'l kir bo'lmasligi uchun",
+"Rozetka zanglamasligi uchun"
+],
+0
+],
+[
+"Elektr simlarining usti nima uchun rezina yoki plastmassa bilan qoplanadi?",
+[
+"Izolyatsiya qilish va odamni tok urishidan himoyalash uchun",
+"Sim chiroyli ko'rinishi uchun",
+"Sim og'ir bo'lishi uchun",
+"Tokni tezlashtirish uchun"
+],
+0
+],
+[
+"Rozetkadan elektr vilkasini sug'urib olishning to'g'ri qoidasi qaysi?",
+[
+"Vilkaning o'zidan ushlab tortish (simidan tortmaslik)",
+"Simidan qattiq tortish",
+"Metall buyum bilan chiqarish",
+"Ho'l sochiq bilan ushlash"
+],
+0
+],
+[
+"Ko'chada uzilib yotgan elektr simini ko'rganda nima qilish kerak?",
+[
+"Yaqinlashmaslik (kamida 8–10 metr uzoqda turish) va kattalarga yoki tegishli xizmatga xabar berish",
+"Qo'l bilan olib chetga tashlash",
+"Ustidan bosib o'tish",
+"Tayog' bilan turtib ko'rish"
+],
+0
+]
+]
+},
+"85": {
+"title": "Magnit bizning hayotimizda",
+"kind": "",
+"quiz": [
+[
+"Doimiy magnitning nechta qutbi mavjud?",
+[
+"2 ta: Shimoliy ($N$) va Janubiy ($S$)",
+"1 ta",
+"3 ta",
+"4 ta"
+],
+0
+],
+[
+"Magnitlarning bir xil qutblari ($N$ va $N$) o'zaro qanday ta'sirlashadi?",
+[
+"Bir-biridan itarishadi",
+"Bir-biriga tortishadi",
+"Ta'sirlashmaydi",
+"Yopishadi"
+],
+0
+],
+[
+"Magnitlarning har xil qutblari ($N$ va $S$) o'zaro qanday ta'sirlashadi?",
+[
+"Bir-biriga tortishadi",
+"Bir-biridan itarishadi",
+"Ta'sirlashmaydi",
+"Sovub ketadi"
+],
+0
+],
+[
+"Magnit qaysi metallarni o'ziga kuchli tortadi?",
+[
+"Temir, po'lat, nikel, kobalt",
+"Mis va alyuminiy",
+"Oltin va kumush",
+"Yog'och va shisha"
+],
+0
+]
+]
+},
+"86": {
+"title": "Magnitdan foydalanish",
+"kind": "Amaliy mashg'ulot",
+"quiz": [
+[
+"Ufq tomonlarini aniqlashga xizmat qiluvchi va magnit strelkasiga ega bo'lgan asbob nima?",
+[
+"Kompas",
+"Barometr",
+"Termometr",
+"Dinamometr"
+],
+0
+],
+[
+"Agar doimiy magnitni o'rtasidan ikki bo'lakka bo'lsak, nima hosil bo'ladi?",
+[
+"Har biri yana ikkita ($N$ va $S$) qutbga ega bo'lgan ikkita mustaqil magnit",
+"Bir tomoni faqat shimoliy, ikkinchisi faqat janubiy qutb",
+"Magnitlik xususiyatini yo'qotadi",
+"Oddiy temirga aylanadi"
+],
+0
+],
+[
+"Elektr toki o'tayotgan sim o'ramidan hosil qilinadigan va tok o'chirilganda magnitlik xususiyatini yo'qotadigan qurilma nima?",
+[
+"Elektromagnit",
+"Doimiy magnit",
+"Kompas",
+"Batareya"
+],
+0
+],
+[
+"Kundalik hayotda magnitlardan qayerlarda keng foydalaniladi?",
+[
+"Muzlatkich eshiklarida, dinamik (karnay)larda, elektr dvigatellarda va bank kartalarida",
+"Faqat o'yinchoqlarda",
+"Ovqat pishirishda",
+"Kitob bosishda"
+],
+0
+]
+]
+}
+}

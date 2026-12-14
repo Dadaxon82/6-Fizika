@@ -32,6 +32,7 @@ STD = {
     "SEP-5": "Matematik va hisoblash tafakkuridan foydalanish",
     "SEP-6": "Tushuntirish yaratish va yechim loyihalash",
     "MS-PS1-1": "Atom va molekulalar tuzilishini model orqali tasvirlash",
+    "MS-PS1-2": "Moddalar o‘zaro ta’siridan oldin va keyingi xossalarini taqqoslab, kimyoviy reaksiya bo‘lganini aniqlash",
     "MS-PS1-3": "Tabiiy resurslardan olingan materiallar va ularning jamiyatga ta’sirini o‘rganish",
     "MS-PS1-4": "Issiqlik berilganda yoki olinganda zarralar harakati, temperatura va modda holati o‘zgarishini modellashtirish",
     "MS-PS2-1": "Ikki jism ta’sirlashganda kuchlar juft bo‘lishini (Nyutonning 3-qonuni) masalada qo‘llash",
@@ -97,6 +98,7 @@ def mavzular():
             c = C.get(n)
             m = dict(n=n, bob=b[0], title=t["title"], kind=KIND[t["kind"]], quiz=[list(q) for q in t["quiz"]], c=c)
             if c:
+                assert all(k in STD for k in c.get("s", [])), (n, c.get("s"))
                 m["title"] = c.get("title", m["title"])
                 m["kind"] = c.get("kind", m["kind"])
                 for qi, a in c.get("fix", {}).items():  # javob kalitidagi xatolar tuzatiladi

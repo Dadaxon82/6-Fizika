@@ -24,7 +24,7 @@ Bitta mavzuni shu ko‘rinishga o‘tkazish (`<k>` — masalan `1-1`):
 4. `MAVZU=<k> node tests/sahna.mjs public` — sahnalarning boshlang‘ich suratlari, `node build.mjs`.
 5. Sinov: `MAVZU=<k> node tests/til.mjs`, `MAVZU=<k> node tests/ovozli.mjs [oqish|lab|daftar|ekran]`; 7.1 uchun `node tests/v3.mjs`.
 
-Ovoz modellari (bepul, kalitsiz, `$TTS` papkasida, standart `/opt/tts`): `uz/` — Abduqayum/uzbek-tts-natural-speech-chatterbox, `cb/` — ResembleAI/chatterbox (s3gen, ve), `st/` — Supertone/supertonic-3, tekshirish uchun `asr-uz/` — hostmepanda/whisper-large-v3-turbo-uzbek-ct2, `asr-x/` — Systran/faster-whisper-small. Paketlar: `pip install chatterbox-tts supertonic faster-whisper soundfile num2words` (Python 3.11).
+Ovoz modellari (bepul, kalitsiz, `$TTS` papkasida, standart `/opt/tts`): `uz/` — Abduqayum/uzbek-tts-natural-speech-chatterbox, `cb/` — ResembleAI/chatterbox (s3gen, ve), `st/` — Supertone/supertonic-3, tekshirish uchun `asr-uz/` — hostmepanda/whisper-large-v3-turbo-uzbek-ct2, `asr-x/` — Systran/faster-whisper-small. Paketlar: `pip install chatterbox-tts supertonic faster-whisper soundfile` (Python 3.11).
 
 ## Papkalar
 - `src/physics` — hisob va tajriba holati (chizishdan mustaqil); `src/scene` — 3D va 2D ko‘rinish; `src/ui` — interfeys

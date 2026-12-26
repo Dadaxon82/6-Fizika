@@ -1,6 +1,6 @@
 """Ovoz yozuvlarini yaratish: python tools/ovoz_sintez.py <bob-mavzu|umumiy> <til> <wav papkasi> [bo‘lak/jami]
 O‘zbekcha: Abduqayum/uzbek-tts-natural-speech-chatterbox (MIT); ruscha va inglizcha: Supertone/supertonic-3, F1 (OpenRAIL). Modellar $TTS papkasida: uz/, cb/, st/ (README «Ovoz» bo‘limi).
-Har bir yozuv nutqni taniydigan dastur (asr-uz/, asr-x/) bilan matnga solishtiriladi; mos kelmasa boshqa urug‘ bilan qayta o‘qiladi, eng yaxshisi olinadi. Tayyor yozuv qayta yaratilmaydi."""
+Har bir yozuv nutqni taniydigan dastur (asr-uz/, asr-x/) bilan matnga solishtiriladi; mos kelmasa boshqa urug‘ bilan qayta o‘qiladi, eng yaxshisi olinadi. Tayyor yozuv qayta yaratilmaydi: yomon chiqqanini o‘chirib, URINISH=7 OSTONA=.95 bilan qayta ishga tushiring."""
 import difflib, hashlib, json, os, pathlib, re, subprocess, sys, unicodedata
 import numpy as np, soundfile as sf
 k, til, chiq = sys.argv[1], sys.argv[2], pathlib.Path(sys.argv[3]); b, jami = map(int, (sys.argv[4] if len(sys.argv) > 4 else '1/1').split('/'))
@@ -22,6 +22,15 @@ if til == 'uz':
     from chatterbox.tts import ChatterboxTTS; from chatterbox.models.t3 import T3; from chatterbox.models.t3.modules.t3_config import T3Config; from chatterbox.models.s3gen import S3Gen; from chatterbox.models.voice_encoder import VoiceEncoder; from chatterbox.models.tokenizers import EnTokenizer
     ve = VoiceEncoder(); ve.load_state_dict(load_file(TTS / 'cb/ve.safetensors')); t3 = T3(T3Config(text_tokens_dict_size=2454)); t3.load_state_dict(load_file(TTS / 'uz/t3_finetuned_merged.safetensors')); s3 = S3Gen(); s3.load_state_dict(load_file(TTS / 'cb/s3gen.safetensors'), strict=False)
     E = ChatterboxTTS(t3.eval(), s3.eval(), ve.eval(), EnTokenizer(str(TTS / 'uz/tokenizer.json')), 'cpu'); E.prepare_conditionals(str(TTS / 'uz/reference_voice.wav')); SR = E.sr
+    # bfloat16: AMX/AVX512 li protsessorda taxminan ikki baravar tez
+    B = torch.bfloat16; t3.tfmr.to(B); f1, f2 = t3.tfmr.forward, s3.flow.decoder.estimator.forward
+    def tana(*a, inputs_embeds=None, **q):
+        r = f1(*a, inputs_embeds=inputs_embeds.to(B), **q); r.last_hidden_state = r.last_hidden_state.float()
+        if r.hidden_states: r.hidden_states = tuple(x.float() for x in r.hidden_states)
+        return r
+    def oqim(*a, **q):
+        with torch.autocast('cpu', B): return f2(*a, **q).float()
+    t3.tfmr.forward = tana; s3.flow.decoder.estimator.forward = oqim
     def ovoz(m, u): torch.manual_seed(42 + u); return E.generate(re.sub("[‘’]", "'", m), repetition_penalty=2.0).squeeze().numpy().astype('float32')
 else:
     from supertonic import TTS as ST; E = ST(model='supertonic-3', model_dir=str(TTS / 'st'), auto_download=False, intra_op_num_threads=N); uslub = E.get_voice_style('F1'); SR = E.sample_rate
@@ -31,11 +40,12 @@ def eshit(w): n = round(len(w) * 16000 / SR); return ' '.join(s.text for s in A.
 hisob = D / f'hisob-{b}.jsonl'
 for i, m in enumerate(ish):
     eng = None
-    for u in range(3):
+    for u in range(int(os.environ.get('URINISH', '3'))):
         w = qirq(ovoz(m if re.search(r'[.!?…]["»”]?$', m) else m + '.', u), SR); s = eshit(w); o = oxshash(m, s); tez = len(m) / (len(w) / SR)
         if not 6 < tez < 26: o -= .3
+        if til == 'uz' and len(s) < .85 * len(m): o -= .1  # oxiri aytilmay qolgan
         if not eng or o > eng[0]: eng = (o, w, s)
-        if o >= .93: break
+        if o >= float(os.environ.get('OSTONA', '.9')): break
     w = eng[1]; w = w * min(.95 / np.abs(w).max(), .09 / np.sqrt((w ** 2).mean())); sf.write(nom(m), w, SR)
     with hisob.open('a') as f: f.write(json.dumps({'m': m, 'eshitildi': eng[2].strip(), 'o': round(float(eng[0]), 3), 's': round(len(w) / SR, 2)}, ensure_ascii=False) + '\n')
     print(f'{i + 1}/{len(ish)} {eng[0]:.2f} {m[:60]}', flush=True)

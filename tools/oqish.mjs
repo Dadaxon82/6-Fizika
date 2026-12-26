@@ -24,8 +24,8 @@ export function ogzaki(s, til, almash = {}) {
 }
 const eski = (s) => s.replace(/ö/g, 'o‘').replace(/Ö/g, 'O‘').replace(/ğ/g, 'g‘').replace(/Ğ/g, 'G‘').replace(/ş/g, 'sh').replace(/Ş/g, 'Sh').replace(/ç/g, 'ch').replace(/Ç/g, 'Ch');
 
-/** Juda qisqa gap alohida yomon o‘qiladi: bir blokdagi gaplar 140 belgigacha birlashtiriladi. */
-const qadoq = (G) => G.reduce((r, x) => { const o = r.at(-1); if (o && o.length + x.length < 140) r[r.length - 1] = o + ' ' + x; else r.push(x); return r; }, []);
+/** Juda qisqa gap alohida yomon o‘qiladi: bir blokdagi gaplar 140 belgigacha birlashtiriladi, «¦» bilan boshlangani alohida qoladi. */
+const qadoq = (G) => G.reduce((r, x0) => { const o = r.at(-1), x = x0.replace('¦', ''); if (o && x === x0 && o.length + x.length < 140) r[r.length - 1] = o + ' ' + x; else r.push(x); return r; }, []);
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const k = process.argv[2], A = (await import(`../src/content/ovoz/${k}.mjs`)).default.oqish ?? {}, R = {}, xato = [];

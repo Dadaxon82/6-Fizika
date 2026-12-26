@@ -24,3 +24,9 @@ export default {
   hs11: massa(100, OY, ['Oyda 48,6 N og‘irlikdagi un necha kilogramm?', 'Мука весит на Луне 48,6 N. Сколько это килограммов?', 'Some flour weighs 48.6 N on the Moon. How many kilograms is that?'], 48.6, { }),
   hs13: { top: 'M', ifoda: 'm1+m2+m3+m4+m5', ber: { m1: [78, 'kg'], m2: [85, 'kg'], m3: [64, 'kg'], m4: [92, 'kg'], m5: [95, 'kg'] }, birlik: 'kg', javob: 'kg', nom: { M: ['umumiy massa', 'общая масса', 'total mass'], ...Object.fromEntries([1, 2, 3, 4].map((i) => [`m${i}`, [`${i}-yo‘lovchi massasi`, `масса ${i}-го пассажира`, `mass of passenger ${i}`]])), m5: ['muzlatkich massasi', 'масса холодильника', 'mass of the fridge'] }, yangi: { ber: { m1: [70, 'kg'], m2: [58, 'kg'], m3: [81, 'kg'], m4: [66, 'kg'], m5: [40, 'kg'] }, shart: ['Liftga massasi 70, 58, 81 va 66 kg li odamlar va 40 kg li quti kirdi. Jami necha kilogramm?', 'В лифт вошли люди массой 70, 58, 81 и 66 kg и внесли коробку 40 kg. Какова общая масса?', 'People of 70, 58, 81 and 66 kg entered a lift with a 40 kg box. What is the total mass?'] }, nomYangi: { m5: ['quti massasi', 'масса коробки', 'mass of the box'] } },
 };
+
+/** Ko‘nikmalar jadvalidagi mavzuga xos maslahat: 1 — birliklar, 2 — formula. */
+export const MASLAHAT = {
+  1: ['Grammni 1000 ga bo‘lib, kilogrammga o‘tkazing. Buni formuladan oldin bajaring.', 'Разделите граммы на 1000, чтобы получить килограммы. Сделайте это до формулы.', 'Divide grams by 1000 to get kilograms. Do this before using the formula.'],
+  2: ['P = m · g dan boshlang, so‘ng noma’lumni bir tomonda qoldiring.', 'Начните с P = m · g, затем оставьте неизвестное с одной стороны.', 'Start from P = m · g, then leave the unknown on one side.'],
+};

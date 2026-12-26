@@ -1,8 +1,9 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
+import { checkAnswer, UNITS } from '../src/yechim/birlik.ts';
 import { hisobla, mathml, tahlil } from '../src/yechim/ifoda.ts';
 import { qiymatlar, tashxis, tenglikHukmi, uz, type Masala, type Yechim } from '../src/yechim/tashxis.ts';
-import Y71 from '../src/content/yechim/7-1.mjs';
-const Y = Y71 as Record<string, Masala & { yangi: { ber: Masala['ber'] } }>; const M = (id: string): Masala => ({ ...Y[id], tol: 0.02 });
+import { readdirSync } from 'node:fs';
+const D = new URL('../src/content/yechim/', import.meta.url), Y: Record<string, Masala & { yangi: { ber: Masala['ber'] } }> = Object.assign({}, ...(await Promise.all(readdirSync(D).filter((f) => f.endsWith('.mjs')).map((f) => import(new URL(f, D).href)))).map((m) => m.default)); const M = (id: string): Masala => ({ ...Y[id], tol: 0.02 });
 const B: Yechim = { berilgan: '', topish: '', birlik: '', formula: '', ifoda: '', qoyish: '', hisob: '', javob: '', xulosa: '' };
 const m1: Yechim = { berilgan: 'm = 4 kg; g = 9,8 N/kg', topish: 'P', birlik: '', formula: 'P = m·g', ifoda: '', qoyish: 'P = 4 kg · 9,8 N/kg', hisob: '39,2', javob: '39,2 N', xulosa: 'Sumka yerda 40 N ga yaqin tortadi.' };
 const m3: Yechim = { berilgan: 'P=58,8 N, g=9,8 N/kg', topish: 'massa', birlik: '', formula: 'P = mg', ifoda: 'm = P/g', qoyish: '58,8 : 9,8', hisob: '6', javob: '6 kg', xulosa: 'Tarvuz olti kilogramm ekan' };
@@ -20,8 +21,8 @@ test('tenglik: teng kuchli yozuvlar qabul, notog‘risi rad', () => {
 });
 test('har masala: tuzilma hisobi va to‘liq to‘g‘ri yechim', () => {
   for (const [id, y0] of Object.entries(Y)) for (const ber of [y0.ber, y0.yangi.ber]) {
-    const y = { ...M(id), ber }, q = qiymatlar(y), k = (b: string) => ({ g: 1000 })[b] ?? 1, sub = y.ifoda.replace(/[a-zA-Z]\d?/g, (n) => uz(q[n], 8));
-    const j: Yechim = { berilgan: Object.entries(ber).map(([n, [v, b]]) => `${n} = ${uz(v, 8)} ${b}`).join('; '), topish: y.top, birlik: Object.values(ber).filter((x) => x[2]).map(([v, b, h]) => `${uz(v)} ${b} = ${uz(v / 1000)} ${h}`).join('; '), formula: `${y.top} = ${y.ifoda}`, ifoda: '', qoyish: sub, hisob: uz(q[y.top]), javob: `${uz(q[y.top] * k(y.javob))} ${y.javob}`, xulosa: 'Natija hayotda bo‘lishi mumkin.' };
+    const y = { ...M(id), ber }, q = qiymatlar(y), k = (b: string) => (b === y.birlik ? 1 : UNITS[y.birlik][1] / UNITS[b][1]), sub = y.ifoda.replace(/[a-zA-Z]\d?/g, (n) => uz(q[n], 8));
+    const j: Yechim = { berilgan: Object.entries(ber).map(([n, [v, b]]) => `${n} = ${uz(v, 8)} ${b}`).join('; '), topish: y.top, birlik: Object.values(ber).filter((x) => x[2]).map(([v, b, h]) => `${uz(v)} ${b} = ${uz(v * UNITS[b][1] / UNITS[h!][1])} ${h}`).join('; '), formula: `${y.top} = ${y.ifoda}`, ifoda: '', qoyish: sub, hisob: uz(q[y.top]), javob: `${uz(q[y.top] * k(y.javob))} ${y.javob}`, xulosa: 'Natija hayotda bo‘lishi mumkin.' };
     const t = tashxis(y, j); assert.ok(t.hammasi, `${id}: ${JSON.stringify(t.birinchi)}`);
   }
 });
@@ -41,4 +42,8 @@ test('tashxis: bog‘liq xato qayta sanalmaydi, tasodifiy to‘g‘ri javob yo�
   const t = tashxis(M('m1'), { ...m1, qoyish: '4 · 1,62', hisob: '6,48', javob: '6,48 N' }); assert.deepEqual(t.band.filter((b) => b.h === 'xato').map((b) => b.m), ['qoyish']); assert.equal(t.band.find((b) => b.m === 'hisob')!.h, 'bogliq'); assert.equal(t.band.find((b) => b.m === 'javob')!.h, 'bogliq');
   const z = tashxis(M('m1'), { ...m1, formula: 'P = m : g' }); assert.ok(z.tasodif && z.javobTogri && !z.hammasi); assert.equal(z.birinchi!.m, 'formula');
   const u = tashxis(M('hs5'), { ...B, berilgan: 'P₁ = 1470 N; g₁ = 9,8 N/kg; g₂ = 1,62 N/kg', topish: 'P₂', formula: 'm = P₁ : g₁', ifoda: 'P₂ = m · g₂', qoyish: '150 · 1,62', hisob: '243', javob: '243 N', xulosa: 'Oyda olti marta kam' }); assert.ok(u.hammasi, JSON.stringify(u.birinchi));
+});
+test('birlik ruscha va inglizcha yozilsa ham taniladi', () => {
+  for (const [j, v, b] of [['4,9 Н', 4.9, 'N'], ['1700 м', 1700, 'm'], ['9 дней', 9, 'kun'], ['9 days', 9, 'kun'], ['8 шт.', 8, 'ta'], ['6,3 мм', 6.3, 'mm'], ['340 м/с', 340, 'm/s']] as const) assert.ok(checkAnswer(j, v, b, 0.01).ok, j);
+  const j: Yechim = { ...B, berilgan: 'v = 340 м/с; t = 5 с', topish: 's', formula: 's = v·t', qoyish: '340 м/с · 5 с', hisob: '1700', javob: '1700 м', xulosa: 'Молния почти в двух километрах' }; const t = tashxis(M('m1-1-hm1'), j); assert.ok(t.hammasi, JSON.stringify(t.birinchi));
 });

@@ -3,13 +3,37 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { ayt, jimmi, matni, uzunligi, type Oqim } from '../ovoz/gapir.ts';
-import { T, uchTil, type Tarjimon, type Uch } from '../ui/uch.ts';
+import { T, soz, uchTil, type Tarjimon, type Uch } from '../ui/uch.ts';
 import { Kit } from './kit.ts';
 import { SAHNA71 } from './masala71.ts';
+import { SAHNA11, YOZUV11 } from './masala11.ts';
+import { SAHNA12, YOZUV12 } from './masala12.ts';
+import { SAHNA21, YOZUV21 } from './masala21.ts';
+import { SAHNA22, YOZUV22 } from './masala22.ts';
+import { SAHNA23, YOZUV23 } from './masala23.ts';
+import { SAHNA24, YOZUV24 } from './masala24.ts';
+import { SAHNA31, YOZUV31 } from './masala31.ts';
+import { SAHNA32, YOZUV32 } from './masala32.ts';
+import { SAHNA33, YOZUV33 } from './masala33.ts';
+import { SAHNA34, YOZUV34 } from './masala34.ts';
+import { SAHNA35, YOZUV35 } from './masala35.ts';
+import { SAHNA36, YOZUV36 } from './masala36.ts';
+import { SAHNA41, YOZUV41 } from './masala41.ts';
+import { SAHNA42, YOZUV42 } from './masala42.ts';
+import { SAHNA43, YOZUV43 } from './masala43.ts';
+import { SAHNA44, YOZUV44 } from './masala44.ts';
+import { SAHNA51, YOZUV51 } from './masala51.ts';
+import { SAHNA52, YOZUV52 } from './masala52.ts';
+import { SAHNA53, YOZUV53 } from './masala53.ts';
+import { SAHNA61, YOZUV61 } from './masala61.ts';
+import { SAHNA62, YOZUV62 } from './masala62.ts';
+import { SAHNA72, YOZUV72 } from './masala72.ts';
+import { SAHNA73, YOZUV73 } from './masala73.ts';
+import { SAHNA74, YOZUV74 } from './masala74.ts';
 type V3 = [number, number, number];
 export interface MasalaSahna { kadr: [number, V3, V3][]; davr: number; alt: Uch; quri: (k: Kit) => (q: number, t: number) => void }
-export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71 };
-const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'] };
+export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21, ...SAHNA22, ...SAHNA23, ...SAHNA24, ...SAHNA31, ...SAHNA32, ...SAHNA33, ...SAHNA34, ...SAHNA35, ...SAHNA36, ...SAHNA41, ...SAHNA42, ...SAHNA43, ...SAHNA44, ...SAHNA51, ...SAHNA52, ...SAHNA53, ...SAHNA61, ...SAHNA62, ...SAHNA72, ...SAHNA73, ...SAHNA74 };
+const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21, ...YOZUV22, ...YOZUV23, ...YOZUV24, ...YOZUV31, ...YOZUV32, ...YOZUV33, ...YOZUV34, ...YOZUV35, ...YOZUV36, ...YOZUV41, ...YOZUV42, ...YOZUV43, ...YOZUV44, ...YOZUV51, ...YOZUV52, ...YOZUV53, ...YOZUV61, ...YOZUV62, ...YOZUV72, ...YOZUV73, ...YOZUV74 };
 const kam = matchMedia('(prefers-reduced-motion: reduce)');
 
 class Chizgich {
@@ -21,7 +45,7 @@ class Chizgich {
   }
   och(S: MasalaSahna, host: HTMLElement, t: Tarjimon): void { this.yop(); const k = (this.kit = new Kit()), s = k.scene;
     // sahnadagi yozuvlar tanlangan tilda: birlik, o‘nli belgi va joy nomlari
-    const m = (x: string) => t(JOY[x] ?? [x, x, x]), y0 = k.yorliq.bind(k), e0 = k.ekran.bind(k); k.yorliq = (x, ...r) => y0(m(x), ...r); k.ekran = (...r) => { const e = e0(...r); return { mesh: e.mesh, set: (x, i) => e.set(m(x), i && m(i)) }; }; s.background = new THREE.Color(0xaeb6b8); s.environment = this.env; s.environmentIntensity = 0.55; const q = new THREE.DirectionalLight(0xfff1dd, 2.5); q.position.set(-1.4, 2.3, 1.8); q.castShadow = true; q.shadow.mapSize.set(1024, 1024); q.shadow.bias = -0.0004; q.shadow.normalBias = 0.002; q.shadow.radius = 4; Object.assign(q.shadow.camera, { left: -1.8, right: 1.8, top: 1.9, bottom: -1.5, near: 0.2, far: 8 }); s.add(q, q.target); this.S = S; this.erkin = false; this.yangila = S.quri(k); host.prepend(this.r.domElement); this.olcham(host); }
+    k.tilda((x) => x.split(': ').map((q) => (JOY[q] ? t(JOY[q]) : uchTil(host) ? soz(q) : q)).join(': ')); s.background = new THREE.Color(0xaeb6b8); s.environment = this.env; s.environmentIntensity = 0.55; const q = new THREE.DirectionalLight(0xfff1dd, 2.5); q.position.set(-1.4, 2.3, 1.8); q.castShadow = true; q.shadow.mapSize.set(1024, 1024); q.shadow.bias = -0.0004; q.shadow.normalBias = 0.002; q.shadow.radius = 4; Object.assign(q.shadow.camera, { left: -1.8, right: 1.8, top: 1.9, bottom: -1.5, near: 0.2, far: 8 }); s.add(q, q.target); this.S = S; this.erkin = false; this.yangila = S.quri(k); host.prepend(this.r.domElement); this.olcham(host); }
   yop(): void { const s = this.kit?.scene; if (!s) return; s.traverse((o) => { const m = o as THREE.Mesh; m.geometry?.dispose(); for (const x of m.material ? (Array.isArray(m.material) ? m.material : [m.material]) : []) { for (const v of Object.values(x)) if (v instanceof THREE.Texture && v !== this.env) v.dispose(); x.dispose(); } }); if (s.background instanceof THREE.Texture) s.background.dispose(); this.kit = null; this.yangila = null; }
   olcham(h: HTMLElement): void { const w = h.clientWidth, b = h.clientHeight; if (!w || !b) return; this.r.setSize(w, b); this.cam.aspect = w / b; this.cam.updateProjectionMatrix(); this.c.minDistance = 0.2; this.c.maxDistance = 6; }
   kadr(q: number): void { if (this.erkin) return; const K = this.S!.kadr; let i = 0; while (i < K.length - 2 && q > K[i + 1][0]) i++; const [q0, d0, g0] = K[i], [q1, d1, g1] = K[Math.min(K.length - 1, i + 1)], x = q1 > q0 ? Math.max(0, Math.min(1, (q - q0) / (q1 - q0))) : 0, e = x * x * (3 - 2 * x); this.b.set(...g0).lerp(this.a.set(...g1), e); this.c.target.copy(this.b); this.cam.position.set(...d0).lerp(this.a.set(...d1), e); if (this.cam.aspect < 1.3) this.cam.position.sub(this.b).multiplyScalar(Math.min(1.5, 1.3 / this.cam.aspect)).add(this.b); }

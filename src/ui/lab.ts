@@ -4,7 +4,7 @@ import { LabScene, type View } from '../scene/scene.ts';
 import { flatSvg } from '../scene/flat.ts';
 import { ayt, jimmi, jimlik, matni, type Oqim } from '../ovoz/gapir.ts';
 import { QADAMLAR } from './korsatma.ts';
-import { store, toNew } from './page.ts';
+import { store, yozuv } from './page.ts';
 import { T, uchTil } from './uch.ts';
 import glb from '../../public/lab.glb';
 
@@ -122,8 +122,8 @@ export function mountLab(root: HTMLElement): void {
   });
   $('#lb-line').addEventListener('click', (x) => { if (e.readings.length < 3) { $('#lb-out').textContent = 'Model chizig‘i uchta o‘lchovdan keyin ochiladi: avval o‘zingiz xulosa qiling.'; return; } line = !line; (x.currentTarget as HTMLElement).setAttribute('aria-pressed', String(line)); graph(); });
   if (window.self !== window.top) $('#lb-csv').remove(); // ko‘rish oynasi fayl yuklashni taqiqlaydi: u yerda «nusxalash» qoladi
-  else $('#lb-csv').addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([toNew(toCsv(e.readings))], { type: 'text/csv' })); a.download = 'massa-va-ogirlik.csv'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); $('#lb-out').textContent = 'CSV fayl saqlandi.'; });
-  $('#lb-copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(toNew(toCsv(e.readings))); $('#lb-out').textContent = 'CSV nusxalandi: jadval dasturiga qo‘ying.'; } catch { $('#lb-out').textContent = 'Brauzer nusxalashga ruxsat bermadi.'; } });
+  else $('#lb-csv').addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([yozuv(toCsv(e.readings))], { type: 'text/csv' })); a.download = 'massa-va-ogirlik.csv'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); $('#lb-out').textContent = 'CSV fayl saqlandi.'; });
+  $('#lb-copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(yozuv(toCsv(e.readings))); $('#lb-out').textContent = 'CSV nusxalandi: jadval dasturiga qo‘ying.'; } catch { $('#lb-out').textContent = 'Brauzer nusxalashga ruxsat bermadi.'; } });
   let sure = 0; $('#lb-clear').addEventListener('click', () => { if (Date.now() - sure > 4000) { sure = Date.now(); $('#lb-out').textContent = 'Hamma o‘lchov o‘chadi. Tasdiqlash uchun yana bir marta bosing.'; return; } e.clear(); checked = line = false; $('#lb-line').setAttribute('aria-pressed', 'false'); $('#lb-out').textContent = 'Jadval tozalandi.'; togri = false; table(); vazifa(); });
   // tosh massasini tekshirish (sahifadagi topshiriq)
   document.getElementById('tosh-form')?.addEventListener('submit', (x) => { x.preventDefault(); const v = num((document.getElementById('tosh-javob') as HTMLInputElement).value), o = document.getElementById('tosh-out')!; o.hidden = false; const ok = Math.abs(v - STONE_KG * 1000) <= 12.5; o.className = 'fbk ' + (ok ? 'ok' : 'no'); o.textContent = ok ? 'To‘g‘ri. Toshning massasi 250 g atrofida. Tarozida 200 g va 50 g tosh bilan tekshiring.' : Number.isNaN(v) ? 'Javobni grammda, son bilan yozing.' : Math.abs(v - 0.25) < 0.02 ? 'Bu kilogrammdagi qiymat. Grammga o‘tkazing.' : 'Mos kelmadi. Toshning Yerdagi og‘irligini o‘lchang va uni 9,8 N/kg ga bo‘ling.'; });

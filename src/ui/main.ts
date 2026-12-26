@@ -9,6 +9,7 @@ import { language } from './til.ts';
 import { tarjima } from './uch.ts';
 import { mountKonikma } from './konikma.ts';
 import { mountMasala3d } from '../lab/masala3d.ts';
+import { mountOqish } from '../ovoz/oqish.ts';
 /* Bitta hujjatli nusxada (ko‘rish sahifasi) bo‘limlar manzildagi # orqali almashadi. */
 function router(): void {
   const pages = [...document.querySelectorAll<HTMLElement>('[data-page]')]; if (!pages.length) return;
@@ -20,7 +21,7 @@ function start(): void {
   const lab = document.getElementById('lab7'); if (lab) mountLab(lab);
   const sinab = document.getElementById('sinab-lab'); if (sinab) mountSinab(sinab);
   document.querySelectorAll<HTMLElement>('[data-lab]').forEach((x) => { const L = LABS[x.dataset.lab!]; if (L) mountLabUy(x, L); else console.error('laboratoriya yo‘q: ' + x.dataset.lab); });
-  mountMasala3d(); mountCanvases(); mountNatija(); mountKonikma(); initPage(); language(); alphabet(); router(); document.documentElement.style.visibility = '';
+  mountOqish(); mountMasala3d(); mountCanvases(); mountNatija(); mountKonikma(); initPage(); language(); alphabet(); router(); document.documentElement.style.visibility = '';
   // animatsiyalar joylashgach balandlik o‘zgaradi: havoladagi bo‘limga qayta o‘tiladi
   const goal = location.hash && !document.querySelector('[data-page]') ? document.getElementById(location.hash.slice(1)) : null; if (goal) requestAnimationFrame(() => goal.scrollIntoView({ behavior: 'instant' }));
 }

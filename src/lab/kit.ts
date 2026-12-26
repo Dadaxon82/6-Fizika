@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
-import { toNew } from '../ui/page.ts';
+import { yozuv } from '../ui/page.ts';
 import type { Lab } from './tur.ts';
 import maysaT from '../../public/kn/maysa.webp'; import taxtaT from '../../public/kn/taxta.webp'; import gishtT from '../../public/kn/gisht_devor.webp';
 type V3 = [number, number, number]; type M = THREE.Material;
@@ -15,6 +15,8 @@ export class Kit {
   readonly scene = new THREE.Scene(); readonly T = THREE; private m = new Map<string, M>();
   add<O extends THREE.Object3D>(o: O, at?: V3, ota: THREE.Object3D = this.scene): O { if (at) o.position.set(...at); ota.add(o); return o; }
   guruh(at?: V3, ota?: THREE.Object3D): THREE.Group { return this.add(new THREE.Group(), at, ota); }
+  /** Sahnadagi yozuvlar (yorliq, ekran) tanlangan tilda chiqadi. */
+  tilda(t: (s: string) => string): void { const y = this.yorliq.bind(this), e = this.ekran.bind(this); this.yorliq = (x, ...r) => y(t(x), ...r); this.ekran = (...r) => { const k = e(...r); return { mesh: k.mesh, set: (x, i) => k.set(t(x), i && t(i)) }; }; }
   // ---------- ashyolar ----------
   rang(c: number | string, rough = 0.55, metal = 0, o: THREE.MeshPhysicalMaterialParameters = {}): THREE.MeshPhysicalMaterial { const k = JSON.stringify([c, rough, metal, o]); let x = this.m.get(k); if (!x) { x = new THREE.MeshPhysicalMaterial({ color: c, roughness: rough, metalness: metal, ...o }); this.m.set(k, x); } return x as THREE.MeshPhysicalMaterial; }
   get polat() { return this.rang(0xc9ced4, 0.24, 1); } get qora() { return this.rang(0x1b1e24, 0.5, 0.05, { clearcoat: 0.25 }); } get oq() { return this.rang(0xf1f2f0, 0.42, 0, { clearcoat: 0.3 }); } get jez() { return this.rang(0xc79a45, 0.28, 1); } get mis() { return this.rang(0xb8683f, 0.3, 1); }
@@ -49,12 +51,12 @@ export class Kit {
   /** Raqamli ekran: `set('23,4 °C')`. */
   ekran(w: number, h: number, at: V3, ota?: THREE.Object3D, rang = '#0b2a1c'): { mesh: THREE.Mesh; set: (s: string, izoh?: string) => void } {
     const c = document.createElement('canvas'); c.width = 512; c.height = Math.round((512 * h) / w); const x = c.getContext('2d')!, t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; const mesh = this.tekis(w, h, t, at, ota, true); mesh.castShadow = false; let old = '~';
-    return { mesh, set: (s, izoh = '') => { if (s + izoh === old) return; old = s + izoh; const H = c.height; x.fillStyle = '#b9cbb4'; x.fillRect(0, 0, 512, H); x.fillStyle = rang; x.textAlign = 'center'; x.textBaseline = 'middle'; const y = izoh ? H * 0.6 : H * 0.53; let p = H * (izoh ? 0.56 : 0.7); x.font = `700 ${p}px "JetBrains Mono",monospace`; while (x.measureText(toNew(s)).width > 470) x.font = `700 ${(p *= 0.93)}px "JetBrains Mono",monospace`; x.fillText(toNew(s), 256, y); if (izoh) { x.font = `600 ${H * 0.19}px Inter,Arial`; x.fillText(toNew(izoh), 256, H * 0.17); } t.needsUpdate = true; } };
+    return { mesh, set: (s, izoh = '') => { if (s + izoh === old) return; old = s + izoh; const H = c.height; x.fillStyle = '#b9cbb4'; x.fillRect(0, 0, 512, H); x.fillStyle = rang; x.textAlign = 'center'; x.textBaseline = 'middle'; const y = izoh ? H * 0.6 : H * 0.53; let p = H * (izoh ? 0.56 : 0.7); x.font = `700 ${p}px "JetBrains Mono",monospace`; while (x.measureText(yozuv(s)).width > 470) x.font = `700 ${(p *= 0.93)}px "JetBrains Mono",monospace`; x.fillText(yozuv(s), 256, y); if (izoh) { x.font = `600 ${H * 0.19}px Inter,Arial`; x.fillText(yozuv(izoh), 256, H * 0.17); } t.needsUpdate = true; } };
   }
   /** Raqamli o‘lchagich korpusi va ekrani. */
   olchagich(at: V3, nom: string, ota?: THREE.Object3D, k = 1) { const g = this.guruh(at, ota); g.scale.setScalar(k); this.quti(0.15, 0.1, 0.035, this.rang(0xe8e9e6, 0.4, 0, { clearcoat: 0.4 }), [0, 0.05, 0], g, 0.012); this.quti(0.13, 0.066, 0.004, this.qora, [0, 0.056, 0.0175], g); const e = this.ekran(0.12, 0.056, [0, 0.056, 0.0202], g); return { g, set: (s: string) => e.set(s, nom) }; }
   /** Matnli yorliq (qog‘oz). */
-  yorliq(s: string, w: number, at: V3, ota?: THREE.Object3D, fon = '#fffdf5', siyoh = '#1e293b') { const h = w * 0.26, t = kanvas(512, 133, (c) => { c.fillStyle = fon; c.fillRect(0, 0, 512, 133); c.fillStyle = siyoh; c.textAlign = 'center'; c.textBaseline = 'middle'; let p = 74; c.font = `700 ${p}px Inter,Arial`; while (c.measureText(toNew(s)).width > 480) c.font = `700 ${--p}px Inter,Arial`; c.fillText(toNew(s), 256, 70); }); return this.tekis(w, h, t, at, ota); }
+  yorliq(s: string, w: number, at: V3, ota?: THREE.Object3D, fon = '#fffdf5', siyoh = '#1e293b') { const h = w * 0.26, t = kanvas(512, 133, (c) => { c.fillStyle = fon; c.fillRect(0, 0, 512, 133); c.fillStyle = siyoh; c.textAlign = 'center'; c.textBaseline = 'middle'; let p = 74; c.font = `700 ${p}px Inter,Arial`; while (c.measureText(yozuv(s)).width > 480) c.font = `700 ${--p}px Inter,Arial`; c.fillText(yozuv(s), 256, 70); }); const m = this.tekis(w, h, t, at, ota); if ((window as unknown as { __yozuvsiz?: boolean }).__yozuvsiz) m.layers.disableAll(); return m; }
   /** Shisha stakan; `set(sath 0…1)` suyuqlik balandligi. */
   stakan(r: number, h: number, at: V3, suv: M = this.suyuq(), ota?: THREE.Object3D) { const g = this.guruh(at, ota); this.dastgoh([[0, 0], [r * 0.95, 0], [r, 0.006], [r, h], [r + 0.003, h + 0.002], [r - 0.002, h], [r - 0.003, 0.008], [0, 0.006]], this.shisha, undefined, g).renderOrder = 3; const s = this.sil(r - 0.004, r - 0.004, 1, suv, [0, 0, 0], g); s.renderOrder = 1; const set = (k: number) => { s.visible = k > 0.002; s.scale.y = Math.max(0.001, k * (h - 0.01)); s.position.y = 0.007 + s.scale.y / 2; }; set(0.6); return { g, suv: s, set }; }
   /** Shisha termometr: `set(T)`; shkala min…max. Pasti (0,0,0) nuqtada. */
@@ -73,13 +75,13 @@ export class Kit {
 export class Sahna {
   private r: THREE.WebGLRenderer; readonly kit = new Kit(); private cam = new THREE.PerspectiveCamera(34, 1.6, 0.02, 30); private c: OrbitControls;
   private dan: THREE.Vector3[] = []; private ga: THREE.Vector3[] = []; private k = 1; readonly yangila: ReturnType<Lab['quri']>; readonly sokin = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  constructor(private host: HTMLElement, private lab: Lab) {
+  constructor(private host: HTMLElement, private lab: Lab, tarjimon?: (s: string) => string) {
     const r = (this.r = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' })); r.setPixelRatio(Math.min(devicePixelRatio, 2)); r.toneMapping = THREE.NeutralToneMapping; r.toneMappingExposure = 0.92; r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap;
     const s = this.kit.scene; s.background = new THREE.Color(0xaeb6b8); const pm = new THREE.PMREMGenerator(r); s.environment = pm.fromScene(new RoomEnvironment(), 0.03).texture; s.environmentIntensity = 0.55;
     const q = new THREE.DirectionalLight(0xfff1dd, 2.4); q.position.set(-1.2, 1.9, 1.5); q.castShadow = true; q.shadow.mapSize.set(2048, 2048); q.shadow.bias = -0.0004; q.shadow.normalBias = 0.0015; q.shadow.radius = 4; Object.assign(q.shadow.camera, { left: -1.3, right: 1.3, top: 1.2, bottom: -1.2, near: 0.2, far: 6 }); s.add(q, q.target); q.name = 'quyosh';
     r.domElement.setAttribute('aria-hidden', 'true'); r.domElement.style.touchAction = 'pan-y pinch-zoom'; host.prepend(r.domElement);
     const c = (this.c = new OrbitControls(this.cam, r.domElement)); c.enableDamping = !this.sokin; c.enablePan = false; c.minDistance = 0.25; c.maxDistance = 4; c.maxPolarAngle = 1.55; c.minAzimuthAngle = -1.3; c.maxAzimuthAngle = 1.3; c.addEventListener('start', () => { this.k = 1; });
-    this.yangila = lab.quri(this.kit); this.shot(Object.keys(lab.kadr)[0], true); this.resize();
+    if (tarjimon) this.kit.tilda(tarjimon); this.yangila = lab.quri(this.kit); this.shot(Object.keys(lab.kadr)[0], true); this.resize();
   }
   shot(id: string, tez = false): void { const v = this.lab.kadr[id]; if (!v) return; const ga = new THREE.Vector3(...v.ga), dan = new THREE.Vector3(...v.dan); const w = this.host.clientWidth / Math.max(1, this.host.clientHeight); if (w < 1.25) dan.sub(ga).multiplyScalar(Math.min(1.9, 1.35 / w)).add(ga); this.dan = [this.cam.position.clone(), this.c.target.clone()]; this.ga = [dan, ga]; this.k = tez || this.sokin ? 0.999 : 0; if (tez) { this.cam.position.copy(dan); this.c.target.copy(ga); this.c.update(); } }
   key(k: string): boolean { const o = this.cam.position.clone().sub(this.c.target), s = new THREE.Spherical().setFromVector3(o); if (k === 'ArrowLeft') s.theta -= 0.12; else if (k === 'ArrowRight') s.theta += 0.12; else if (k === 'ArrowUp') s.phi = Math.max(0.15, s.phi - 0.1); else if (k === 'ArrowDown') s.phi = Math.min(1.55, s.phi + 0.1); else if (k === '+' || k === '=') s.radius *= 0.88; else if (k === '-') s.radius *= 1.13; else if (k === '0') { this.shot(Object.keys(this.lab.kadr)[0]); return true; } else return false; this.k = 1; this.cam.position.copy(this.c.target).add(o.setFromSpherical(s)); return true; }

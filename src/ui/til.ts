@@ -1,7 +1,8 @@
-/** Til almashtirgich (UZ / RU / EN). Tarjima bor joylar: sarlavha, bosh sahifa, «Natijalarim», pastki qator. Boshqa sahifalarda eslatma chiqadi. */
+/** Til almashtirgich (UZ / RU / EN). Tarjima bor joylar: sarlavha, bosh sahifa, «Natijalarim», pastki qator va til fayli bor mavzular (data-uch). Boshqa sahifalarda eslatma chiqadi. */
 import { store } from './page.ts';
 import { LUGAT } from './lugat.ts';
-const ESLATMA = ['', 'Эта страница пока доступна только на узбекском языке. Переведены главная страница и «Мои результаты».', 'This page is available only in Uzbek for now. The home page and “My results” are translated.'];
+import { soz } from './uch.ts';
+const ESLATMA = ['', 'Эта страница пока доступна только на узбекском языке.', 'This page is available only in Uzbek for now.'];
 const UNIT: Record<string, string> = { N: 'Н', kg: 'кг', g: 'г', mm: 'мм' };
 
 export function language(): void {
@@ -34,7 +35,7 @@ export function language(): void {
   const parts = [document.querySelector('.site-header'), document.querySelector('.footer'), ...[home, res].map((e) => e?.closest('[data-page]') ?? e?.closest('main'))].filter((e): e is Element => !!e);
   const mo = new MutationObserver((ms) => ms.forEach((m) => { if (m.type === 'characterData') walk(m.target); else m.addedNodes.forEach(walk); }));
   parts.forEach((p) => { p.classList.add('notranslate'); (p as HTMLElement).lang = code; walk(p); mo.observe(p, { childList: true, subtree: true, characterData: true }); });
-  document.title = tr(document.title) ?? document.title;
+  document.title = tr(document.title) ?? (document.querySelector('main > [data-uch]') ? soz(document.title) : document.title);
   // tarjimasi yo‘q sahifada eslatma
   const note = document.querySelector<HTMLElement>('.til-eslatma')!; note.textContent = ESLATMA[L]; note.lang = code;
   const upd = () => { const cur = document.querySelector('[data-page]:not([hidden])') ?? document.querySelector('main'); note.hidden = parts.some((p) => p === cur) || !!cur?.querySelector('[data-uch]'); };

@@ -20,7 +20,7 @@ Brauzer sinovi: `npm i -D playwright`, so‘ng `node tests/browser.mjs desktop|m
 Bitta mavzuni shu ko‘rinishga o‘tkazish (`<k>` — masalan `1-1`):
 1. Ovoz matni `src/content/ovoz/<k>.mjs`, yechim qadamlari `src/content/yechim/<k>.mjs`, 3D sahnalar `src/lab/masala….ts`, tarjima `src/content/til/<k>.mjs` (umumiy so‘zlar `til/umumiy.mjs` da). Tarjimasi yo‘q bo‘laklarni `node build.mjs` sanaydi, ro‘yxati: `TARJIMASIZ=yoq.json node build.mjs`.
 2. `node tools/oqish.mjs <k>` — sahifalardan o‘qib berish matnini oladi (`src/ovoz/oqish/<k>.json`).
-3. `python tools/ovoz_sintez.py <k> <uz|ru|en> <wav papkasi>` — ovozni yaratadi va nutqni taniydigan dastur bilan solishtiradi, `python tools/ovoz.py <k> <wav papkasi>` — mp3 (`public/ovoz`) va vaqtlar ro‘yxati (`src/ovoz/manifest/<k>.json`). Matn o‘zgarsa, eski yozuv ulanmaydi va yig‘ish ogohlantiradi.
+3. `python tools/ovoz_sintez.py <k> <uz|ru|en> <wav papkasi>` — ovozni yaratadi va nutqni taniydigan dastur bilan solishtiradi, `python tools/ovoz.py <k> <wav papkasi>` — mp3 (`dist/ovoz-…`) va vaqtlar ro‘yxati (`src/ovoz/manifest/<k>.json`). Matn o‘zgarsa, eski yozuv ulanmaydi va yig‘ish ogohlantiradi.
 4. `MAVZU=<k> node tests/sahna.mjs public` — sahnalarning boshlang‘ich suratlari, `node build.mjs`.
 5. Sinov: `MAVZU=<k> node tests/til.mjs`, `MAVZU=<k> node tests/ovozli.mjs [oqish|lab|daftar|ekran]`; 7.1 uchun `node tests/v3.mjs`.
 

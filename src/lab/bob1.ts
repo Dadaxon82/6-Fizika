@@ -49,14 +49,8 @@ const lab12: Lab = {
   xulosa: (q) => { const m = (j: string) => { const v = q.filter((r) => r.p.joy === j && r.p.bal === 1.5 && r.t >= 179).map((r) => r.v[0]); return v.length ? { o: v.reduce((a, b) => a + b, 0) / v.length, s: Math.max(...v) - Math.min(...v), n: v.length } : null; }, a = m('soya'), b = m('quyosh'); if (!a || !b) return 'Ikkala joyda ham 1,5 m balandlikda, 180 s kutib o‘lchang: shunda solishtirish adolatli bo‘ladi.'; return `O‘rtacha: soyada ${sm(a.o)} °C (${a.n} o‘lchov, tarqoqlik ${sm(a.s)}), quyoshda ${sm(b.o)} °C (${b.n} o‘lchov, tarqoqlik ${sm(b.s)}). Joylar orasidagi farq ${sm(b.o - a.o)} °C. U tarqoqlikdan kattami?`; },
   kadr: { umumiy: { nom: 'Umumiy', dan: [0.1, 1.0, 3.0], ga: [0, 0.6, 0] }, ekran: { nom: 'Ekran', dan: [0.0, 0.42, 0.95], ga: [0, 0.3, 0.35] } },
   holat: (p, t) => `${p.joy === 'soya' ? 'daraxt soyasida' : 'ochiq quyoshda'}, ${sm(Number(p.bal))} m, ${t < 1 ? 'datchik tayyor' : t < 120 ? 'ko‘rsatish hali o‘zgaryapti' : 'ko‘rsatish barqaror'}`,
-  korsat: [
-    { t: 'Savol: quyoshli joyda havo soyadagidan necha gradus issiq? Bitta raqamli termometr va ikki joy bor.' },
-    { t: 'Adolatli sinovda faqat bitta narsa o‘zgaradi: joy. Datchik balandligi, kutish vaqti va asbob bir xil qoladi. Balandlik 1,5 m.', hi: 'bal' },
-    { t: 'Soyada o‘lchashni boshlaymiz. Son avval tez, keyin sekin o‘zgaradi: datchik havo haroratiga yetib olishi kerak.', p: { joy: 'soya', bal: 1.5 }, run: 'boshla', shot: 'ekran' },
-    { t: '180 sekund o‘tdi, son barqaror. Endi yozamiz. Erta yozilgan son joyning emas, datchikning holatini ko‘rsatadi.', run: 'yoz', hi: 'form' },
-    { t: 'O‘sha joyda yana o‘lchaymiz: «Yangi urinish». Natija ozgina boshqacha chiqdi. Bu odatiy hol: shabada va datchik har safar bir xil bo‘lmaydi.', p: { joy: 'soya' }, run: 'yoz', hi: 'tab' },
-    { t: 'Endi faqat joyni almashtiramiz: quyosh. Balandlik ham, kutish vaqti ham o‘sha-o‘sha.', p: { joy: 'quyosh' }, run: 'boshla', shot: 'ekran', hi: 'joy' },
-    { t: 'Qiymatni yozamiz. Har joyda kamida uch o‘lchov kerak, keyin o‘rtachalar solishtiriladi. Joylar farqi tarqoqlikdan katta bo‘lsa, xulosaga ishonsa bo‘ladi. Endi navbat sizga.', run: 'yoz' }],
+  // matn va ovoz: src/content/ovoz/1-2.mjs (lab.l1…l7)
+  korsat: [{}, { hi: 'bal' }, { p: { joy: 'soya', bal: 1.5 }, run: 'boshla', shot: 'ekran', vaqt: [0, 20, 110, 180] }, { run: 'yoz', hi: 'form' }, { p: { joy: 'soya' }, run: 'yoz', hi: 'tab' }, { p: { joy: 'quyosh' }, run: 'boshla', shot: 'ekran', hi: 'joy', vaqt: [0, 30, 120, 180] }, { run: 'yoz' }],
   quri: (k) => { const T = k.T; k.dala(k.surat('maysa', [9, 9]), '#4a90d9', '#e4eef5'); const man = new T.TextureLoader().load(dala); man.colorSpace = T.SRGBColorSpace; const fon = k.tekis(10, 4, man, [0, 1.45, -3.4], undefined, true); (fon.material as unknown as { fog: boolean }).fog = false; fon.castShadow = false;
     k.daraxt([-0.85, 0, -0.35], 1.5);
     const st = k.guruh([-0.75, 0, 0.15]); k.quti(0.18, 0.015, 0.18, k.qora, [0, 0.008, 0], st); k.sil(0.009, 0.009, 0.72, k.polat, [0, 0.36, 0], st, 20); const d = k.guruh([0, 0.6, 0.02], st); for (let i = 0; i < 5; i++) k.sil(0.05, 0.05, 0.007, k.oq, [0, i * 0.014, 0.03], d); k.sil(0.012, 0.012, 0.07, k.qora, [0, 0.03, 0.03], d);

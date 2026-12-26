@@ -11,7 +11,6 @@ const common = { bundle: true, minify: true, target: ['es2022'], legalComments: 
 await build({ ...common, entryPoints: { app: 'src/ui/main.ts' }, outdir: 'dist', format: 'iife', loader: { '.glb': 'binary', '.webp': 'dataurl' } });
 await build({ ...common, stdin: { contents: ['fonts', 'base', 'fizika6', 'yechim'].map((f) => `@import "./src/style/${f}.css";`).join('\n'), resolveDir: '.', loader: 'css' }, outfile: 'dist/style.css', loader: { '.woff2': 'dataurl' } });
 for (const r of fs.readdirSync('public').filter((x) => /^(foto|sahna)-/.test(x) || [mavzu, mashq, oq, man].some((m) => m.sections.some((k) => k.html.includes(`src="${x}"`))))) fs.copyFileSync('public/' + r, 'dist/' + r);
-for (const r of fs.existsSync('public/ovoz') ? fs.readdirSync('public/ovoz') : []) fs.copyFileSync('public/ovoz/' + r, 'dist/ovoz-' + r); // ovoz-<guruh>-<til>.mp3
 const ver = Date.now().toString(36); // keshdagi eski modul yangisi bilan aralashmasin
 const NAV = [['index.html', 'Mavzular'], ['laboratoriyalar.html', '3D laboratoriya'], ['masalalar.html', 'Masalalar'], ['natijalarim.html', 'Natijalarim'], ['oqituvchi.html', 'O‘qituvchi uchun'], ['manbalar.html', 'Darslik haqida']];
 const atom = '<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="20" ry="8"/><ellipse cx="24" cy="24" rx="20" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="8" transform="rotate(120 24 24)"/><circle cx="24" cy="24" r="3.6"/></svg>';

@@ -7,8 +7,16 @@ k, til, chiq = sys.argv[1], sys.argv[2], pathlib.Path(sys.argv[3]); b, jami = ma
 TTS = pathlib.Path(os.environ.get('TTS', '/opt/tts')); TUR = pathlib.Path(__file__).resolve().parent.parent; N = int(os.environ.get('N', '2')); D = chiq / til; D.mkdir(parents=True, exist_ok=True)
 matn = json.loads(subprocess.run(['node', '-e', f"import('./src/content/tarjima.mjs').then(async (m) => console.log(JSON.stringify(m.ovozMatni('{k}', await m.papka('ovoz')))))"], cwd=TUR, capture_output=True, text=True, check=True).stdout)
 H = {f'{g}/{id}/{n}': x for g, T in matn.items() for id, G in T.get(til, {}).items() for n, x in enumerate(G)}
+# matni o‘zgarmagan guruhning mp3 i tayyor: qayta yaratilmaydi (HAMMASI=1 — baribir yaratish)
+MAN = TUR / f'src/ovoz/manifest/{k}.json'; man = json.loads(MAN.read_text('utf8')) if MAN.exists() and not os.environ.get('HAMMASI') else {}
+def matni(X):
+    r = {}
+    for i, x in X: r[i] = (r.get(i, '') + ' ' + x).strip()
+    return r
+def tayyor(g): c = man.get(g, {}).get(til, {}).get('c'); return c is not None and matni([(i, x[1]) for i, G in c.items() for x in G]) == matni([(q[len(g) + 1:].rsplit('/', 1)[0], x[1]) for q, x in H.items() if q.rsplit('/', 2)[0] == g])
+eski = {g for g in {q.rsplit('/', 2)[0] for q in H} if tayyor(g)}; H = {q: x for q, x in H.items() if q.rsplit('/', 2)[0] not in eski}
 nom = lambda m: D / f"{hashlib.sha1(m.encode()).hexdigest()[:16]}.wav"
-(chiq / f'{til}.json').write_text(json.dumps({q: {'f': str(nom(x[1])), 'y': x[0], 'm': x[1], **({'b': x[2]} if len(x) > 2 else {})} for q, x in H.items()}, ensure_ascii=False), 'utf8')
+(chiq / f'{k}-{til}.json').write_text(json.dumps({q: {'f': str(nom(x[1])), 'y': x[0], 'm': x[1], **({'b': x[2]} if len(x) > 2 else {})} for q, x in H.items()}, ensure_ascii=False), 'utf8')
 ish = sorted({x[1] for x in H.values()}); ish = [m for i, m in enumerate(ish) if i % jami == b - 1 and not nom(m).exists()]
 
 def sof(s): return re.sub(r'[^\w ]|_', '', re.sub("[‘’ʻʼ'`]", '', unicodedata.normalize('NFC', s.lower().replace('ё', 'е')).replace('-', ' '))).split()

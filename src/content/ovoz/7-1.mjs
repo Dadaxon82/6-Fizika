@@ -35,4 +35,10 @@ export default {
     S11: ['Lift tomiga eng ko‘pi [400 kg|to‘rt yuz kilogramm] yoki besh kishi deb yozilgan. Liftga to‘rt yo‘lovchi va bitta muzlatkich kirdi. Ularning jami massasi necha kilogramm?', 'В лифте написано: не более [400 kg|четырёхсот килограммов] или пять человек. В лифт вошли четыре пассажира и внесли холодильник. Какова их общая масса?', 'A sign in the lift says no more than [400 kg|four hundred kilograms] or five people. Four passengers and a fridge are now inside. What is their total mass?'],
     S12: ['Uy prujinasi yoki rezinadan dinamometr yasang. Shkalani qanday belgilaysiz?', 'Сделайте динамометр из домашней пружины или резинки. Как вы нанесёте шкалу?', 'Build a dynamometer from a household spring or a rubber band. How will you mark the scale?'],
   },
+  /** Sahifa matnini o‘qib berishda umumiy qoida to‘g‘ri o‘qiy olmaydigan bo‘laklar (tools/oqish.mjs). */
+  oqish: {
+    uz: { 'g birligi N/kg': 'ge kattaligi nyuton taqsim kilogrammda o‘lchanadi', 'Bu son g harfi bilan': 'Bu son ge harfi bilan', 'va g o‘zgarmaganda': 'va ge o‘zgarmaganda', 'Xulosam': 'Mening xulosam', 'Sun’iy intellekt (SI)': 'Sun’iy intellekt', '«Artemis II»': '«Artemis ikki»', 'STEAM': 'Stim', 'AxEMU': 'Aksemyu', 'SLAMMD': 'Slemmd', 'ARGOS': 'Argos', 'Tortish kuchi bor, tayanchga': '¦Tortish kuchi bor, tayanchga', '«Massa ikki barobar': '¦«Massa ikki barobar', '«Chang’e-6»': '«Chan’e olti»' },
+    ru: { 'единица g — Н/кг': 'жэ измеряют в ньютонах на килограмм', '«Axiom Space»': '«Аксиом Спейс»', '«Artemis II»': '«Артемида два»', '«Sortie»': '«Сорти»', 'AxEMU': 'Аксему', 'ARGOS': 'Аргос', 'SLAMMD': 'Слэммд', 'близок к 1 Н': 'близок к одному ньютону', 'равен 2 кг × 9,8 Н/кг = 19,6 Н': 'два умножить на 9,8, то есть 19,6 Н', 'Это число обозначают буквой g:': 'Это число обозначают буквой жэ.', 'сила равна 1 Н': 'сила равна одному ньютону', 'и g не меняется': 'и жэ не меняется', 'вместо 100 г': 'вместо ста граммов' },
+    en: { 'g is in N/kg': 'g is in newtons per kilogram', 'Artemis II': 'Artemis Two', 'AxEMU': 'Ax E M U', 'China’s Chang’e-6': 'the Chinese probe Chang-uh Six', 'STEAM': 'Steam', 'SLAMMD': 'Slammed', 'ARGOS': 'Argos' },
+  },
 };

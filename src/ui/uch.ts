@@ -25,6 +25,8 @@ const harfli = (s: string) => /\p{L}{3}/u.test(s);
 const RAQAM = /\d+(?:[.,]\d+)?/g;
 let lugat: Record<string, [string, string]> = {}; const yoq = new Set<string>(), chiqdi = new Set<string>(); // chiqdi: tarjima natijalari, ular qayta tarjima qilinmaydi
 const qolip = (s: string): string | null => { const ich = s.match(/^«([^»]*)»(.*)$/), m = ich && lugat['«*»' + ich[2]]; if (m) return m[til() - 1].replace('*', () => ich[1]); const n = s.match(RAQAM) ?? [], d = lugat[s] ?? lugat[s.replace(RAQAM, '#')]; if (!d) return null; let i = 0; return d[til() - 1].replace(/\$(\d)/g, (_, k: string) => n[Number(k) - 1] ?? '').replace(/#/g, () => n[i++] ?? ''); };
+/** Teglar bilan yozilgan blok: «<b>a)</b> » bandi matni alohida qidiriladi. */
+const blok = (k: string): string | null => { const m = k.match(/^(<b>[a-d]\)<\/b> )(.+)$/s), y = lugat[k]?.[til() - 1] ?? qolip(m ? m[2] : k); return y && (m && !lugat[k] ? m[1] + y : y); };
 /** Dastur chiqaradigan yozuv. Kalitda sonlar «#» bilan almashadi; topilmasa gap va «;» bo‘yicha bo‘laklab tarjima qilinadi. */
 export function soz(s: string): string {
   const L = til(); if (!L) return s; const k = s.trim(); if (!k || chiqdi.has(k)) return s; let r = qolip(k);
@@ -47,7 +49,7 @@ export function tarjima(): void {
     q.lang = TILLAR[L]; q.classList.add('notranslate');
     const statik = (el: Element): void => {
       if (el.matches('textarea')) atr(el, soz); if (el.matches(TAYYOR)) return; atr(el, soz);
-      if ([...el.childNodes].some((n) => n.nodeType === 3 && n.nodeValue!.trim())) { const k = el.innerHTML.trim().replace(/\s+/g, ' '), d = lugat[k]; if (d) { el.innerHTML = bezakHtml(d[L - 1], L); chiqdi.add(el.textContent!.trim()); el.querySelectorAll('*').forEach((x) => atr(x, soz)); return; } if (!k.includes('<')) { el.textContent = soz(el.textContent!); return; } if (harfli(el.textContent!)) { yoq.add(k); el.querySelectorAll('*').forEach((x) => atr(x, soz)); return; } el.childNodes.forEach((n) => { if (n.nodeType === 3) n.nodeValue = bezak(n.nodeValue!, L); }); }
+      if ([...el.childNodes].some((n) => n.nodeType === 3 && n.nodeValue!.trim())) { const k = el.innerHTML.trim().replace(/\s+/g, ' '), d = blok(k); if (d) { el.innerHTML = bezakHtml(d, L); chiqdi.add(el.textContent!.trim()); el.querySelectorAll('*').forEach((x) => atr(x, soz)); return; } if (!k.includes('<')) { el.textContent = soz(el.textContent!); return; } if (harfli(el.textContent!)) { yoq.add(k); el.querySelectorAll('*').forEach((x) => atr(x, soz)); return; } el.childNodes.forEach((n) => { if (n.nodeType === 3) n.nodeValue = bezak(n.nodeValue!, L); }); }
       [...el.children].forEach(statik);
     };
     statik(q);

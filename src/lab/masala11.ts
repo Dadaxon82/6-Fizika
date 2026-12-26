@@ -2,9 +2,9 @@
 import type { Kit } from './kit.ts';
 import type { MasalaSahna } from './masala3d.ts';
 import dala from '../../public/kn/manzara_yer.webp';
-type V3 = [number, number, number]; type G = ReturnType<Kit['guruh']>; type Uch = readonly [string, string, string];
-const cl = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x)), sil = (q: number, a: number, b: number) => { const x = cl((q - a) / (b - a)); return x * x * (3 - 2 * x); };
-const son = (x: number, d = 1) => x.toFixed(d).replace('.', ',');
+export type V3 = [number, number, number]; type G = ReturnType<Kit['guruh']>; export type Uch = readonly [string, string, string];
+export const cl = (x: number, a = 0, b = 1) => Math.max(a, Math.min(b, x)), sil = (q: number, a: number, b: number) => { const x = cl((q - a) / (b - a)); return x * x * (3 - 2 * x); };
+export const son = (x: number, d = 1) => x.toFixed(d).replace('.', ',');
 /** Sahnadagi yozuvlarning tarjimasi (kalit — o‘zbekcha yozuv). */
 export const YOZUV11: Record<string, Uch> = {
   ertalab: ['ertalab', 'утро', 'morning'], kechqurun: ['kechqurun', 'вечер', 'evening'], yanvar: ['yanvar', 'январь', 'January'], fevral: ['fevral', 'февраль', 'February'], mart: ['mart', 'март', 'March'],
@@ -16,9 +16,9 @@ export const YOZUV11: Record<string, Uch> = {
 
 // ---------- momaqaldiroq ----------
 const bulutT = (k: Kit, rang: [number, number, number], urug = 7) => k.chizma(1024, 384, (c) => { const r = k.tasodif(urug); c.clearRect(0, 0, 1024, 384); for (let i = 0; i < 260; i++) { const a = r() * 2 - 1, x = 512 + 400 * a, y = 235 - (1 - a * a) * 130 * r() + 30 * r(), R = 34 + 60 * r() * (1 - 0.5 * Math.abs(a)), o = (y - 90) / 190, g = c.createRadialGradient(x, y - R * 0.3, 1, x, y, R), v = rang.map((z) => Math.round(z * (1.25 - 0.6 * o))); g.addColorStop(0, `rgba(${v},.55)`); g.addColorStop(1, `rgba(${v},0)`); c.fillStyle = g; c.beginPath(); c.arc(x, y, R, 0, 7); c.fill(); } });
-const bulut = (k: Kit, w: number, at: V3, rang: [number, number, number], urug?: number) => { const m = k.mesh(new k.T.PlaneGeometry(w, w * 0.375), new k.T.MeshBasicMaterial({ map: bulutT(k, rang, urug), transparent: true, depthWrite: false, fog: false }), at); m.castShadow = m.receiveShadow = false; return m; };
+export const bulut = (k: Kit, w: number, at: V3, rang: [number, number, number], urug?: number) => { const m = k.mesh(new k.T.PlaneGeometry(w, w * 0.375), new k.T.MeshBasicMaterial({ map: bulutT(k, rang, urug), transparent: true, depthWrite: false, fog: false }), at); m.castShadow = m.receiveShadow = false; return m; };
 /** Ochiq dala, orqada haqiqiy manzara surati. xira = 1 — momaqaldiroq oldidan qorong‘i. */
-const ochiq = (k: Kit, xira = 0) => {
+export const ochiq = (k: Kit, xira = 0) => {
   const T = k.T; k.dala(k.surat('maysa', [9, 9], 0.95, xira ? 0x8d9a92 : 0xffffff), xira ? '#2a333f' : '#5b9bd8', xira ? '#8593a0' : '#dfeaf2');
   const t = new T.TextureLoader().load(dala); t.colorSpace = T.SRGBColorSpace; const f = k.mesh(new T.PlaneGeometry(16, 5), new T.MeshBasicMaterial({ map: t, color: xira ? 0x5f6a78 : 0xffffff, fog: false }), [0, 1.7, -6.2]); f.castShadow = f.receiveShadow = false; if (xira) k.scene.environmentIntensity = 0.32; return f;
 };
@@ -28,9 +28,9 @@ const chaqin = (k: Kit, tepa: V3, past: V3, urug = 3) => {
   const P = yol(tepa, past, 11, 0.34, 0.013); yol(P[4], [P[4][0] - 0.6, P[4][1] - 0.75, P[4][2]], 5, 0.18, 0.006); yol(P[6], [P[6][0] + 0.45, P[6][1] - 0.55, P[6][2]], 4, 0.15, 0.005); g.visible = false; return g;
 };
 /** Yer bo‘ylab tarqalayotgan tovush to‘lqini. */
-const tolqin = (k: Kit, at: V3, rang = 0xffd166) => { const T = k.T, X = Array.from({ length: 4 }, (_, i) => { const m = new T.Mesh(new T.RingGeometry(0.985, 1, 96), new T.MeshBasicMaterial({ color: rang, transparent: true, opacity: 0.85 - i * 0.2, side: T.DoubleSide, depthWrite: false, fog: false })); m.rotation.x = -Math.PI / 2; return k.add(m, [at[0], at[1] + 0.012, at[2]]); }); return (R: number) => X.forEach((m, i) => { const s = R - i * 0.13; m.visible = R > 0 && s > 0.05; m.scale.setScalar(Math.max(0.001, s)); }); };
+export const tolqin = (k: Kit, at: V3, rang = 0xffd166) => { const T = k.T, X = Array.from({ length: 4 }, (_, i) => { const m = new T.Mesh(new T.RingGeometry(0.985, 1, 96), new T.MeshBasicMaterial({ color: rang, transparent: true, opacity: 0.85 - i * 0.2, side: T.DoubleSide, depthWrite: false, fog: false })); m.rotation.x = -Math.PI / 2; return k.add(m, [at[0], at[1] + 0.012, at[2]]); }); return (R: number) => X.forEach((m, i) => { const s = R - i * 0.13; m.visible = R > 0 && s > 0.05; m.scale.setScalar(Math.max(0.001, s)); }); };
 /** Yog‘och ustundagi sekundomer: aylana shkala, mil va raqamli oyna. */
-const sekundomer = (k: Kit, at: V3, max = 12, R = 0.13) => {
+export const sekundomer = (k: Kit, at: V3, max = 12, R = 0.13) => {
   const g = k.guruh(at); k.sil(0.028, 0.034, 0.5, k.yogoch('#7d5a36'), [0, 0.25, -0.03], g, 16); const b = k.guruh([0, 0.5 + R, 0], g), u = k.sil(R, R, 0.036, k.qora, undefined, b, 64); u.rotation.x = Math.PI / 2; const h = k.mesh(new k.T.TorusGeometry(R, 0.008, 16, 80), k.polat, [0, 0, 0.018], b); h.castShadow = false; k.sil(0.014, 0.014, 0.03, k.polat, [0, R + 0.018, 0], b, 24);
   const t = k.chizma(512, 512, (c) => { c.fillStyle = '#fcfcf8'; c.beginPath(); c.arc(256, 256, 256, 0, 7); c.fill(); c.translate(256, 256); c.fillStyle = '#111827'; c.textAlign = 'center'; c.textBaseline = 'middle'; for (let i = 0; i < max * 5; i++) { const a = (i / (max * 5)) * 2 * Math.PI; c.save(); c.rotate(a); c.fillRect(-2, -244, i % 5 ? 3 : 7, i % 5 ? 16 : 30); c.restore(); if (!(i % 5)) { c.font = '700 50px Inter,Arial'; c.fillText(String(i / 5), 184 * Math.sin(a), -184 * Math.cos(a)); } } });
   const d = k.mesh(new k.T.CircleGeometry(R * 0.96, 64), new k.T.MeshStandardMaterial({ map: t, roughness: 0.6 }), [0, 0, 0.0192], b); d.castShadow = false; const e = k.ekran(R * 0.72, R * 0.27, [0, -R * 0.36, 0.0205], b), mil = k.guruh([0, 0, 0.024], b); k.quti(0.006, R * 0.8, 0.003, k.rang(0xdc2626, 0.4), [0, R * 0.32, 0], mil); k.sil(0.009, 0.009, 0.006, k.rang(0xdc2626, 0.4), undefined, mil, 24).rotation.x = Math.PI / 2; b.rotation.x = -0.06;
@@ -46,13 +46,13 @@ const momaqaldiroq = (V: [number, number, number, number][]) => (k: Kit) => {
 
 // ---------- asboblar ----------
 /** Mis gardishli barometr: 700…740 mm Hg. */
-const barometr = (k: Kit, at: V3, R = 0.2, ota?: G) => {
+export const barometr = (k: Kit, at: V3, R = 0.2, ota?: G) => {
   const g = k.guruh(at, ota), A = (p: number) => ((p - 720) / 20) * 2.35; const u = k.sil(R, R, 0.05, k.yogoch('#6b4226'), undefined, g, 72); u.rotation.x = Math.PI / 2; k.mesh(new k.T.TorusGeometry(R * 0.9, 0.012, 20, 96), k.jez, [0, 0, 0.026], g).castShadow = false;
   const t = k.chizma(1024, 1024, (c) => { c.fillStyle = '#fbf8ee'; c.fillRect(0, 0, 1024, 1024); c.translate(512, 512); c.fillStyle = '#111827'; c.textAlign = 'center'; c.textBaseline = 'middle'; for (let p = 700; p <= 740; p++) { const a = A(p), b = p % 5 === 0; c.save(); c.rotate(a); c.fillRect(-3, -490, b ? 8 : 5, b ? 70 : 42); c.restore(); if (p % 10 === 0) { c.font = '700 78px Inter,Arial'; c.fillText(String(p), 345 * Math.sin(a), -345 * Math.cos(a)); } } c.font = '600 60px Inter,Arial'; c.fillText('mm Hg', 0, 210); });
   const d = k.mesh(new k.T.CircleGeometry(R * 0.86, 72), new k.T.MeshStandardMaterial({ map: t, roughness: 0.55 }), [0, 0, 0.0262], g); d.castShadow = false; const mil = k.guruh([0, 0, 0.031], g); k.quti(0.007, R * 0.86, 0.003, k.rang(0x111827, 0.4), [0, R * 0.32, 0], mil); k.sil(0.014, 0.014, 0.008, k.jez, undefined, mil, 32).rotation.x = Math.PI / 2;
   return { g, set: (p: number) => { mil.rotation.z = -A(p); } };
 };
-const soatlik = (k: Kit, at: V3, R = 0.17) => { const g = k.guruh(at), u = k.sil(R, R, 0.03, k.qora, undefined, g, 72); u.rotation.x = Math.PI / 2; const t = k.chizma(512, 512, (c) => { c.fillStyle = '#fff'; c.fillRect(0, 0, 512, 512); c.translate(256, 256); c.fillStyle = '#111827'; c.textAlign = 'center'; c.textBaseline = 'middle'; for (let i = 0; i < 60; i++) { c.save(); c.rotate((i / 60) * 2 * Math.PI); c.fillRect(-2, -240, i % 5 ? 3 : 7, i % 5 ? 12 : 26); c.restore(); } c.font = '700 54px Inter,Arial'; for (let i = 1; i <= 12; i++) { const a = (i / 12) * 2 * Math.PI; c.fillText(String(i), 178 * Math.sin(a), -178 * Math.cos(a)); } }); k.mesh(new k.T.CircleGeometry(R * 0.93, 72), new k.T.MeshStandardMaterial({ map: t, roughness: 0.6 }), [0, 0, 0.0155], g).castShadow = false; const mil = (L: number, w: number, z: number) => { const m = k.guruh([0, 0, z], g); k.quti(w, L, 0.003, k.qora, [0, L * 0.42, 0], m); return m; }, s = mil(R * 0.52, 0.012, 0.019), d = mil(R * 0.78, 0.007, 0.023); return { g, set: (h: number) => { s.rotation.z = (-h / 12) * 2 * Math.PI; d.rotation.z = -h * 2 * Math.PI; } }; };
+export const soatlik = (k: Kit, at: V3, R = 0.17) => { const g = k.guruh(at), u = k.sil(R, R, 0.03, k.qora, undefined, g, 72); u.rotation.x = Math.PI / 2; const t = k.chizma(512, 512, (c) => { c.fillStyle = '#fff'; c.fillRect(0, 0, 512, 512); c.translate(256, 256); c.fillStyle = '#111827'; c.textAlign = 'center'; c.textBaseline = 'middle'; for (let i = 0; i < 60; i++) { c.save(); c.rotate((i / 60) * 2 * Math.PI); c.fillRect(-2, -240, i % 5 ? 3 : 7, i % 5 ? 12 : 26); c.restore(); } c.font = '700 54px Inter,Arial'; for (let i = 1; i <= 12; i++) { const a = (i / 12) * 2 * Math.PI; c.fillText(String(i), 178 * Math.sin(a), -178 * Math.cos(a)); } }); k.mesh(new k.T.CircleGeometry(R * 0.93, 72), new k.T.MeshStandardMaterial({ map: t, roughness: 0.6 }), [0, 0, 0.0155], g).castShadow = false; const mil = (L: number, w: number, z: number) => { const m = k.guruh([0, 0, z], g); k.quti(w, L, 0.003, k.qora, [0, L * 0.42, 0], m); return m; }, s = mil(R * 0.52, 0.012, 0.019), d = mil(R * 0.78, 0.007, 0.023); return { g, set: (h: number) => { s.rotation.z = (-h / 12) * 2 * Math.PI; d.rotation.z = -h * 2 * Math.PI; } }; };
 type Belgi = 'quyosh' | 'bulut' | 'yomgir' | 'tuman' | 'ha' | 'yoq';
 const belgiChiz = (c: CanvasRenderingContext2D, b: Belgi) => {
   const bul = (rang: string) => { c.fillStyle = rang; for (const [x, y, R] of [[46, 74, 18], [66, 64, 24], [88, 74, 17]]) { c.beginPath(); c.arc(x, y, R, 0, 7); c.fill(); } c.fillRect(46, 72, 44, 20); }; c.lineCap = 'round';
@@ -61,24 +61,24 @@ const belgiChiz = (c: CanvasRenderingContext2D, b: Belgi) => {
   else { c.strokeStyle = b === 'ha' ? '#15803d' : '#c81e1e'; c.lineWidth = 11; c.beginPath(); if (b === 'ha') { c.moveTo(38, 76); c.lineTo(58, 98); c.lineTo(96, 48); } else { c.moveTo(42, 50); c.lineTo(92, 100); c.moveTo(92, 50); c.lineTo(42, 100); } c.stroke(); }
 };
 /** Devordagi varaqli kalendar: har kun bitta varaq, birin-ketin ochiladi. */
-const kalendar = (k: Kit, at: V3, ustun: number, B: Belgi[], nom = '', w = 0.115) => {
+export const kalendar = (k: Kit, at: V3, ustun: number, B: Belgi[], nom = '', w = 0.115) => {
   const q = w * 1.07, n = Math.ceil(B.length / ustun), W = ustun * q + 0.05, H = n * q + 0.05, g = k.guruh(at); k.quti(W, H + (nom ? 0.09 : 0), 0.018, k.dona('#b98a56', 0.18, [2, 2], 2), [0, nom ? 0.045 : 0, 0], g, 0.006); if (nom) k.yorliq(nom, 0.27, [0, H / 2 + 0.035, 0.0105], g);
   const X = B.map((b, i) => { const t = k.chizma(132, 132, (c) => { c.fillStyle = '#fffef9'; c.fillRect(0, 0, 132, 132); c.fillStyle = '#b91c1c'; c.fillRect(0, 0, 132, 6); c.fillStyle = '#334155'; c.font = '700 26px Inter,Arial'; c.fillText(String(i + 1), 9, 32); belgiChiz(c, b); }), o = k.guruh([(i % ustun - (ustun - 1) / 2) * q, ((n - 1) / 2 - Math.floor(i / ustun)) * q + w / 2, 0.0115], g), m = k.tekis(w, w, t, [0, -w / 2, 0], o); m.castShadow = false; return o; });
   return (u: number) => X.forEach((o, i) => { const s = cl(u * (B.length + 3) - i, 0, 3) / 3; o.visible = s > 0.01; o.rotation.x = -1.45 * (1 - s) ** 2; });
 };
 /** Belgilarni kunlarga tartibsiz, lekin har safar bir xil joylaydi. */
-const aralash = (k: Kit, jami: number, n: number, a: Belgi, b: Belgi, urug = 5): Belgi[] => { const r = k.tasodif(urug), X: Belgi[] = Array.from({ length: jami }, (_, i) => (i < n ? a : b)); for (let i = jami - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [X[i], X[j]] = [X[j], X[i]]; } return X; };
-const xona = (k: Kit) => k.xona(undefined, 0xc9d3cf), devorZ = -0.735;
-const daftar = (k: Kit, at: V3, w: number, h: number, ota?: G) => { const g = k.guruh(at, ota); g.rotation.x = -Math.PI / 2; k.quti(w + 0.02, h + 0.02, 0.012, k.rang(0x274c77, 0.6), [0, 0, 0.006], g); const t = k.chizma(512, Math.round((512 * h) / w), (c) => { const H = (512 * h) / w; c.fillStyle = '#fffef8'; c.fillRect(0, 0, 512, H); c.strokeStyle = '#a9c3de'; c.lineWidth = 2; for (let y = 40; y < H; y += 34) { c.beginPath(); c.moveTo(0, y); c.lineTo(512, y); c.stroke(); } c.strokeStyle = '#e58a8a'; c.beginPath(); c.moveTo(46, 0); c.lineTo(46, H); c.stroke(); }); k.tekis(w, h, t, [0, 0, 0.0125], g).castShadow = false; return g; };
+export const aralash = (k: Kit, jami: number, n: number, a: Belgi, b: Belgi, urug = 5): Belgi[] => { const r = k.tasodif(urug), X: Belgi[] = Array.from({ length: jami }, (_, i) => (i < n ? a : b)); for (let i = jami - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [X[i], X[j]] = [X[j], X[i]]; } return X; };
+export const xona = (k: Kit) => k.xona(undefined, 0xc9d3cf), devorZ = -0.735;
+export const daftar = (k: Kit, at: V3, w: number, h: number, ota?: G) => { const g = k.guruh(at, ota); g.rotation.x = -Math.PI / 2; k.quti(w + 0.02, h + 0.02, 0.012, k.rang(0x274c77, 0.6), [0, 0, 0.006], g); const t = k.chizma(512, Math.round((512 * h) / w), (c) => { const H = (512 * h) / w; c.fillStyle = '#fffef8'; c.fillRect(0, 0, 512, H); c.strokeStyle = '#a9c3de'; c.lineWidth = 2; for (let y = 40; y < H; y += 34) { c.beginPath(); c.moveTo(0, y); c.lineTo(512, y); c.stroke(); } c.strokeStyle = '#e58a8a'; c.beginPath(); c.moveTo(46, 0); c.lineTo(46, H); c.stroke(); }); k.tekis(w, h, t, [0, 0, 0.0125], g).castShadow = false; return g; };
 /** Ruchka: uchi (0,0,0) da. */
-const ruchka = (k: Kit) => { const g = k.guruh(); k.sil(0.0055, 0.0055, 0.13, k.rang(0x1d4ed8, 0.35, 0, { clearcoat: 0.6 }), [0, 0.085, 0], g, 20); k.sil(0.0055, 0.001, 0.02, k.polat, [0, 0.01, 0], g, 20); g.rotation.set(0.5, 0, -0.55); return g; };
+export const ruchka = (k: Kit) => { const g = k.guruh(); k.sil(0.0055, 0.0055, 0.13, k.rang(0x1d4ed8, 0.35, 0, { clearcoat: 0.6 }), [0, 0.085, 0], g, 20); k.sil(0.0055, 0.001, 0.02, k.polat, [0, 0.01, 0], g, 20); g.rotation.set(0.5, 0, -0.55); return g; };
 const bosimSahna = (a: number, b: number, nom: [string, string], soat?: [number, number]) => (k: Kit) => {
   xona(k); const B = barometr(k, [-0.27, 0.44, devorZ + 0.03], 0.24), C = soat ? soatlik(k, [0.36, 0.52, devorZ + 0.02], 0.15) : null, y = 0.3 - (soat ? 0.05 : -0.14); const e = nom.map((n, i) => { const g = k.guruh([0.36, y - i * 0.13, devorZ + 0.01]); k.yorliq(`${n}: ${i ? son(b, b % 1 ? 1 : 0) : a} mm`, 0.42, [0, 0, 0], g); return g; });
   k.stakan(0.05, 0.12, [0.75, 0, -0.35]); daftar(k, [0, 0, -0.1], 0.3, 0.2);
   return (q: number) => { const u = sil(q, 0.3, 0.8); B.set(a + (b - a) * u); C?.set(soat![0] + (soat![1] - soat![0]) * u); e[0].visible = q > 0.12; e[1].visible = q > 0.8; };
 };
 const kalSahna = (jami: number, n: number, a: Belgi, b: Belgi, ustun: number, urug?: number) => (k: Kit) => { xona(k); const f = kalendar(k, [0, 0.52, devorZ + 0.01], ustun, aralash(k, jami, n, a, b, urug)); daftar(k, [-0.35, 0, -0.2], 0.26, 0.19); k.stakan(0.04, 0.11, [0.42, 0, -0.32]); return (q: number) => f(sil(q, 0.05, 0.85) * 1.02); };
-const yoqin: MasalaSahna['kadr'] = [[0, [0.35, 0.85, 1.75], [0, 0.45, -0.6]], [1, [0, 0.56, 0.9], [0, 0.5, -0.7]]];
+export const yoqin: MasalaSahna['kadr'] = [[0, [0.35, 0.85, 1.75], [0, 0.45, -0.6]], [1, [0, 0.56, 0.9], [0, 0.5, -0.7]]];
 const bKadr: MasalaSahna['kadr'] = [[0, [0.3, 0.75, 1.3], [0, 0.4, -0.6]], [0.3, [-0.1, 0.5, 0.75], [0, 0.42, -0.7]], [1, [0.02, 0.48, 0.72], [0.03, 0.42, -0.7]]];
 const mKadr: MasalaSahna['kadr'] = [[0, [0.15, 1.0, 3.0], [0.3, 0.85, -2]], [0.3, [0.05, 0.95, 2.4], [0.25, 0.8, -2]], [1, [-0.2, 0.82, 1.7], [0.05, 0.68, -1.2]]];
 

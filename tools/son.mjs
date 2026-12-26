@@ -55,7 +55,7 @@ export function ogzaki(x, til, almash = {}) {
   // sana va yil
   if (til === 'ru') x = x.replace(/NASA/g, 'НАСА').replace(/STEAM/g, 'стим').replace(/(\d{1,2}) классе(?!\p{L})/gu, (_, a) => ruTartib(+a, 'v') + ' классе').replace(new RegExp(`(\\d{1,2}) (${RUOY})`, 'g'), (_, a, b) => `${ruTartib(+a)} ${b}`).replace(/(\d{4}) (год[ауо]?м?)(?!\p{L})/gu, (_, a, b) => (b === 'году' ? ruTartib(+a, 'v') : b === 'год' ? ruTartib(+a, 'n') : b === 'года' ? ruTartib(+a) : a) + ' ' + b);
   if (til === 'en') x = x.replace(new RegExp(`(\\d{1,2}) (${ENOY})`, 'g'), (_, a, b) => `the ${enTartib(+a)} of ${b}`).replace(new RegExp(`(?<=(?:${ENOY}|\\bin|\\bIn|\\bsince|\\bSince|\\bby|\\bBy|\\bfrom|\\bFrom|\\bto|\\buntil|\\band|\\bof|\\bspring|\\bautumn|\\bsummer|\\bwinter) )((?:19|20)\\d\\d)(?![\\d.,]\\d| ?(?:${alt(B)})(?!\\p{L}))`, 'gu'), (_, a) => enYil(+a));
-  if (til === 'uz') x = x.replace(/NASA/g, 'Nasa').replace(/(\d) (?=(dan|ga|da|ta\p{L}*)(?!\p{L}))/gu, '$1').replace(/(\d+)-(?=\p{L})/gu, (_, n) => tartib(SON.uz(+n)) + ' ');
+  if (til === 'uz') x = x.replace(/NASA/g, 'Nasa').replace(/(\d) (?=(dan|ga|da|ni|ning|ta\p{L}*)(?!\p{L}))/gu, '$1').replace(/(\d+)-(?=\p{L})/gu, (_, n) => tartib(SON.uz(+n)) + ' ');
   // oraliq
   x = x.replace(/(?<![\d.,–-])(\d+(?:[.,]\d+)?)–(\d+(?:[.,]\d+)?)(?![\d–])/g, (_, a, b) => (til === 'uz' ? `${a}—${b}` : til === 'ru' ? `от ${a} до ${b}` : `${a} to ${b}`));
   // kasr ko‘rinishidagi ulush

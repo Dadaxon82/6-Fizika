@@ -239,7 +239,7 @@ export default {
 "Koptok to‘rt marta tashlandi va sakrash balandligi o‘lchandi: #, #, #, # cm.": ["Мяч бросили четыре раза и измерили высоту отскока: #, #, #, # cm.", "A ball was dropped four times and the bounce height was measured: #, #, #, # cm."],
 "O‘rtacha balandlik necha santimetr?": ["Чему равна средняя высота в сантиметрах?", "What is the average height in centimetres?"],
 "Tarqoqlik necha santimetr?": ["Чему равен разброс в сантиметрах?", "What is the spread in centimetres?"],
-"Soniyaomer yurgizilmasdan # s ko‘rsatib turibdi. U # s ni yozdi.": ["Секундомер, который ещё не запустили, показывает # s. Он записал # s.", "A stopwatch shows # s before it is started. It recorded # s."],
+"Sekundomer yurgizilmasdan # s ko‘rsatib turibdi. U # s ni yozdi.": ["Секундомер, который ещё не запустили, показывает # s. Он записал # s.", "A stopwatch shows # s before it is started. It recorded # s."],
 "Haqiqiy vaqt necha soniya?": ["Чему равно настоящее время в секундах?", "What is the true time in seconds?"],
 "Aziz shakarni issiq suvda aralashtirib, Lola esa sovuq suvda aralashtirmasdan eritdi. Xulosa: «Issiq suv tez eritadi».": ["Азиз растворил сахар в горячей воде и помешивал, а Лола — в холодной и не помешивала. Вывод: «Горячая вода растворяет быстрее».", "Aziz dissolved sugar in hot water and stirred it; Lola used cold water and did not stir. Conclusion: “Hot water dissolves it faster.”"],
 "Xulosani nega qabul qilib bo‘lmaydi? Tajribani tuzating.": ["Почему нельзя принять этот вывод? Исправьте опыт.", "Why can this conclusion not be accepted? Correct the experiment."],

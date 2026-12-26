@@ -1,15 +1,17 @@
 /** Uch tilli sahifalar (data-uch): matn lug‘ati, dasturdagi yozuvlar va raqam/birlik yozilishi. Boshqa sahifalar o‘zbekcha qoladi. */
 import { store } from './page.ts';
+import { RUB } from '../yechim/birlik.ts';
 export type Til = 0 | 1 | 2;
 export type Uch = readonly [string, string, string];
 export const TILLAR = ['uz', 'ru', 'en'] as const;
 let joriy: Til | null = null;
 export const til = (): Til => (joriy ??= Math.max(0, TILLAR.indexOf((store.get('til') ?? 'uz') as 'uz')) as Til);
-const RU1: Record<string, string> = { 'm/s': 'м/с', 'km/h': 'км/ч', km: 'км', cm: 'см', mm: 'мм', m: 'м', s: 'с', soat: 'ч', kun: 'дн.', ta: 'шт.' }, EN1: Record<string, string> = { soat: 'h', kun: 'days', ta: 'pcs' };
-const sonBirlik = (s: string, B: Record<string, string>): string => s.replace(/(\d(?:\s|&nbsp;)?)(m\/s|km\/h|km|cm|mm|m|s|soat|kun|ta)(?![\p{L}\d/·₀-₉])/gu, (a, d: string, u: string) => (B[u] ? d + B[u] : a));
+const EN1: Record<string, string> = { soat: 'h', kun: 'days', sutka: 'days', yil: 'years', ta: 'pcs', 'ta/l': 'pcs/l', 'mm/yil': 'mm/year', 'kW·soat': 'kWh', 'mA·soat': 'mAh', kkal: 'kcal', kal: 'cal', mkm: 'µm', mkg: 'µg', 'mkg/kg': 'µg/kg', lk: 'lx', mln: 'million', mlrd: 'billion', marta: 'times', 'so‘m': 'soum', lumen: 'lm', Om: 'Ω' };
+const birlikR = (B: Record<string, string>): RegExp => new RegExp(`(\\d(?:\\s|&nbsp;)?|\\((?=J|\\p{L}{2}))(${Object.keys(B).sort((a, b) => b.length - a.length).join('|')})(?![\\p{L}\\d/·₀-₉²³‘])`, 'gu'), R1 = birlikR(RUB), R2 = birlikR(EN1);
+const sonBirlik = (s: string, B: Record<string, string>): string => s.replace(B === RUB ? R1 : R2, (_, d: string, u: string) => d + B[u]);
 /** Rus matnida кг, г, Н, м, с; inglizchada o‘nli nuqta. Kattalik belgilari (m, g, P) o‘zgarmaydi. */
 export function bezak(s: string, t: Til): string {
-  if (t === 1) return sonBirlik(s, RU1).replace(/(?<![\p{L}\d])N\/kg(?!\p{L})/gu, 'Н/кг').replace(/(?<![\p{L}/])kg(?!\p{L})/gu, 'кг').replace(/(?<![\p{L}/])N(?![\p{L}₀-₉])/gu, 'Н').replace(/(\d\s?|\()g(?![\p{L}₀-₉])/gu, '$1г');
+  if (t === 1) return sonBirlik(s, RUB).replace(/(?<![\p{L}\d])N\/kg(?!\p{L})/gu, 'Н/кг').replace(/(?<![\p{L}/])kg(?!\p{L})/gu, 'кг').replace(/(?<![\p{L}/])N(?![\p{L}₀-₉])/gu, 'Н').replace(/(\d\s?|\()g(?![\p{L}₀-₉])/gu, '$1г');
   return t === 2 ? sonBirlik(s.replace(/(\d),(?=\d)/g, '$1.'), EN1) : s;
 }
 export const uchTil = (el: Element): Til => (el.closest('[data-uch]') ? til() : 0);

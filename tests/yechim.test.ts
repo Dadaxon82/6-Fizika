@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { checkAnswer } from '../src/yechim/birlik.ts';
+import { checkAnswer, UNITS } from '../src/yechim/birlik.ts';
 import { hisobla, mathml, tahlil } from '../src/yechim/ifoda.ts';
 import { qiymatlar, tashxis, tenglikHukmi, uz, type Masala, type Yechim } from '../src/yechim/tashxis.ts';
 import { readdirSync } from 'node:fs';
@@ -21,8 +21,8 @@ test('tenglik: teng kuchli yozuvlar qabul, notog‘risi rad', () => {
 });
 test('har masala: tuzilma hisobi va to‘liq to‘g‘ri yechim', () => {
   for (const [id, y0] of Object.entries(Y)) for (const ber of [y0.ber, y0.yangi.ber]) {
-    const y = { ...M(id), ber }, q = qiymatlar(y), k = (b: string) => ({ g: 1000 })[b] ?? 1, sub = y.ifoda.replace(/[a-zA-Z]\d?/g, (n) => uz(q[n], 8));
-    const j: Yechim = { berilgan: Object.entries(ber).map(([n, [v, b]]) => `${n} = ${uz(v, 8)} ${b}`).join('; '), topish: y.top, birlik: Object.values(ber).filter((x) => x[2]).map(([v, b, h]) => `${uz(v)} ${b} = ${uz(v / 1000)} ${h}`).join('; '), formula: `${y.top} = ${y.ifoda}`, ifoda: '', qoyish: sub, hisob: uz(q[y.top]), javob: `${uz(q[y.top] * k(y.javob))} ${y.javob}`, xulosa: 'Natija hayotda bo‘lishi mumkin.' };
+    const y = { ...M(id), ber }, q = qiymatlar(y), k = (b: string) => (b === y.birlik ? 1 : UNITS[y.birlik][1] / UNITS[b][1]), sub = y.ifoda.replace(/[a-zA-Z]\d?/g, (n) => uz(q[n], 8));
+    const j: Yechim = { berilgan: Object.entries(ber).map(([n, [v, b]]) => `${n} = ${uz(v, 8)} ${b}`).join('; '), topish: y.top, birlik: Object.values(ber).filter((x) => x[2]).map(([v, b, h]) => `${uz(v)} ${b} = ${uz(v * UNITS[b][1] / UNITS[h!][1])} ${h}`).join('; '), formula: `${y.top} = ${y.ifoda}`, ifoda: '', qoyish: sub, hisob: uz(q[y.top]), javob: `${uz(q[y.top] * k(y.javob))} ${y.javob}`, xulosa: 'Natija hayotda bo‘lishi mumkin.' };
     const t = tashxis(y, j); assert.ok(t.hammasi, `${id}: ${JSON.stringify(t.birinchi)}`);
   }
 });

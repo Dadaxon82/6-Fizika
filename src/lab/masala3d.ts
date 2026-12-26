@@ -27,10 +27,11 @@ import { SAHNA52, YOZUV52 } from './masala52.ts';
 import { SAHNA53, YOZUV53 } from './masala53.ts';
 import { SAHNA61, YOZUV61 } from './masala61.ts';
 import { SAHNA62, YOZUV62 } from './masala62.ts';
+import { SAHNA72, YOZUV72 } from './masala72.ts';
 type V3 = [number, number, number];
 export interface MasalaSahna { kadr: [number, V3, V3][]; davr: number; alt: Uch; quri: (k: Kit) => (q: number, t: number) => void }
-export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21, ...SAHNA22, ...SAHNA23, ...SAHNA24, ...SAHNA31, ...SAHNA32, ...SAHNA33, ...SAHNA34, ...SAHNA35, ...SAHNA36, ...SAHNA41, ...SAHNA42, ...SAHNA43, ...SAHNA44, ...SAHNA51, ...SAHNA52, ...SAHNA53, ...SAHNA61, ...SAHNA62 };
-const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21, ...YOZUV22, ...YOZUV23, ...YOZUV24, ...YOZUV31, ...YOZUV32, ...YOZUV33, ...YOZUV34, ...YOZUV35, ...YOZUV36, ...YOZUV41, ...YOZUV42, ...YOZUV43, ...YOZUV44, ...YOZUV51, ...YOZUV52, ...YOZUV53, ...YOZUV61, ...YOZUV62 };
+export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21, ...SAHNA22, ...SAHNA23, ...SAHNA24, ...SAHNA31, ...SAHNA32, ...SAHNA33, ...SAHNA34, ...SAHNA35, ...SAHNA36, ...SAHNA41, ...SAHNA42, ...SAHNA43, ...SAHNA44, ...SAHNA51, ...SAHNA52, ...SAHNA53, ...SAHNA61, ...SAHNA62, ...SAHNA72 };
+const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21, ...YOZUV22, ...YOZUV23, ...YOZUV24, ...YOZUV31, ...YOZUV32, ...YOZUV33, ...YOZUV34, ...YOZUV35, ...YOZUV36, ...YOZUV41, ...YOZUV42, ...YOZUV43, ...YOZUV44, ...YOZUV51, ...YOZUV52, ...YOZUV53, ...YOZUV61, ...YOZUV62, ...YOZUV72 };
 const kam = matchMedia('(prefers-reduced-motion: reduce)');
 
 class Chizgich {

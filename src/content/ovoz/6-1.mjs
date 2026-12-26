@@ -7,5 +7,5 @@ export default {
     l4: ['Endi baqalar yo‘qoldi deb faraz qilamiz. Bu chigirtkaga foyda, o‘tga-chi? O‘n ikki hafta kuzatamiz.', 'Теперь представим, что лягушки исчезли. Кузнечикам это выгодно, а траве? Наблюдаем двенадцать недель.', 'Now let us imagine that the frogs have disappeared. That is good for the grasshoppers, but what about the grass? We watch for twelve weeks.'],
     l5: ['Chigirtka to‘rt marta ko‘paydi va o‘tni yeb bitirdi. Endi o‘zingiz chigirtkani olib tashlang. Baqaning ozig‘ini «to‘r»ga almashtirib ham sinang. Navbat sizga.', 'Кузнечиков стало в четыре раза больше, и они съели траву. Теперь сами уберите кузнечиков. Попробуйте также сменить пищу лягушки на «сеть». Ваша очередь.', 'The grasshoppers became four times as many and ate up the grass. Now remove the grasshoppers yourself. Also try switching the frog’s food to a web. It is your turn.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: { uz: { JAMSTEC: 'Jamstek' }, ru: { 'с 30 см': 'с тридцати сантиметров', JAMSTEC: 'Джамстек' }, en: { JAMSTEC: 'Jamstec' } },
 };

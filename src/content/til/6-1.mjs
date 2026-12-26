@@ -531,4 +531,9 @@ export default {
 "Baqasiz #-haftada chigirtka # ta, o‘t # cm. Chigirtkalar yo‘qolganda baqa # ta qoldi, boshqa ozig‘i bor joyda # ta. Ko‘p shoxli to‘r nega chidamliroq?": ["Без лягушек на #-й неделе кузнечиков # ta, трава # cm. Когда исчезли кузнечики, лягушек осталось # ta, а там, где есть другая пища, # ta. Почему ветвистая сеть прочнее?", "Without frogs in week # there are # ta grasshoppers, the grass is # cm. When the grasshoppers disappeared, # ta frogs were left, and # ta where there is other food. Why is a branching web stronger?"],
 "Baqasiz o‘tloqni #-haftagacha kuzating.": ["Понаблюдайте за лугом без лягушек до #-й недели.", "Watch the meadow without frogs up to week #."],
 "Baqasiz o‘tloqni #-haftagacha kuzating. Chigirtkalar yo‘qolganda baqa # ta qoldi, boshqa ozig‘i bor joyda # ta. Ko‘p shoxli to‘r nega chidamliroq?": ["Понаблюдайте за лугом без лягушек до #-й недели. Когда исчезли кузнечики, лягушек осталось # ta, а там, где есть другая пища, # ta. Почему ветвистая сеть прочнее?", "Watch the meadow without frogs up to week #. When the grasshoppers disappeared, # ta frogs were left, and # ta where there is other food. Why is a branching web stronger?"],
+"ha": ["да", "yes"],
+"1 m² da 3 ta.": ["На 1 m² 3 ta.", "3 ta per 1 m²."],
+"1 m² da 5.": ["На 1 m² 5.", "5 per 1 m²."],
+"1 m² da: 35 : 5 = 7 ta.": ["На 1 m²: 35 : 5 = 7 ta.", "Per 1 m²: 35 : 5 = 7 ta."],
+"200 m² da: 7 · 200 = 1400 ta.": ["На 200 m²: 7 · 200 = 1400 ta.", "On 200 m²: 7 · 200 = 1400 ta."],
 };

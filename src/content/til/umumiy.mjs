@@ -489,4 +489,5 @@ export default {
 "# daqiqa": ["# мин", "# min"],
 "135; 27 g/min": ["135; 27 g/min", "135; 27 g/min"],
 "≈ 1,6 ppm": ["≈ 1,6 ppm", "≈ 1,6 ppm"],
+"ha": ["да", "yes"],
 };

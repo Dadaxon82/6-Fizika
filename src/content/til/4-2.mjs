@@ -542,4 +542,6 @@ export default {
 "# daqiqada kraxmal: bitta bo‘lakda # %, maydalangan nonda # % qoldi. Faqat suvda # % qoldi. Demak maydalashning o‘zi yangi modda hosil qildimi?": ["За # минут крахмала осталось: в одном куске # %, в измельчённом хлебе # %. В одной воде осталось # %. Значит, создало ли само измельчение новое вещество?", "After # minutes starch left: # % in one piece, # % in crushed bread. In water alone # % was left. So did grinding by itself make a new substance?"],
 "kraxmal zanjiri o‘ta olmaydi": ["цепочка крахмала не может пройти", "the starch chain cannot pass"],
 "Kraxmal ichak bo‘shlig‘ida qoldi: avval parchalanishi kerak.": ["Крахмал остался в полости кишечника: сначала он должен расщепиться.", "The starch stayed inside the intestine: it has to be broken down first."],
+"5 °C da 31 %.": ["При 5 °C 31 %.", "31 % at 5 °C."],
+"27 °C da 20.": ["При 27 °C 20.", "20 at 27 °C."],
 };

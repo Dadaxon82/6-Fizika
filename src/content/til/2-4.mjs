@@ -521,4 +521,5 @@ export default {
 "tugadi: bir qism soda ortib qoldi": ["закончено: часть соды осталась", "finished: some soda is left over"],
 "Taxminingiz tasdiqlandi. Zanglash uchun temirga ham suv, ham havodagi kislorod kerak. Bittasi yetishmasa, zang hosil bo‘lmadi. Tuzli suvda jarayon tezroq bordi.": ["Ваше предположение подтвердилось. Чтобы железо заржавело, нужны и вода, и кислород воздуха. Когда чего-то одного не было, ржавчина не появилась. В солёной воде процесс шёл быстрее.", "Your guess was right. To rust, iron needs both water and oxygen from the air. When one was missing, no rust formed. In salt water the process was faster."],
 "#-kun": ["день #", "day #"],
+"ha": ["да", "yes"],
 };

@@ -507,4 +507,7 @@ export default {
 "Taxminingiz tasdiqlandi. Qum donalari filtr teshiklaridan katta, ular yuqorida qoldi. Erigan tuz zarrachalari suv bilan birga o‘tib ketdi. Tuzni ajratish uchun suvni bug‘latish kerak.": ["Ваше предположение подтвердилось. Песчинки крупнее отверстий фильтра, они остались сверху. Частицы растворённой соли прошли вместе с водой. Чтобы отделить соль, нужно выпарить воду.", "Your guess was right. The grains of sand are larger than the holes of the filter, so they stayed on top. The particles of dissolved salt passed through with the water. To separate the salt you must evaporate the water."],
 "Uchala sharoitda ham #-sekunddagi qiymatni yozing: shunda tezlikni solishtirsa bo‘ladi.": ["Запишите значение на #-й секунде во всех трёх условиях: тогда можно сравнить скорость.", "Record the value at # seconds in all three conditions: then you can compare the speeds."],
 "Massa saqlanadi": ["Масса сохраняется", "Mass is conserved"],
+"ha": ["да", "yes"],
+"1 kg da 35 g, 2 kg da 70 g.": ["В 1 kg 35 g, в 2 kg 70 g.", "35 g in 1 kg, 70 g in 2 kg."],
+"1 kg da 35 g.": ["В 1 kg 35 g.", "35 g in 1 kg."],
 };

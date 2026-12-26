@@ -512,4 +512,6 @@ export default {
 "✗ harorat: qayta o‘qing": ["✗ температура: прочитайте снова", "✗ temperature: read it again"],
 "# daqiqadan keyin: metall krujkada # °C, paxta o‘ralganida # °C, termosda # °C. Uchalasida ham suv va boshlang‘ich harorat bir xil edi. Farqni idish devori berdi.": ["Через # минут: в металлической кружке # °C, в обёрнутой ватой # °C, в термосе # °C. Количество воды и начальная температура везде были одинаковы. Разницу дала стенка сосуда.", "After # minutes: # °C in the metal mug, # °C in the wrapped mug and # °C in the thermos. The amount of water and the starting temperature were the same in all three. The wall of the container made the difference."],
 "Uchala idishda ham 40-daqiqadagi haroratni yozing: shunda solishtirish adolatli bo‘ladi.": ["Запишите температуру на 40-й минуте во всех трёх сосудах: тогда сравнение будет честным.", "Record the temperature at minute 40 in all three containers: then the comparison is fair."],
+"60 va 3.": ["60 и 3.", "60 and 3."],
+"400 000; 5 oy; 30 %": ["400 000; 5 месяцев; 30 %", "400 000; 5 months; 30 %"],
 };

@@ -10,11 +10,11 @@ const EN1: Record<string, string> = { 'l/soat': 'l/h', 'm³/soat': 'm³/h', 'km/
 const birlikR = (B: Record<string, string>): RegExp => new RegExp(`(\\d(?:\\s|&nbsp;)?|\\((?=J|\\p{L}{2}))(${Object.keys(B).sort((a, b) => b.length - a.length).join('|')})(?![\\p{L}\\d/·₀-₉²³‘])`, 'gu'), R1 = birlikR(RUB), R2 = birlikR(EN1);
 const sonBirlik = (s: string, B: Record<string, string>): string => s.replace(B === RUB ? R1 : R2, (_, d: string, u: string) => d + B[u]);
 const BIR = new RegExp(`((?:^|[^\\p{L}])(?:[Вв]|[Сс]колько)(?:\\s|&nbsp;))(${Object.keys(RUB).filter((b) => /^\p{L}{2,}$|[²³]$/u.test(b)).sort((a, b) => b.length - a.length).join('|')})(?![\\p{L}\\d/²³])`, 'gu'); // «в cm³», «сколько ml»
-const YAKKA = /(?<![\p{L}\d/.\-_="&])(?:[kM]Wh|[kMG]W|[kM]J|kkal|km|cm|mm|ml|km²|[cdkm]?m[²³])(?![\p{L}\d/²³‘="-])/gu; // sonsiz yakka birlik: «млрд kWh»
+const YAKKA = /(?<![\p{L}\d/.\-_="&])(?:[kM]Wh|[kMG]W|[kM]J|kkal|mkg\/kg|mkg|mg|km|cm|mm|ml|km²|[cdkm]?m[²³])(?![\p{L}\d/²³‘="-])/gu; // sonsiz yakka birlik: «млрд kWh»
 /** Rus matnida кг, г, Н, м, с; inglizchada o‘nli nuqta. Kattalik belgilari (m, g, P) o‘zgarmaydi. */
 export function bezak(s: string, t: Til): string {
   if (t === 1) return sonBirlik(s, RUB).replace(YAKKA, (u) => RUB[u]).replace(BIR, (_, a: string, u: string) => a + RUB[u]).replace(/(?<![\p{L}\d])N\/kg(?!\p{L})/gu, 'Н/кг').replace(/(?<![\p{L}/])kg(?!\p{L})/gu, 'кг').replace(/(?<![\p{L}/])N(?![\p{L}₀-₉])/gu, 'Н').replace(/(\d\s?|\()g(?![\p{L}₀-₉])/gu, '$1г');
-  return t === 2 ? sonBirlik(s.replace(/(\d),(?=\d)/g, '$1.'), EN1) : s;
+  return t === 2 ? sonBirlik(s.replace(/(\d),(?=\d)/g, '$1.'), EN1).replace(/(?<![\p{L}\d/])mkg(?=\/kg|(?![\p{L}/]))/gu, 'µg') : s;
 }
 export const uchTil = (el: Element): Til => (el.closest('[data-uch]') ? til() : 0);
 /** Kanvasdagi yozuv: faqat uch tilli sahifada tarjima qilinadi. */
@@ -25,7 +25,7 @@ export const T = (el: Element): Tarjimon => { const L = uchTil(el); return (u, r
 /** Bezakni faqat teglar orasidagi matnga qo‘llaydi (havola va atributlarga tegmaydi). */
 const bezakHtml = (h: string, L: Til): string => h.replace(/<[^>]*>|[^<]+/g, (x) => (x[0] === '<' ? x : bezak(x, L)));
 const ATR = ['aria-label', 'placeholder', 'title', 'alt', 'data-why', 'data-txe', 'data-nom', 'data-h0', 'data-h1'];
-const harfli = (s: string) => /\p{L}{3}/u.test(s.replace(/(\d\s?)(?:min|kWh)(?!\p{L})/gu, '$1'));
+const harfli = (s: string) => /\p{L}{3}|(?<!\p{L})(?:da|ga|va|ha|oy|bu)(?!\p{L})/iu.test(s.replace(/(\d\s?)(?:min|kWh)(?!\p{L})/gu, '$1'));
 const RAQAM = /\d+(?:[.,]\d+)?/g;
 let lugat: Record<string, [string, string]> = {}; const yoq = new Set<string>(), chiqdi = new Set<string>(); // chiqdi: tarjima natijalari, ular qayta tarjima qilinmaydi
 const qolip = (s: string): string | null => { const ich = s.match(/^«([^»]*)»(.*)$/), m = ich && lugat['«*»' + ich[2]]; if (m) return m[til() - 1].replace('*', () => ich[1]); const n = s.match(RAQAM) ?? [], d = lugat[s] ?? lugat[s.replace(RAQAM, '#')]; if (!d) return null; let i = 0; return d[til() - 1].replace(/\$(\d)/g, (_, k: string) => n[Number(k) - 1] ?? '').replace(/#/g, () => n[i++] ?? ''); };

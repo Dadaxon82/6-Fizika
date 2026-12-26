@@ -496,4 +496,5 @@ export default {
 "Havo hajmi # ml ga o‘zgardi. Suv hajmi # ml ga o‘zgardi. Yog‘och hajmi # ml ga o‘zgardi. Qaysi moddaning zarrachalari orasida bo‘sh joy ko‘p?": ["Объём воздуха изменился на # ml. Объём воды изменился на # ml. Объём дерева изменился на # ml. Между частицами какого вещества много свободного места?", "The volume of air changed by # ml. The volume of water changed by # ml. The volume of wood changed by # ml. Which substance has a lot of free space between its particles?"],
 "Porshendagi yuk": ["Груз на поршне", "Load on the plunger"],
 "havo, yuk # kg": ["воздух, груз # kg", "air, load # kg"],
+"4 cm da 64, 6 cm da 216.": ["При 4 cm 64, при 6 cm 216.", "64 for 4 cm, 216 for 6 cm."],
 };

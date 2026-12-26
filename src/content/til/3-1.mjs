@@ -524,4 +524,5 @@ export default {
 "Yorug‘lik tushadigan burchakda ham o‘lchang.": ["Измерьте и под углом, при котором свет попадает на панель.", "Measure at an angle where light falls on the panel too."],
 "✗ elektr quvvati: qayta o‘qing": ["✗ электрическая мощность: прочитайте ещё раз", "✗ electric power: read it again"],
 "ochiq osmon, panel quyoshdan #° burilgan": ["ясное небо, панель повёрнута от Солнца на #°", "clear sky, panel turned #° away from the Sun"],
+"1 s da 1,5 kJ.": ["За 1 s 1,5 kJ.", "1,5 kJ in 1 s."],
 };

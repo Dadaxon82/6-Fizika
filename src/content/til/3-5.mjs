@@ -503,4 +503,8 @@ export default {
 "Tunda pastdagi shamol qirg‘oqdan ko‘lga esdi.": ["Ночью ветер внизу дул с берега на озеро.", "At night the wind near the ground blew from the shore to the lake."],
 "Tun: quruqlik soviydi": ["Ночь: суша остывает", "Night: the land cools down"],
 "Yomg‘ir suvini yig‘gich": ["Сборник дождевой воды", "Rainwater collector"],
+"1 m² ga 15 l.": ["На 1 m² 15 l.", "15 l per 1 m²."],
+"1 m² ga 30 l.": ["На 1 m² 30 l.", "30 l per 1 m²."],
+"30; 12 °C; 1000 m ga 6 °C": ["30; 12 °C; на 1000 m 6 °C", "30; 12 °C; 6 °C per 1000 m"],
+"1 mm da 40 l.": ["При 1 mm 40 l.", "40 l for 1 mm."],
 };

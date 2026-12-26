@@ -522,4 +522,7 @@ export default {
 "Puls sust, barmoq qimirlayapti: ko‘rsatkich ishonchsiz.": ["Пульс слабый, палец движется: показание ненадёжно.", "The pulse is weak and the finger moves: the reading cannot be trusted."],
 "✗ Sharlarga kirgan havo: qayta o‘qing": ["✗ Воздух, вошедший в шарики: прочитайте ещё раз", "✗ Air that entered the balloons: read it again"],
 "✗ Idishda bosim pasayishi: qayta o‘qing": ["✗ Падение давления в сосуде: прочитайте ещё раз", "✗ Pressure drop in the vessel: read it again"],
+"ha": ["да", "yes"],
+"10 l; 21 % va 16 %": ["10 l; 21 % и 16 %", "10 l; 21 % and 16 %"],
+"10 mm da 40 ml.": ["При 10 mm 40 ml.", "40 ml for 10 mm."],
 };

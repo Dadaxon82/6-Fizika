@@ -509,4 +509,6 @@ export default {
 "Tabiiy miqdorda: +# °C atrofida.": ["При природном количестве: около +# °C.", "With the natural amount: about +# °C."],
 "Ko‘proq gaz: harorat ko‘tariladi (bu yerda +# °C shartli misol).": ["Газов больше: температура растёт (+# °C здесь — условный пример).", "More gas: the temperature rises (+# °C here is only an example)."],
 "#-yilning o‘zi": ["только сам # год", "the year # alone"],
+"ha": ["да", "yes"],
+"1 oy": ["1 месяц", "1 month"],
 };

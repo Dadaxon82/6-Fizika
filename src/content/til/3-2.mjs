@@ -496,4 +496,7 @@ export default {
 "#:#, tun, uylar qorong‘i": ["#:#, ночь, в домах темно", "#:#, night, the houses are dark"],
 "#:#, kunduz, uylar qorong‘i": ["#:#, день, в домах темно", "#:#, day, the houses are dark"],
 "✗ yoqilgan gaz: qayta o‘qing": ["✗ сожжённый газ: прочитайте снова", "✗ gas burnt: read it again"],
+"ha": ["да", "yes"],
+"1000 kWh ga 270 m³.": ["На 1000 kWh 270 m³.", "270 m³ for 1000 kWh."],
+"50 va 1000 MW.": ["50 и 1000 MW.", "50 and 1000 MW."],
 };

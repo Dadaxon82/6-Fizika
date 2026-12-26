@@ -515,4 +515,6 @@ export default {
 "Ikkala joyda ham # m balandlikda, # s kutib o‘lchang: shunda solishtirish adolatli bo‘ladi.": ["Измерьте в обоих местах на высоте # m, подождав # s: тогда сравнение будет честным.", "Measure at # m in both places, waiting # s: then the comparison is fair."],
 "Hayotiy vaziyat: reklamadagi «tajriba»": ["Жизненная ситуация: «опыт» в рекламе", "Real-life situation: an “experiment” in an advert"],
 "chiroyli": ["красивый", "nice"],
+"30 s da 27 °C; 180 s da 24 °C": ["через 30 s 27 °C; через 180 s 24 °C", "27 °C at 30 s; 24 °C at 180 s"],
+"70 va 60 %.": ["70 и 60 %.", "70 and 60 %."],
 };

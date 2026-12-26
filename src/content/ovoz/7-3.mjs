@@ -7,5 +7,5 @@ export default {
     l4: ['[3,0 N|Uch nyuton]: ikki marta kam. Lekin qo‘l [2|ikki] emas, [4 cm|to‘rt santimetr] yurdi. Tekin yutuq yo‘q.', '[3,0 N|Три ньютона]: в два раза меньше. Но рука прошла не [2|два], а [4 cm|четыре сантиметра]. Бесплатного выигрыша нет.', '[3.0 N|Three newtons]: half as much. But the hand moved [4 cm|four centimetres], not [2|two]. There is no free gain.'],
     l5: ['Endi [5 cm|besh santimetr] va [30 cm|o‘ttiz santimetr] ni o‘zingiz sinang. Qaysi birida kuch yukdan ham katta chiqadi va nega? Navbat sizga.', 'Теперь сами проверьте [5 cm|пять сантиметров] и [30 cm|тридцать сантиметров]. Где сила окажется больше веса груза и почему? Ваша очередь.', 'Now test [5 cm|five centimetres] and [30 cm|thirty centimetres] yourself. Where is the force greater than the load, and why? It is your turn.'],
   },
-  oqish: { uz: { 'cm va m ni': 'santimetr va metrni' }, ru: { 'действие в Н·м?': 'действие в ньютон-метрах?', 'Н · м или Н · см': 'ньютон-метр или ньютон-сантиметр', Leonardo: 'Леонардо' }, en: {} },
+  oqish: { uz: { 'cm va m ni': 'santimetr va metrni' }, ru: { 'Н · м или Н · см': 'ньютон-метр или ньютон-сантиметр', 'действие в Н·м?': 'действие в ньютон-метрах?', 'Н · м или Н · см': 'ньютон-метр или ньютон-сантиметр', Leonardo: 'Леонардо' }, en: {} },
 };

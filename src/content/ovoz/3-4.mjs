@@ -7,5 +7,5 @@ export default {
     l4: ['Tarozi kamayganini ko‘rsatyapti. Energiya endi suvni bug‘ga aylantirishga ketyapti.', 'Весы показывают, что воды стало меньше. Теперь энергия идёт на превращение воды в пар.', 'The balance shows that the mass has gone down. The energy is now turning water into vapour.'],
     l5: ['Plitaning quvvatini o‘zgartirsak, qaynash harorati o‘zgaradimi? Tog‘da-chi? Kuzatuv har daqiqada to‘xtaydi. Navbat sizga: o‘lchab tekshiring.', 'Изменится ли температура кипения, если изменить мощность плитки? А в горах? Наблюдение останавливается каждую минуту. Ваша очередь: проверьте измерением.', 'If we change the power of the hot plate, will the boiling point change? And what about the mountains? The observation stops every minute. It is your turn: check it by measuring.'],
   },
-  oqish: { uz: {}, ru: { 'Повторите с 500 W': 'Повторите при мощности пятьсот ватт' }, en: {} },
+  oqish: { uz: {}, ru: { 'Повторите с 500 Вт': 'Повторите при мощности пятьсот ватт' }, en: {} },
 };

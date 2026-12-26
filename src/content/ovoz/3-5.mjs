@@ -7,5 +7,5 @@ export default {
     l4: ['Tomchilar tiniq, dengiz esa ko‘k: bo‘yoq bug‘lanmadi. Hajmni jadvalga yozamiz.', 'Капли прозрачные, а море синее: краска не испарилась. Записываем объём в таблицу.', 'The drops are clear while the sea is blue: the dye did not evaporate. We write the volume in the table.'],
     l5: ['Lampani o‘chirsak yoki muzni olsak nima bo‘ladi? Har safar faqat bittasini almashtiring. Navbat sizga.', 'Что будет, если выключить лампу или убрать лёд? Каждый раз меняйте только что-то одно. Ваша очередь.', 'What happens if we switch off the lamp or take away the ice? Change only one thing at a time. It is your turn.'],
   },
-  oqish: { uz: { '1 l/m²': '1 kvadrat metrga 1 litr' }, ru: { 'Фото: Miran Rijavec, CC BY 2.0.': '' }, en: {} },
+  oqish: { uz: { 'MTG-I2': 'em te ji ay ikki', '1 l/m²': '1 kvadrat metrga 1 litr' }, ru: { 'MTG-I2': 'эм-тэ-джи ай два', 'Фото: Miran Rijavec, CC BY 2.0.': '' }, en: { 'MTG-I2': 'M T G I two' } },
 };

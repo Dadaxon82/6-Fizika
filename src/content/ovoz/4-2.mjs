@@ -7,5 +7,5 @@ export default {
     l4: ['Natijani yozamiz: kraxmalning bir qismi shakarga aylandi. Bu kimyoviy o‘zgarish, chunki yangi modda paydo bo‘ldi.', 'Записываем результат: часть крахмала превратилась в сахар. Это химическое изменение, ведь появилось новое вещество.', 'We record the result: part of the starch has turned into sugar. This is a chemical change because a new substance has appeared.'],
     l5: ['Endi nonni maydalang va o‘n daqiqagacha kuzating. Keyin so‘laksiz ham sinang. Tish bilan so‘lakning vazifasi bir xilmi? Navbat sizga.', 'Теперь измельчите хлеб и наблюдайте до десятой минуты. Потом попробуйте и без слюны. Одинаковая ли работа у зубов и слюны? Ваша очередь.', 'Now crush the bread and watch for up to ten minutes. Then try it without saliva. Do teeth and saliva do the same job? It is your turn.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: { uz: {}, ru: { 'с 37 °C': 'с тридцатью семью градусами' }, en: {} },
 };

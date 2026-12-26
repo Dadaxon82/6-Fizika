@@ -7,5 +7,5 @@ export default {
     l4: ['Kun tugadi, natijani yozamiz. Bu gaz yer ostida qaytadan paydo bo‘lguncha millionlab yil kerak. Shuning uchun gaz tiklanmaydigan manba.', 'Сутки закончились, записываем результат. Чтобы этот газ снова образовался под землёй, нужны миллионы лет. Поэтому газ — невозобновляемый источник.', 'The day is over and we record the result. It takes millions of years for this gas to form underground again. That is why gas is a non-renewable source.'],
     l5: ['Endi navbat sizga. Quyosh, shamol va suv bilan ham kunni aylantiring. Har 3 soatda quvvatni yozing. Uylarning chirog‘iga ham qarang.', 'Теперь ваша очередь. Запустите сутки с солнцем, ветром и водой. Каждые 3 часа записывайте мощность. Следите и за светом в домах.', 'Now it is your turn. Run the day with the sun, the wind and the water. Record the power every 3 hours. Watch the lights in the houses too.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: { uz: { 'E = P · t da t birligi': 'Energiya formulasida vaqt birligi' }, ru: { 'Единица: kW · час = kWh': 'Единица: киловатт умножить на час — получаем киловатт-час', 'Единица t в E = P · t': 'Единица времени в формуле E = P · t', '15 солнечных и 6 ветровых станций': 'пятнадцати солнечных и шести ветровых станций' }, en: {} },
 };

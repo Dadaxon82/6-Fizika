@@ -70,7 +70,7 @@ export function tashxis(y: Masala, j: Yechim): Tashxis {
   if (bosh('berilgan')) qosh('berilgan', 'bosh', 'bosh');
   else {
     const qolgan = Object.entries(y.ber).map(([n, [v, b]]) => ({ n, v, b })), S: { v: number; b?: string }[] = [], matn = tozala(j.berilgan);
-    for (const m of matn.matchAll(/(\d+(?:[.,]\d+)?)\s*([\p{L}°%][\p{L}/·*^\d]*)?/gu)) { if (/[\p{L}]$/u.test(matn.slice(0, m.index))) continue; const b = m[2] && BIRLIKLAR.find((u) => tozala(u) === m[2]); S.push({ v: Number(m[1].replace(',', '.')), b }); }
+    for (const m of matn.matchAll(/(\d+(?:[.,]\d+)?)\s*([\p{L}°%][\p{L}‘/·*^\d]*)?/gu)) { if (/[\p{L}]$/u.test(matn.slice(0, m.index))) continue; const b = m[2] && BIRLIKLAR.find((u) => tozala(u) === m[2]); S.push({ v: Number(m[1].replace(',', '.')), b }); }
     const yoq = qolgan.filter((k) => !S.some((s) => yaqin(ozi(s.v, s.b ?? k.b), ozi(k.v, k.b), 1e-6) && (!s.b || UNITS[s.b][0] === UNITS[k.b]?.[0]))), birsiz = qolgan.filter((k) => !yoq.includes(k) && !S.some((s) => s.b && yaqin(ozi(s.v, s.b), ozi(k.v, k.b), 1e-6)));
     if (yoq.length) { const k = yoq[0], t = `${korinish(k.n)}`; qosh('berilgan', 'xato', 'berilgan', [`${t} (${y.nom[k.n][0]}) qiymati yozilmagan yoki shartdagidan farq qiladi.`, `Значение ${t} (${y.nom[k.n][1]}) не записано или отличается от условия.`, `The value of ${t} (${y.nom[k.n][2]}) is missing or differs from the problem.`]); }
     else if (birsiz.length) { const t = korinish(birsiz[0].n); qosh('berilgan', 'xato', 'berilgan', [`${t} ning birligini ham yozing.`, `Запишите и единицу измерения ${t}.`, `Write the unit of ${t} as well.`]); }

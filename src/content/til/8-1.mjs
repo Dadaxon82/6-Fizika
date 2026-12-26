@@ -515,4 +515,6 @@ export default {
 "Bitta barg butun qatorni to‘xtatdi: # W.": ["Один лист остановил весь ряд: # W.", "One leaf stopped the whole row: # W."],
 "Pastki qator soyada: # W.": ["Нижний ряд в тени: # W.", "The bottom row is in the shade: # W."],
 "Bir qatorning hammasi yopilsa ham shuncha yo‘qotamiz.": ["Если закрыть весь ряд, потеря такая же.", "If the whole row is covered, we lose just as much."],
+"soat #:#": ["время #:#", "time #:#"],
+"Quyosh #°, soya # m": ["Солнце #°, тень # m", "Sun #°, shadow # m"],
 };

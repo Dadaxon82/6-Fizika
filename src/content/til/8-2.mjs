@@ -490,4 +490,5 @@ export default {
 "Qolgan yorug‘lik qayerga ketdi?": ["Куда делся остальной свет?", "Where did the rest of the light go?"],
 "Xuddi shu vaqtda # ko‘zgu bilan suv qaynashga yetdi.": ["За то же время с # зеркалами вода закипела.", "In the same time the water boiled with # mirrors."],
 "Pastki ko‘zgu noto‘g‘ri: nur ko‘zga yetmadi.": ["Нижнее зеркало стоит неверно: луч не дошёл до глаза.", "The lower mirror is wrong: the ray did not reach the eye."],
+"Tushish burchagi": ["Угол падения", "Angle of incidence"],
 };

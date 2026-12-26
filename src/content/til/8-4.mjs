@@ -498,4 +498,6 @@ export default {
 "Eng ko‘p yutgan: folga (# − # − # = # %).": ["Больше всего поглотила: фольга (# − # − # = # %).", "Absorbed the most: foil (# − # − # = # %)."],
 "Devorga faqat yashil nur yetdi.": ["До стены дошёл только зелёный свет.", "Only green light reached the wall."],
 "Devorga faqat ko‘k nur yetdi.": ["До стены дошёл только синий свет.", "Only blue light reached the wall."],
+"xona #": ["комната #", "room #"],
+"xona # °C": ["комната # °C", "room # °C"],
 };

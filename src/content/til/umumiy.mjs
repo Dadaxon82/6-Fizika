@@ -487,4 +487,6 @@ export default {
 "Urinish raqami": ["Номер попытки", "Attempt number"],
 "O‘lchashni boshlash": ["Начать измерение", "Start measuring"],
 "# daqiqa": ["# мин", "# min"],
+"135; 27 g/min": ["135; 27 g/min", "135; 27 g/min"],
+"≈ 1,6 ppm": ["≈ 1,6 ppm", "≈ 1,6 ppm"],
 };

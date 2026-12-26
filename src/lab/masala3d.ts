@@ -18,10 +18,17 @@ import { SAHNA33, YOZUV33 } from './masala33.ts';
 import { SAHNA34, YOZUV34 } from './masala34.ts';
 import { SAHNA35, YOZUV35 } from './masala35.ts';
 import { SAHNA36, YOZUV36 } from './masala36.ts';
+import { SAHNA41, YOZUV41 } from './masala41.ts';
+import { SAHNA42, YOZUV42 } from './masala42.ts';
+import { SAHNA43, YOZUV43 } from './masala43.ts';
+import { SAHNA44, YOZUV44 } from './masala44.ts';
+import { SAHNA51, YOZUV51 } from './masala51.ts';
+import { SAHNA52, YOZUV52 } from './masala52.ts';
+import { SAHNA53, YOZUV53 } from './masala53.ts';
 type V3 = [number, number, number];
 export interface MasalaSahna { kadr: [number, V3, V3][]; davr: number; alt: Uch; quri: (k: Kit) => (q: number, t: number) => void }
-export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21, ...SAHNA22, ...SAHNA23, ...SAHNA24, ...SAHNA31, ...SAHNA32, ...SAHNA33, ...SAHNA34, ...SAHNA35, ...SAHNA36 };
-const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21, ...YOZUV22, ...YOZUV23, ...YOZUV24, ...YOZUV31, ...YOZUV32, ...YOZUV33, ...YOZUV34, ...YOZUV35, ...YOZUV36 };
+export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21, ...SAHNA22, ...SAHNA23, ...SAHNA24, ...SAHNA31, ...SAHNA32, ...SAHNA33, ...SAHNA34, ...SAHNA35, ...SAHNA36, ...SAHNA41, ...SAHNA42, ...SAHNA43, ...SAHNA44, ...SAHNA51, ...SAHNA52, ...SAHNA53 };
+const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21, ...YOZUV22, ...YOZUV23, ...YOZUV24, ...YOZUV31, ...YOZUV32, ...YOZUV33, ...YOZUV34, ...YOZUV35, ...YOZUV36, ...YOZUV41, ...YOZUV42, ...YOZUV43, ...YOZUV44, ...YOZUV51, ...YOZUV52, ...YOZUV53 };
 const kam = matchMedia('(prefers-reduced-motion: reduce)');
 
 class Chizgich {

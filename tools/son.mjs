@@ -51,11 +51,12 @@ const ruVosita = (n, j) => SON.ru(n).split(' ').map((w) => ({ один: j === 'f
 export function ogzaki(x, til, almash = {}) {
   for (const k of Object.keys(almash).sort((a, b) => b.length - a.length)) x = x.split(k).join(almash[k]);
   const [B, qolip] = SONLI[til], H = HARF[til], A = AMAL[til], birlik = new RegExp(` ?\\((?:${alt(B)}|N/kg|Н/кг|[A-Za-zρλη])\\)`, 'gu');
+  x = x.replace(/CO₂/g, { uz: 'karbonat angidrid', ru: 'цэ-о-два', en: 'C O two' }[til]).replace(/(?<!\p{L})ppm(?!\p{L})/gu, { uz: 'pi pi em', ru: 'пи-пи-эм', en: 'P P M' }[til]);
   x = x.replace(/[  ]/g, ' ').replace(birlik, '').replace(/(?<![\d.,])(\d{1,3})((?: \d{3})+)(?![\d])/g, (_, a, b) => a + b.replace(/ /g, ''));
   if (til === 'en') x = x.replace(/\bFig\. (\d)/g, 'Figure $1').replace(/(\d),(\d{3})(?!\d)/g, '$1$2'); if (til === 'ru') x = x.replace(/(?<!\p{L})Рис\. (\d+)/gu, (_, a) => `Рисунок ${SON.ru(+a)}`);
   x = x.replace(/(^|[.!?…] |[.!?…]» )(?=[(«]?(?:[\d−]|[A-Za-zρ] ?[=≈]))/g, '$1¤');
   x = x.replace(/(?<![\p{L}\d])3D(?![\p{L}\d])/gu, { uz: 'uch de', ru: 'три дэ', en: 'three D' }[til]).replace(/(?<![\p{L}\d])T(\d{1,2})(?!\d)( (?=(?:da|dan|ga|ni)(?!\p{L})))?/gu, (_, n) => ({ uz: 'te ', ru: 'тэ ', en: 'T ' })[til] + SON[til](+n));
-  x = x.replace(/(?<=\p{Lu}[\p{L}’]+)-(?=\d{1,3}(?!\d))/gu, ' ');
+  x = x.replace(/(?<=\p{Lu}[\p{L}’]+)-(?=\d{1,3}(?!\d))/gu, ' ').replace(/(?<!(?:\d|\)|(?<!\p{L})\p{L}) ?)\+(?=\d)/gu, { uz: 'plyus ', ru: 'плюс ', en: 'plus ' }[til]);
   // belgi indeksi: V₁ → «ve 1»; oldidan son kelmagan birlik: «necha ml», «в см³»
   x = x.replace(/(?<!\p{L})([A-Za-zρ])([₀-₉])/gu, (_, a, b) => `${H[a] ?? a} ${'₀₁₂₃₄₅₆₇₈₉'.indexOf(b)}`);
   x = x.replace(YALANG[til], (_, a, u) => a + (til === 'uz' ? B[u][0] : til === 'en' ? B[u][2][1] : /^в /i.test(a) ? ruOrin(B[u][1]) : B[u][1][2]));

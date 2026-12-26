@@ -7,5 +7,5 @@ export default {
     l4: ['Endi o‘n yilning o‘rtachasini olamiz. Shisha ramka qaysi yillar qo‘shilganini ko‘rsatadi.', 'Теперь берём среднее за десять лет. Стеклянная рамка показывает, какие годы вошли в расчёт.', 'Now we take the average of ten years. The glass frame shows which years are included.'],
     l5: ['O‘rtacha qiymatni ham yozamiz. U sakramaydi, sekin suriladi. Navbat sizga: 2000 va 2025-yil uchun o‘n yillik o‘rtachani topib, solishtiring.', 'Записываем и среднее значение. Оно не скачет, а медленно сдвигается. Ваша очередь: найдите среднее за десять лет для 2000 и 2025 года и сравните.', 'We record the average too. It does not jump; it shifts slowly. It is your turn: find the ten-year averages for 2000 and 2025 and compare them.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: { uz: {}, ru: { 'с 1980-х до 2010-х годов': 'с восьмидесятых до две тысячи десятых годов', 'с 2000 по 2025 год': 'с двухтысячного по две тысячи двадцать пятый год' }, en: {} },
 };

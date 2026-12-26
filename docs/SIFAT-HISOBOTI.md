@@ -33,4 +33,21 @@ Tebranish analitik yechimi RK4 (qadam 1 ms) bilan 10⁻⁶ N ichida mos. 15, 60 
 GLB 1,5 MB, 29 ming uchburchak, `app.js` 2,7 MB. Laboratoriya 2,1 s da ochildi: Chromium, dasturiy (videokartasiz) chizish, 4 yadroli server. Haqiqiy qurilmada o‘lchanmagan.
 
 ## Ochiq
-Haqiqiy telefon va planshet; etalon fotosurat bilan solishtirish; amaldagi 6-sinf darsligi bilan solishtirish; ekspert va o‘quvchi sinovi. Mavzu matnining rus va inglizcha tarjimasi hamda ovozli o‘qish qo‘shilmagan (bosh sahifa va «Natijalarim» tarjima qilingan).
+Haqiqiy telefon va planshet; etalon fotosurat bilan solishtirish; amaldagi 6-sinf darsligi bilan solishtirish; ekspert va o‘quvchi sinovi. 38 mavzuning ruscha va inglizcha tarjimasi, ovozi va masala sahnalari (pastdagi jadval).
+
+## Uch tilli va ovozli ko‘rinish, 26.12.2026
+| | 1.1 | 7.1 | Qolgan 38 mavzu |
+|---|---|---|---|
+| Uch sahifa × uch til | tayyor | tayyor | faqat o‘zbekcha |
+| Laboratoriya, mashq va masala ovozi (uch til) | 9 fayl | 9 fayl | yo‘q |
+| Matnni o‘qib berish (uch til) | 39 fayl | yo‘q | yo‘q |
+| Masala va mashqlarga 3D sahna, bosqichli yechim | 19 ta | 19 ta | yo‘q |
+
+Jami 360 sahifa-til juftligidan 18 tasi (1.1 va 7.1) to‘liq, 342 tasi emas: shundan 228 tasi ruscha va inglizcha tarjimasiz, 114 tasi o‘zbekcha, lekin ovozsiz.
+
+1.1 bo‘yicha brauzer sinovi (Chromium, tarmoqsiz, dasturiy 3D):
+- `tests/til.mjs`: tarjimasiz yozuv yo‘q (3D sahna ichidagi yozuvlar bilan birga).
+- `tests/ovozli.mjs`: har tilda fayl shu tilniki, pauza, davom ettirish, boshidan, to‘xtatish, til almashganda to‘xtash; laboratoriyaning 7 sahnasi ovoz bilan yuradi, animatsiya vaqti gap bo‘lagiga mos; 16 ta hisobda xato topiladi, to‘g‘ri yechim qabul qilinadi; 320, 360, 740 va 1280 px da siljish yo‘q.
+- Ovoz sintez qilingan. Har bo‘lak nutqni taniydigan dastur bilan matnga solishtirilgan. Odam to‘liq tinglab chiqmagan.
+
+O‘qib berish test, jadval, «7 qadam» va masala shartidan tashqari matnni o‘qiydi (masala sharti alohida tugmada). Hajm: bitta mavzuning ovozi 13 MB. 40 mavzuda taxminan 0,5 GB, `public` va `dist` da ikki nusxa bo‘lgani uchun GitHub Pages ning 1 GB chegarasiga yaqinlashadi.

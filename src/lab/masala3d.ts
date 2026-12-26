@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { ayt, jimmi, matni, uzunligi, type Oqim } from '../ovoz/gapir.ts';
-import { T, uchTil, type Tarjimon, type Uch } from '../ui/uch.ts';
+import { T, soz, uchTil, type Tarjimon, type Uch } from '../ui/uch.ts';
 import { Kit } from './kit.ts';
 import { SAHNA71 } from './masala71.ts';
 import { SAHNA11, YOZUV11 } from './masala11.ts';
@@ -22,7 +22,7 @@ class Chizgich {
   }
   och(S: MasalaSahna, host: HTMLElement, t: Tarjimon): void { this.yop(); const k = (this.kit = new Kit()), s = k.scene;
     // sahnadagi yozuvlar tanlangan tilda: birlik, o‘nli belgi va joy nomlari
-    k.tilda((x) => t(JOY[x] ?? [x, x, x])); s.background = new THREE.Color(0xaeb6b8); s.environment = this.env; s.environmentIntensity = 0.55; const q = new THREE.DirectionalLight(0xfff1dd, 2.5); q.position.set(-1.4, 2.3, 1.8); q.castShadow = true; q.shadow.mapSize.set(1024, 1024); q.shadow.bias = -0.0004; q.shadow.normalBias = 0.002; q.shadow.radius = 4; Object.assign(q.shadow.camera, { left: -1.8, right: 1.8, top: 1.9, bottom: -1.5, near: 0.2, far: 8 }); s.add(q, q.target); this.S = S; this.erkin = false; this.yangila = S.quri(k); host.prepend(this.r.domElement); this.olcham(host); }
+    k.tilda((x) => x.split(': ').map((q) => (JOY[q] ? t(JOY[q]) : uchTil(host) ? soz(q) : q)).join(': ')); s.background = new THREE.Color(0xaeb6b8); s.environment = this.env; s.environmentIntensity = 0.55; const q = new THREE.DirectionalLight(0xfff1dd, 2.5); q.position.set(-1.4, 2.3, 1.8); q.castShadow = true; q.shadow.mapSize.set(1024, 1024); q.shadow.bias = -0.0004; q.shadow.normalBias = 0.002; q.shadow.radius = 4; Object.assign(q.shadow.camera, { left: -1.8, right: 1.8, top: 1.9, bottom: -1.5, near: 0.2, far: 8 }); s.add(q, q.target); this.S = S; this.erkin = false; this.yangila = S.quri(k); host.prepend(this.r.domElement); this.olcham(host); }
   yop(): void { const s = this.kit?.scene; if (!s) return; s.traverse((o) => { const m = o as THREE.Mesh; m.geometry?.dispose(); for (const x of m.material ? (Array.isArray(m.material) ? m.material : [m.material]) : []) { for (const v of Object.values(x)) if (v instanceof THREE.Texture && v !== this.env) v.dispose(); x.dispose(); } }); if (s.background instanceof THREE.Texture) s.background.dispose(); this.kit = null; this.yangila = null; }
   olcham(h: HTMLElement): void { const w = h.clientWidth, b = h.clientHeight; if (!w || !b) return; this.r.setSize(w, b); this.cam.aspect = w / b; this.cam.updateProjectionMatrix(); this.c.minDistance = 0.2; this.c.maxDistance = 6; }
   kadr(q: number): void { if (this.erkin) return; const K = this.S!.kadr; let i = 0; while (i < K.length - 2 && q > K[i + 1][0]) i++; const [q0, d0, g0] = K[i], [q1, d1, g1] = K[Math.min(K.length - 1, i + 1)], x = q1 > q0 ? Math.max(0, Math.min(1, (q - q0) / (q1 - q0))) : 0, e = x * x * (3 - 2 * x); this.b.set(...g0).lerp(this.a.set(...g1), e); this.c.target.copy(this.b); this.cam.position.set(...d0).lerp(this.a.set(...d1), e); if (this.cam.aspect < 1.3) this.cam.position.sub(this.b).multiplyScalar(Math.min(1.5, 1.3 / this.cam.aspect)).add(this.b); }

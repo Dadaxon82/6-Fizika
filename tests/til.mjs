@@ -9,6 +9,7 @@ async function bosib(p, f) {
   const js = (fn, a) => p.evaluate(fn, a); await js(() => { document.querySelectorAll('details').forEach((d) => { d.open = true; }); });
   await js(() => { document.querySelectorAll('[data-hint]').forEach((b) => { for (let i = 0; i < 3; i++) b.click(); }); document.querySelectorAll('.quiz').forEach((z) => { z.querySelector('input').click(); z.querySelector('[data-check]').click(); }); });
   await p.waitForTimeout(100); await js(() => document.querySelectorAll('.quiz').forEach((z) => { z.querySelectorAll('.q').forEach((q) => q.querySelector(`input[value="${q.dataset.a}"]`)?.click()); z.querySelector('[data-check]').click(); }));
+  await js(() => { if (window.__sahna) for (const x of Object.values(window.__sahna)) x.surat(0.5); }); // 3D sahnadagi yozuvlar ham tarjima qilinganmi
   if (!/mavzu/.test(f)) return;
   for (const v of ['5', '4,9 N', '49 N', '3 kg', '4 xx', '1 N', '']) { await js((v) => document.querySelectorAll('.sub[data-ans]').forEach((s) => { const i = s.querySelector('input'); if (!i) return; i.value = v; s.querySelector('button').click(); }), v); await p.waitForTimeout(60); }
   await js(() => { document.querySelectorAll('.reja').forEach((r) => { r.querySelectorAll('[role=tab]').forEach((t) => t.click()); r.querySelectorAll('[data-xato]').forEach((b) => b.click()); }); document.querySelectorAll('[data-copy]').forEach((b) => b.click()); });

@@ -13,7 +13,7 @@ const BIR = new RegExp(`((?:^|[^\\p{L}])(?:[Вв]|[Сс]колько)(?:\\s|&nbs
 const YAKKA = /(?<![\p{L}\d/.\-_="&])(?:[kM]Wh|[kMG]W|[kM]J|kkal|mkg\/kg|mkg|mg|km|cm|mm|ml|km²|[cdkm]?m[²³])(?![\p{L}\d/²³‘="-])/gu; // sonsiz yakka birlik: «млрд kWh»
 /** Rus matnida кг, г, Н, м, с; inglizchada o‘nli nuqta. Kattalik belgilari (m, g, P) o‘zgarmaydi. */
 export function bezak(s: string, t: Til): string {
-  if (t === 1) return sonBirlik(s, RUB).replace(YAKKA, (u) => RUB[u]).replace(BIR, (_, a: string, u: string) => a + RUB[u]).replace(/(?<![\p{L}\d])N\/kg(?!\p{L})/gu, 'Н/кг').replace(/(?<![\p{L}/])kg(?!\p{L})/gu, 'кг').replace(/(?<![\p{L}/])N(?![\p{L}₀-₉])/gu, 'Н').replace(/(\d\s?|\()g(?![\p{L}₀-₉])/gu, '$1г');
+  if (t === 1) return sonBirlik(s, RUB).replace(YAKKA, (u) => RUB[u]).replace(BIR, (_, a: string, u: string) => a + RUB[u]).replace(/(?<![\p{L}\d])N\/kg(?!\p{L})/gu, 'Н/кг').replace(/(?<![\p{L}/])kg(?!\p{L})/gu, 'кг').replace(/(?<![\p{L}/])N(?![\p{L}₀-₉])/gu, 'Н').replace(/(\d\s?|\()g(?![\p{L}₀-₉])/gu, '$1г').replace(/Н·m(?!\p{L})/gu, 'Н·м');
   return t === 2 ? sonBirlik(s.replace(/(\d),(?=\d)/g, '$1.'), EN1).replace(/(?<![\p{L}\d/])mkg(?=\/kg|(?![\p{L}/]))/gu, 'µg') : s;
 }
 export const uchTil = (el: Element): Til => (el.closest('[data-uch]') ? til() : 0);

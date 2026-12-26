@@ -37,10 +37,13 @@ import { SAHNA84, YOZUV84 } from './masala84.ts';
 import { SAHNA91, YOZUV91 } from './masala91.ts';
 import { SAHNA92, YOZUV92 } from './masala92.ts';
 import { SAHNA93, YOZUV93 } from './masala93.ts';
+import { SAHNA101, YOZUV101 } from './masala101.ts';
+import { SAHNA102, YOZUV102 } from './masala102.ts';
+import { SAHNA103, YOZUV103 } from './masala103.ts';
 type V3 = [number, number, number];
 export interface MasalaSahna { kadr: [number, V3, V3][]; davr: number; alt: Uch; quri: (k: Kit) => (q: number, t: number) => void }
-export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21, ...SAHNA22, ...SAHNA23, ...SAHNA24, ...SAHNA31, ...SAHNA32, ...SAHNA33, ...SAHNA34, ...SAHNA35, ...SAHNA36, ...SAHNA41, ...SAHNA42, ...SAHNA43, ...SAHNA44, ...SAHNA51, ...SAHNA52, ...SAHNA53, ...SAHNA61, ...SAHNA62, ...SAHNA72, ...SAHNA73, ...SAHNA74, ...SAHNA81, ...SAHNA82, ...SAHNA83, ...SAHNA84, ...SAHNA91, ...SAHNA92, ...SAHNA93 };
-const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21, ...YOZUV22, ...YOZUV23, ...YOZUV24, ...YOZUV31, ...YOZUV32, ...YOZUV33, ...YOZUV34, ...YOZUV35, ...YOZUV36, ...YOZUV41, ...YOZUV42, ...YOZUV43, ...YOZUV44, ...YOZUV51, ...YOZUV52, ...YOZUV53, ...YOZUV61, ...YOZUV62, ...YOZUV72, ...YOZUV73, ...YOZUV74, ...YOZUV81, ...YOZUV82, ...YOZUV83, ...YOZUV84, ...YOZUV91, ...YOZUV92, ...YOZUV93 };
+export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21, ...SAHNA22, ...SAHNA23, ...SAHNA24, ...SAHNA31, ...SAHNA32, ...SAHNA33, ...SAHNA34, ...SAHNA35, ...SAHNA36, ...SAHNA41, ...SAHNA42, ...SAHNA43, ...SAHNA44, ...SAHNA51, ...SAHNA52, ...SAHNA53, ...SAHNA61, ...SAHNA62, ...SAHNA72, ...SAHNA73, ...SAHNA74, ...SAHNA81, ...SAHNA82, ...SAHNA83, ...SAHNA84, ...SAHNA91, ...SAHNA92, ...SAHNA93, ...SAHNA101, ...SAHNA102, ...SAHNA103 };
+const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21, ...YOZUV22, ...YOZUV23, ...YOZUV24, ...YOZUV31, ...YOZUV32, ...YOZUV33, ...YOZUV34, ...YOZUV35, ...YOZUV36, ...YOZUV41, ...YOZUV42, ...YOZUV43, ...YOZUV44, ...YOZUV51, ...YOZUV52, ...YOZUV53, ...YOZUV61, ...YOZUV62, ...YOZUV72, ...YOZUV73, ...YOZUV74, ...YOZUV81, ...YOZUV82, ...YOZUV83, ...YOZUV84, ...YOZUV91, ...YOZUV92, ...YOZUV93, ...YOZUV101, ...YOZUV102, ...YOZUV103 };
 const kam = matchMedia('(prefers-reduced-motion: reduce)');
 
 class Chizgich {

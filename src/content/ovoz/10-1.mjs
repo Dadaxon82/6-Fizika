@@ -1,0 +1,11 @@
+/** 10.1 mavzusining ovozli matnlari: UZ, RU, EN. «‖» — animatsiya bosqichi chegarasi. Mashq va masala shartlari sahifadan olinadi (tools/oqish.mjs). */
+export default {
+  lab: {
+    l1: ['Stolda beshta namuna turibdi. Har birining hajmi [100 cm³|yuz kub santimetr]. Chapda suvli idish, o‘ngda tarozi. Men ko‘rsataman, siz kuzating.', 'На столе пять образцов. Объём каждого [100 cm³|сто кубических сантиметров]. Слева сосуд с водой, справа весы. Я показываю, вы наблюдайте.', 'There are five samples on the table. Each has a volume of [100 cm³|one hundred cubic centimetres]. On the left is a tank of water, on the right a balance. I will show you, so please watch.'],
+    l2: ['Quruq qumtoshning massasi [215 g|ikki yuz o‘n besh gramm]. Bu boshlang‘ich nuqta, natijani yozamiz.', 'Масса сухого песчаника [215 g|двести пятнадцать граммов]. Это начальная точка, записываем результат.', 'The dry sandstone has a mass of [215 g|two hundred and fifteen grams]. This is the starting point, so we record the result.'],
+    l3: ['Endi uni bir sutka suvda qoldiramiz, artib, yana tortamiz. Massasi o‘zgaradimi?', 'Теперь оставим его в воде на сутки, вытрем и снова взвесим. Изменится ли масса?', 'Now we leave it in water for a day, wipe it and weigh it again. Will the mass change?'],
+    l4: ['Massasi [228 g|ikki yuz yigirma sakkiz gramm] bo‘ldi. Demak, ichiga [13 g|o‘n uch gramm] suv kirdi, bu [6 %|olti foiz]. Tosh butun ko‘rinsa ham, ichida g‘ovaklar bor. Natijani yozamiz.', 'Масса стала [228 g|двести двадцать восемь граммов]. Значит, внутрь вошло [13 g|тринадцать граммов] воды, это [6 %|шесть процентов]. Камень кажется цельным, но внутри есть поры. Записываем результат.', 'The mass is now [228 g|two hundred and twenty-eight grams]. So [13 g|thirteen grams] of water went in, which is [6 %|six per cent]. The rock looks solid, but there are pores inside. We record the result.'],
+    l5: ['Granit, marmar, g‘isht va pemzani o‘zingiz tekshiring. Pemza suvga cho‘kadimi? Navbat sizga.', 'Гранит, мрамор, кирпич и пемзу проверьте сами. Утонет ли пемза в воде? Ваша очередь.', 'Test granite, marble, brick and pumice yourself. Does pumice sink in water? It is your turn.'],
+  },
+  oqish: { uz: {}, ru: {}, en: {} },
+};

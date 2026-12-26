@@ -535,4 +535,5 @@ export default {
 "Bulutli kun: batareya # % gacha to‘ldi, chiroq yarim tunga yaqin o‘chdi.": ["Пасмурный день: батарея зарядилась до # %, фонарь погас ближе к полуночи.", "A cloudy day: the battery charged to # %, and the light went out near midnight."],
 "soat #:#": ["время #:#", "time #:#"],
 "batareya # %": ["батарея # %", "battery # %"],
+"Izolyator": ["Изолятор", "Insulator"],
 };

@@ -484,4 +484,6 @@ export default {
 "faqat oshxona o‘chdi": ["погасла только кухня", "only the kitchen went dark"],
 "uchalasi ham yorqin": ["все три яркие", "all three are bright"],
 "10 ta lampa: halogen #; KLL #; LED # kWh.": ["10 ламп: галогенная #; КЛЛ #; LED # kWh.", "10 lamps: halogen #; CFL #; LED # kWh."],
+"Kuchlanish": ["Напряжение", "Voltage"],
+"LED": ["LED", "LED"],
 };

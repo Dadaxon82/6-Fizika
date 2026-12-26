@@ -1,0 +1,11 @@
+/** 10.5 mavzusining ovozli matnlari: UZ, RU, EN. «‖» — animatsiya bosqichi chegarasi. Mashq va masala shartlari sahifadan olinadi (tools/oqish.mjs). */
+export default {
+  lab: {
+    l1: ['Tebranuvchi stol yer o‘rnida ishlaydi. U [10 mm|o‘n millimetr] ga u yoq-bu yoqqa siljiydi. Chastota bir soniyadagi tebranishlar sonini bildiradi. Men ko‘rsataman, siz kuzating.', 'Вибростол заменяет землю. Он сдвигается туда и обратно на [10 mm|десять миллиметров]. Частота показывает число колебаний за одну секунду. Я показываю, вы наблюдайте.', 'A shaking table stands in for the ground. It moves back and forth by [10 mm|ten millimetres]. Frequency is the number of vibrations in one second. I will show you, so please watch.'],
+    l2: ['Ikki qavatli maket, chastota [1 Hz|bir gers]. Tom ham taxminan [10 mm|o‘n millimetr] ga siljidi. Natijani yozamiz.', 'Двухэтажный макет, частота [1 Hz|один герц]. Крыша тоже сдвинулась примерно на [10 mm|десять миллиметров]. Записываем результат.', 'A model with two floors and a frequency of [1 Hz|one hertz]. The roof also moved by about [10 mm|ten millimetres]. We record the result.'],
+    l3: ['Endi chastotani [5 Hz|besh gers] qilamiz. Yer baribir [10 mm|o‘n millimetr] ga siljiydi. Tom-chi?', 'Теперь устанавливаем частоту [5 Hz|пять герц]. Земля всё так же сдвигается на [10 mm|десять миллиметров]. А крыша?', 'Now we set the frequency to [5 Hz|five hertz]. The ground still moves by [10 mm|ten millimetres]. What about the roof?'],
+    l4: ['Tom [51 mm|ellik bir millimetr] ga siljidi! Chastota maketnikiga mos keldi. Bu hodisa rezonans deyiladi. Natijani yozamiz.', 'Крыша сдвинулась на [51 mm|пятьдесят один миллиметр]! Частота совпала с частотой макета. Это явление называется резонансом. Записываем результат.', 'The roof moved by [51 mm|fifty-one millimetres]! The frequency matched that of the model. This is called resonance. We record the result.'],
+    l5: ['Boshqa qavatlar uchun xavfli chastotani toping. So‘ng seysmik yostiqni sinang. Navbat sizga.', 'Найдите опасную частоту для других этажей. Потом испытайте сейсмическую подушку. Ваша очередь.', 'Find the dangerous frequency for other numbers of floors. Then test the seismic pad. It is your turn.'],
+  },
+  oqish: { uz: {}, ru: {}, en: {} },
+};

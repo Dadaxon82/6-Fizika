@@ -7,5 +7,9 @@ export default {
     l4: ['Endi [5 mkm|besh mikrometr]li, 20 marta kichik tomchini tanlaymiz. U changdek muallaq turadi, havo oqimi uni sinf bo‘ylab olib yuradi.', 'Теперь выбираем каплю в 20 раз меньше, 5 микрометров. Она висит в воздухе, как пыль, и поток воздуха носит её по классу.', 'Now we choose a drop 20 times smaller, 5 micrometres. It hangs in the air like dust, and the air flow carries it around the classroom.'],
     l5: ['Endi to‘rt o‘lchamni o‘zingiz taqqoslang: havoda qancha qoldi va qayergacha yetdi? Navbat sizga.', 'Теперь сравните сами четыре размера: сколько осталось в воздухе и как далеко они улетели? Ваша очередь.', 'Now compare the four sizes yourself: how much is left in the air and how far did it travel? It is your turn.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: {
+    uz: { '6-b da': 'Olti be sinfda', 'h = 1,6 m; v = 0,02 m/s': 'balandlik bir butun o‘ndan olti metr; tezlik sekundiga nol butun yuzdan ikki metr', 'h = 1,5 m; v = 0,075 m/s': 'balandlik bir yarim metr; tezlik sekundiga nol butun mingdan yetmish besh metr', 't = 1,5 : 0,075 = 20 s': 'Vaqt bir yarimni nol butun mingdan yetmish beshga bo‘lsak, yigirma sekund' },
+    ru: { '6-a': 'шестого А', '6-b': 'шестом Б', 'с 1,5 метра': 'с полутора метров', 'и mkm': 'и микрометрах' },
+    en: {},
+  },
 };

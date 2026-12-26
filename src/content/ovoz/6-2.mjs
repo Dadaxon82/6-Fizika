@@ -1,0 +1,11 @@
+/** 6.2 mavzusining ovozli matnlari: UZ, RU, EN. «‖» — animatsiya bosqichi chegarasi. Mashq va masala shartlari sahifadan olinadi (tools/oqish.mjs). */
+export default {
+  lab: {
+    l1: ['Bu hovuz kesimi. Zanjir shunday: suv o‘ti, dafniya, mayda baliq, yirik baliq, qo‘ton. Yorug‘ halqa qaysi jonzotdan namuna olinganini ko‘rsatadi. Men ko‘rsataman, siz kuzating.', 'Это пруд в разрезе. Цепь такая: водоросли, дафния, мелкая рыба, крупная рыба, цапля. Светящееся кольцо показывает, у кого взяли пробу. Я показываю, вы наблюдайте.', 'This is a cross-section of a pond. The chain is: algae, water flea, small fish, large fish, heron. The glowing ring shows which one the sample comes from. I will show you, so please watch.'],
+    l2: ['Suv o‘ti quyosh nuridan [10 000 kJ|o‘n ming kilojoul] energiya to‘pladi. Unda zararli moddaning juda ozi bor: bir kilogrammda bir mikrogramm. Yozamiz.', 'Водоросли накопили от солнца [10 000 kJ|десять тысяч килоджоулей] энергии. Вредного вещества в них очень мало: один микрограмм на килограмм. Записываем.', 'The algae stored [10 000 kJ|ten thousand kilojoules] of energy from the Sun. They hold very little of the harmful substance: one microgram per kilogram. We record it.'],
+    l3: ['Dafniya suv o‘tini yedi. Energiyaning ko‘pi harakat va issiqlikka ketdi, [1000 kJ|ming kilojoul] qoldi. Zararli modda esa chiqib ketmadi va ikki marta ko‘paydi.', 'Дафния съела водоросли. Большая часть энергии ушла на движение и тепло, осталась [1000 kJ|тысяча килоджоулей]. А вредное вещество не вышло, его стало вдвое больше.', 'The water flea ate the algae. Most of the energy went into movement and heat, and [1000 kJ|one thousand kilojoules] were left. The harmful substance did not leave the body, and there is twice as much of it.'],
+    l4: ['Natijani yozamiz va zanjir bo‘ylab davom etamiz.', 'Записываем результат и идём дальше по цепи.', 'We record the result and move on along the chain.'],
+    l5: ['Endi baliqlar va qo‘tonni o‘zingiz o‘lchang. Har qadamda ikkala son necha marta o‘zgaradi? Navbat sizga.', 'Теперь сами измерьте рыб и цаплю. Во сколько раз меняются оба числа на каждом шаге? Ваша очередь.', 'Now measure the fish and the heron yourself. How many times does each number change at every step? It is your turn.'],
+  },
+  oqish: { uz: {}, ru: {}, en: {} },
+};

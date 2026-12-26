@@ -7,5 +7,9 @@ export default {
     l4: ['Karbonat angidrid [1800 ppm|bir ming sakkiz yuz pi pi em]dan oshdi. Bu havo zaharli degani emas, lekin sinf bir-birimizning nafasimizga to‘la. Natijani yozamiz.', 'Углекислого газа стало больше [1800 ppm|тысячи восьмисот пи-пи-эм]. Это не значит, что воздух ядовит, но класс полон нашего общего дыхания. Записываем результат.', 'Carbon dioxide has passed [1800 ppm|1800 P P M]. That does not mean the air is poisonous, but the classroom is full of each other’s breath. We record the result.'],
     l5: ['Endi derazani ochib sinang. Keyin deraza yopiq holda filtrni yoqing: ikkala asbob ham kamayadimi? Navbat sizga.', 'Теперь откройте окно и проверьте. Затем закройте окно и включите фильтр: уменьшатся ли показания обоих приборов? Ваша очередь.', 'Now open the window and test it. Then close the window and switch on the filter: do both readings go down? It is your turn.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: {
+    uz: {},
+    ru: { 'N = 576 : 144 = 4 раза': 'Число обменов: пятьсот семьдесят шесть разделить на сто сорок четыре равно четыре раза', 'N = Q : V': 'число обменов равно воздуху, вошедшему за час, делённому на объём комнаты', 'с 0-й минуты': 'с нулевой минуты', '(см. часть 4)': '(смотрите часть четыре)' },
+    en: {},
+  },
 };

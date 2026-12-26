@@ -7,5 +7,5 @@ export default {
     l4: ['Uch qatlam qo‘yamiz. Har bir qatlam qolgan zarrachalarning bir qismini ushlaydi.', 'Ставим три слоя. Каждый слой задерживает часть оставшихся частиц.', 'We put in three layers. Each layer catches a part of the particles that are left.'],
     l5: ['Endi ikkala materialni o‘lchab, eng maqbul to‘siqni tanlang. Tananing o‘z to‘siqlari ham shunday qatlam-qatlam ishlaydi. Navbat sizga.', 'Теперь измерьте оба материала и выберите лучшую преграду. Защита нашего тела тоже работает слой за слоем. Ваша очередь.', 'Now measure both materials and choose the best barrier. The body’s own defences also work layer by layer. It is your turn.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: { uz: {}, ru: { 'с 90.': 'с девяноста.' }, en: {} },
 };

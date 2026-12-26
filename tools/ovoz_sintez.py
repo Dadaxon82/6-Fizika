@@ -30,30 +30,75 @@ if til == 'uz':
     from chatterbox.tts import ChatterboxTTS; from chatterbox.models.t3 import T3; from chatterbox.models.t3.modules.t3_config import T3Config; from chatterbox.models.s3gen import S3Gen; from chatterbox.models.voice_encoder import VoiceEncoder; from chatterbox.models.tokenizers import EnTokenizer
     ve = VoiceEncoder(); ve.load_state_dict(load_file(TTS / 'cb/ve.safetensors')); t3 = T3(T3Config(text_tokens_dict_size=2454)); t3.load_state_dict(load_file(TTS / 'uz/t3_finetuned_merged.safetensors')); s3 = S3Gen(); s3.load_state_dict(load_file(TTS / 'cb/s3gen.safetensors'), strict=False)
     E = ChatterboxTTS(t3.eval(), s3.eval(), ve.eval(), EnTokenizer(str(TTS / 'uz/tokenizer.json')), 'cpu'); E.prepare_conditionals(str(TTS / 'uz/reference_voice.wav')); SR = E.sr
-    # bfloat16: AMX/AVX512 li protsessorda taxminan ikki baravar tez
-    B = torch.bfloat16; t3.tfmr.to(B); f1, f2 = t3.tfmr.forward, s3.flow.decoder.estimator.forward
-    def tana(*a, inputs_embeds=None, **q):
-        r = f1(*a, inputs_embeds=inputs_embeds.to(B), **q); r.last_hidden_state = r.last_hidden_state.float()
-        if r.hidden_states: r.hidden_states = tuple(x.float() for x in r.hidden_states)
-        return r
+    from transformers.cache_utils import DynamicCache; import torch.nn.functional as F; from chatterbox.tts import punc_norm
+    # bfloat16: AMX/AVX512 li protsessorda tez; gaplar 16 talab birga o‘qiladi: bitta gapni alohida o‘qishdan bir necha barobar arzon
+    B = torch.bfloat16; t3.tfmr.to(B); f2 = s3.flow.decoder.estimator.forward
     def oqim(*a, **q):
         with torch.autocast('cpu', B): return f2(*a, **q).float()
-    t3.tfmr.forward = tana; s3.flow.decoder.estimator.forward = oqim
-    def ovoz(m, u): torch.manual_seed(42 + u); return E.generate(re.sub("[‘’]", "'", m), repetition_penalty=2.0).squeeze().numpy().astype('float32')
+    s3.flow.decoder.estimator.forward = oqim; GEN = dict(E.conds.gen); GEN.update(prompt_token=GEN['prompt_token'][:, :100], prompt_token_len=torch.tensor([100]), prompt_feat=GEN['prompt_feat'][:, :200])
+    @torch.inference_mode()
+    def toplam(matnlar, urug, cfg=.5, temp=.8, min_p=.05, rep=2.0, top_p=1.0):
+        """Bir nechta gapni birga o‘qiydi: har qator — bitta gap, CFG juftlari ketma-ket."""
+        t3 = E.t3; hp = t3.hp; X = []; EOS = hp.stop_speech_token
+        for m in matnlar:
+            tt = E.tokenizer.text_to_tokens(punc_norm(re.sub('[‘’]', "'", m))); tt = F.pad(F.pad(torch.cat([tt, tt]), (1, 0), value=hp.start_text_token), (0, 1), value=hp.stop_text_token).long()
+            e, _ = t3.prepare_input_embeds(t3_cond=E.conds.t3, text_tokens=tt, speech_tokens=hp.start_speech_token * torch.ones_like(tt[:, :1]), cfg_weight=cfg)
+            b = t3.speech_emb(torch.tensor([[hp.start_speech_token]])) + t3.speech_pos_emb.get_fixed_embedding(0); X.append(torch.cat([e, torch.cat([b, b])], 1))
+        n = len(X); L = max(x.size(1) for x in X); M = torch.zeros(2 * n, L, dtype=torch.long); I = torch.zeros(2 * n, L, X[0].size(2))
+        for i, x in enumerate(X): I[2 * i:2 * i + 2, L - x.size(1):] = x; M[2 * i:2 * i + 2, L - x.size(1):] = 1
+        past = DynamicCache(); pos = (M.cumsum(1) - 1).clamp(min=0); G = [[hp.start_speech_token] for _ in range(n)]; tirik = list(range(n)); g = torch.Generator().manual_seed(42 + urug)
+        eng = [int(len(m) / 7 * 25) + 40 for m in matnlar]; oz = [int(len(m) / 26 * 25) for m in matnlar]
+        for q in range(max(eng)):
+            o = t3.tfmr(inputs_embeds=I.to(torch.bfloat16), attention_mask=M, position_ids=pos, past_key_values=past, use_cache=True, return_dict=True)
+            z = t3.speech_head(o.last_hidden_state[:, -1].float()); z = z[0::2] + cfg * (z[0::2] - z[1::2])
+            for r, i in enumerate(tirik):
+                u = torch.tensor(sorted(set(G[i]))); v = z[r, u]; z[r, u] = torch.where(v < 0, v * rep, v / rep)
+                if q < oz[i]: z[r, EOS] = -1e9
+                if q >= eng[i]: z[r] = -1e9; z[r, EOS] = 0
+            p = torch.softmax(z / temp, -1); p = torch.where(p < min_p * p.max(-1, keepdim=True).values, 0, p); k = torch.multinomial(p, 1, generator=g)
+            for r, i in enumerate(tirik): G[i].append(int(k[r]))
+            qol = [r for r in range(len(tirik)) if int(k[r]) != EOS]
+            if not qol: break
+            if len(qol) < len(tirik): J = torch.tensor([j for r in qol for j in (2 * r, 2 * r + 1)]); past.batch_select_indices(J); M = M[J]; pos = pos[J]; k = k[qol]; tirik = [tirik[r] for r in qol]
+            e = t3.speech_emb(k) + t3.speech_pos_emb.get_fixed_embedding(q + 1); I = e.repeat_interleave(2, 0); M = torch.cat([M, torch.ones(M.size(0), 1, dtype=torch.long)], 1); pos = pos[:, -1:] + 1
+        return [torch.tensor([y for y in x[1:] if y < 6561]) for x in G]
+    def ovozlar(M, u):
+        with torch.inference_mode():
+            for s in toplam(M, u): yield E.watermarker.apply_watermark(s3.inference(speech_tokens=s, ref_dict=GEN, n_cfm_timesteps=5)[0].squeeze().numpy(), sample_rate=SR).astype('float32') if len(s) > 5 else np.zeros(SR, 'float32')
 else:
     from supertonic import TTS as ST; E = ST(model='supertonic-3', model_dir=str(TTS / 'st'), auto_download=False, intra_op_num_threads=N); uslub = E.get_voice_style('F1'); SR = E.sample_rate
     def ovoz(m, u): np.random.seed(42 + u); return E.synthesize(m, voice_style=uslub, lang=til, total_steps=10 + 4 * u, speed=.98)[0].squeeze().astype('float32')
+    def ovozlar(M, u): return (ovoz(m, u) for m in M)
 from faster_whisper import WhisperModel; A = WhisperModel(str(TTS / ('asr-uz' if til == 'uz' else 'asr-x')), device='cpu', compute_type='int8', cpu_threads=N)
 def eshit(w): n = round(len(w) * 16000 / SR); return ' '.join(s.text for s in A.transcribe(np.interp(np.arange(n) * SR / 16000, np.arange(len(w)), w).astype('float32'), language=til, beam_size=5, condition_on_previous_text=False)[0])
-hisob = D / f'hisob-{b}.jsonl'
-for i, m in enumerate(ish):
-    eng = None
-    for u in range(int(os.environ.get('URINISH', '3'))):
-        w = qirq(ovoz(m if re.search(r'[.!?…]["»”]?$', m) else m + '.', u), SR); s = eshit(w); o = oxshash(m, s); tez = len(m) / (len(w) / SR)
-        if not 6 < tez < 26: o -= .3
-        if til == 'uz' and len(s) < .85 * len(m): o -= .1  # oxiri aytilmay qolgan
-        if not eng or o > eng[0]: eng = (o, w, s)
-        if o >= float(os.environ.get('OSTONA', '.9')): break
-    w = eng[1]; w = w * min(.95 / np.abs(w).max(), .09 / np.sqrt((w ** 2).mean())); sf.write(nom(m), w, SR)
-    with hisob.open('a') as f: f.write(json.dumps({'m': m, 'eshitildi': eng[2].strip(), 'o': round(float(eng[0]), 3), 's': round(len(w) / SR, 2)}, ensure_ascii=False) + '\n')
-    print(f'{i + 1}/{len(ish)} {eng[0]:.2f} {m[:60]}', flush=True)
+hisob = D / f'hisob-{b}.jsonl'; URINISH, OSTONA, K = int(os.environ.get('URINISH', '3')), float(os.environ.get('OSTONA', '.9')), 16 if til == 'uz' else 4
+def baho(m, w, s):
+    o = oxshash(m, s); tez = len(m) / (len(w) / SR)
+    if not 6 < tez < 26: o -= .3
+    if til == 'uz' and len(s) < .85 * len(m): o -= .1  # oxiri aytilmay qolgan
+    return o
+def tingla(M, W):
+    """Tanigich har safar 30 s lik oyna hisoblaydi: qisqa yozuvlar bitta oynada tinglanadi, birga mos kelmasa — alohida."""
+    r, g = {}, []
+    def yop():
+        if len(g) > 1:
+            s = eshit(np.concatenate([x for i in g for x in (W[i], np.zeros(SR // 2, 'float32'))]))
+            if oxshash(' '.join(M[i] for i in g), s) > .97: r.update({i: M[i] for i in g})
+        for i in g: r.setdefault(i, None)
+        g.clear()
+    for i, w in enumerate(W):
+        if g and sum(len(W[x]) for x in g) + len(w) > 26 * SR: yop()
+        g.append(i)
+    yop(); return [r[i] or eshit(W[i]) for i in range(len(W))]
+ENG, qol = {}, sorted(ish, key=len)
+for u in range(URINISH):  # avval hammasi bir marta, keyin faqat yomon chiqqanlari yana birga
+    for q in range(0, len(qol), K):
+        M = qol[q:q + K]; W = [qirq(w, SR) if np.abs(w).max() > .01 else w for w in ovozlar([m if re.search(r'[.!?…]["»”]?$', m) else m + '.' for m in M], u)]
+        for m, w, s in zip(M, W, tingla(M, W)):
+            o = float(baho(m, w, s))
+            if m in ENG and o <= ENG[m]: continue
+            ENG[m] = o; sf.write(nom(m), w * min(.95 / max(np.abs(w).max(), 1e-6), .09 / max(np.sqrt((w ** 2).mean()), 1e-6)), SR)
+            with hisob.open('a') as f: f.write(json.dumps({'m': m, 'eshitildi': s.strip(), 'o': round(o, 3), 's': round(len(w) / SR, 2)}, ensure_ascii=False) + '\n')
+            print(f'{u + 1}-urinish {len(ENG)}/{len(ish)} {o:.2f} {m[:60]}', flush=True)
+    qol = [m for m in qol if ENG[m] < OSTONA]
+    if not qol: break

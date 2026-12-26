@@ -8,10 +8,11 @@ import { Kit } from './kit.ts';
 import { SAHNA71 } from './masala71.ts';
 import { SAHNA11, YOZUV11 } from './masala11.ts';
 import { SAHNA12, YOZUV12 } from './masala12.ts';
+import { SAHNA21, YOZUV21 } from './masala21.ts';
 type V3 = [number, number, number];
 export interface MasalaSahna { kadr: [number, V3, V3][]; davr: number; alt: Uch; quri: (k: Kit) => (q: number, t: number) => void }
-export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12 };
-const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12 };
+export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21 };
+const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21 };
 const kam = matchMedia('(prefers-reduced-motion: reduce)');
 
 class Chizgich {

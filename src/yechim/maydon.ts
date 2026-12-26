@@ -69,6 +69,6 @@ export function mountYechim(root: HTMLElement, y: MasalaX, yangimi = false): voi
 }
 /** Sinov va o‘qituvchi uchun: shu masalaning to‘liq to‘g‘ri yechimi. */
 export function namuna(y: Masala): Yechim {
-  const q = qiymatlar(y), k = (b: string) => (b === 'g' && y.birlik === 'kg' ? 1000 : 1);
+  const q = qiymatlar(y), k = (b: string) => (b === y.birlik ? 1 : UNITS[y.birlik][1] / UNITS[b][1]);
   return { berilgan: Object.entries(y.ber).map(([n, [v, b]]) => `${korinish(n)} = ${uz(v, 8)} ${b}`).join('; '), topish: korinish(y.top), birlik: Object.values(y.ber).filter((x) => x[2]).map(([v, b, h]) => `${uz(v, 8)} ${b} = ${uz(v * (UNITS[b][1] / UNITS[h!][1]), 8)} ${h}`).join('; '), formula: `${korinish(y.top)} = ${y.ifoda.replace(/\*/g, '·').replace(/\d/g, (c) => korinish(c))}`, ifoda: '', qoyish: y.ifoda.replace(/[a-zA-Z]\d?/g, (n) => uz(q[n], 8)).replace(/\*/g, ' · ').replace(/\//g, ' : '), hisob: uz(q[y.top]), javob: `${uz(q[y.top] * k(y.javob))} ${y.javob}`, xulosa: 'Natija hayotda bo‘lishi mumkin.' };
 }

@@ -1,9 +1,9 @@
-import { papka, Y } from './tarjima.mjs'; import { qiymatlar } from '../yechim/tashxis.ts';
+import { papka, Y } from './tarjima.mjs'; import { qiymatlar } from '../yechim/tashxis.ts'; import { UNITS } from '../yechim/birlik.ts';
 export const OVOZ = await papka('ovoz'), YECH = await papka('yechim'); const YECHIM = Object.assign({}, ...Object.values(YECH).map((x) => x.default));
 /** 3.0.0: mavzuning ovoz fayli bo‘lsa, kartaga 3D sahna va ovozli shart, hisob bandiga bosqichli yechim maydoni qo‘shiladi. */
 const KART = (kod) => { const [, b, m, x] = kod.match(/^F6-(\d\d)(\d\d)-(\w+)$/) ?? [], k = `${+b}-${+m}`; return x && OVOZ[k] ? `${k}-${x[0] === 'M' ? 'mashq' : 'masala'}/${x}` : ''; };
 const atr = (o) => JSON.stringify(o).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
-const otkazish = (y) => Object.values(y.ber).filter((b) => b[2]).map(([v, b, h]) => `${String(v).replace('.', ',')} ${b} = ${String(v / 1000).replace('.', ',')} ${h}`).join('; ') || 'O‘tkazish shart emas.';
+const otkazish = (y) => Object.values(y.ber).filter((b) => b[2]).map(([v, b, h]) => `${String(v).replace('.', ',')} ${b} = ${String(+(v * UNITS[b][1] / UNITS[h][1]).toPrecision(8)).replace('.', ',')} ${h}`).join('; ') || 'O‘tkazish shart emas.';
 /** Bitta bo‘lakli qoliplar: «<b>A)</b> matn» — tarjimasi matnning tarjimasidan yig‘iladi. */
 const B = (old, x, keyin = '') => Y(old + x + keyin, (t) => [old + t(x) + keyin, old + t(x) + keyin]);
 export const sec = (id, n, title, body) => ({ id, title, html: `<section class="doc-sec" id="${id}"><h2>${B(`<span class="num">${n}</span>`, title)}</h2>${body}</section>` });

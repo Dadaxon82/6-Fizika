@@ -60,7 +60,7 @@ const head = (t, css) => `<!DOCTYPE html>\n<html lang="uz-Latn" data-theme="ligh
 for (const p of Object.values(PAGES)) { p[0] = qisqa(p[0]); p[1] = qisqa(p[1]); }
 const skript = (nom, x) => `<script type="application/json" ${nom}>${JSON.stringify(x).replace(/</g, '\\u003c')}</script>`, tarjimasiz = new Set(), ovozsiz = [], OVU = ovoz('umumiy', OVOZ, ovozsiz), OV = {};
 for (const [f, k] of Object.entries(UCH)) { const L = lugat(PAGES[f][1], UMUMIY, TIL[k].default, tarjimasiz); OV[k] ??= ovoz(k, OVOZ, ovozsiz); PAGES[f][1] = `<div data-uch="${k}">${PAGES[f][1]}${skript('data-lugat', L)}${skript('data-ovoz', { ...OVU, ...OV[k] })}</div>`; }
-if (tarjimasiz.size) { console.warn(`Tarjimasi yo‘q bo‘laklar: ${tarjimasiz.size}`); if (process.env.TARJIMASIZ) fs.writeFileSync(process.env.TARJIMASIZ, JSON.stringify([...tarjimasiz], null, 1)); } if (ovozsiz.length) console.warn(`Yozuvi yo‘q yoki eskirgan ovoz guruhlari: ${ovozsiz.length}: ${ovozsiz.join(', ')}`);
+if (tarjimasiz.size) { console.warn(`Tarjimasi yo‘q bo‘laklar: ${tarjimasiz.size}`); if (process.env.TARJIMASIZ) fs.writeFileSync(process.env.TARJIMASIZ, JSON.stringify([...tarjimasiz], null, 1)); } if (ovozsiz.length) console.warn(`Yozuvi yo‘q yoki eskirgan ovoz guruhlari: ${ovozsiz.length} (${[...new Set(ovozsiz.map((x) => x.match(/^\d+-\d+|^\w+/)[0]))].join(', ')})`);
 
 for (const [f, [t, html]] of Object.entries(PAGES)) {
   const cur = /^mavzu-/.test(f) ? 'index.html' : /^ma(shq|sala)-/.test(f) ? 'masalalar.html' : /^oqituvchi/.test(f) ? 'oqituvchi.html' : f;

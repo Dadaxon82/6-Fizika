@@ -9,7 +9,7 @@ const bir = (s) => qisqa(s).trim().replace(/\s+/g, ' ');
 const YIGMA = new Map();
 /** Qolipli matn: html — o‘zbekchasi, f(t) → [ruscha, inglizcha]; t(x) — bo‘lakning shu tildagi matni. */
 export const Y = (html, f) => { YIGMA.set(bir(html), f); return html; };
-const harfli = (s) => /\p{L}{3}/u.test(s.replace(/<[^>]*>|https?:\S+/g, ' ')), RAQAM = /\d+(?:[.,]\d+)?/g;
+const harfli = (s) => /\p{L}{3}/u.test(s.replace(/<[^>]*>|https?:\S+|(?<=\d\s?)(?:min|kWh)(?!\p{L})/gu, ' ')), RAQAM = /\d+(?:[.,]\d+)?/g;
 /** Sahifa (html) uchun lug‘at: umumiy + mavzu + shu sahifada uchragan qoliplar. Tarjimasi yo‘q bo‘laklar `yoq` ga tushadi. */
 export function lugat(html, umumiy, mavzu, yoq) {
   const L = { ...umumiy, ...mavzu }, top = (x) => { if (L[x]) return L[x]; const n = x.match(RAQAM) ?? [], d = L[x.replace(RAQAM, '#')]; if (!d) return null; return d.map((s) => { let i = 0; return s.replace(/\$(\d)/g, (_, k) => n[k - 1] ?? '').replace(/#/g, () => n[i++] ?? ''); }); };

@@ -2,13 +2,12 @@
 import type { Kit } from './kit.ts';
 import type { MasalaSahna } from './masala3d.ts';
 import { cl, daftar, devorZ, ruchka, sekundomer, son, xona, type Uch } from './masala11.ts';
-import { bosqich, bug, buta, chizgich, doska, mayatnik, menzurka, odam, tikChizgich } from './buyum.ts';
+import { bosqich, bug, buta, chizgich, doska, mayatnik, menzurka, odam, stolKadr, tikChizgich } from './buyum.ts';
 export const YOZUV12: Record<string, Uch> = {
   'A guruh': ['A guruh', 'группа A', 'group A'], 'B guruh': ['B guruh', 'группа B', 'group B'], 'yangi nav': ['yangi nav', 'новый сорт', 'new variety'], 'eski nav': ['eski nav', 'старый сорт', 'old variety'],
   issiq: ['issiq', 'горячая', 'hot'], sovuq: ['sovuq', 'холодная', 'cold'], 'yangi, 40 soat': ['yangi, 40 soat', 'новая, 40 ч', 'new, 40 h'], 'raqobatchi, 20 soat': ['raqobatchi, 20 soat', 'конкурент, 20 ч', 'competitor, 20 h'],
   '1-vosita': ['1-vosita', 'средство 1', 'liquid 1'], '2-vosita': ['2-vosita', 'средство 2', 'liquid 2'], 'dori bilan': ['dori bilan', 'с лекарством', 'with medicine'], dorisiz: ['dorisiz', 'без лекарства', 'no medicine'], sopol: ['sopol', 'керамика', 'ceramic'], shisha: ['shisha', 'стекло', 'glass'], '10 marta': ['10 marta', '10 раз', '10 times'],
 };
-const stolKadr = (x = 0, y = 0.2, z = 1.05): MasalaSahna['kadr'] => [[0, [x + 0.35, y + 0.6, z + 0.4], [x, y + 0.05, -0.3]], [1, [x + 0.05, y + 0.32, z], [x, y + 0.05, -0.35]]];
 export const SAHNA12: Record<string, MasalaSahna> = {
   'F6-0102-M1': { davr: 11, kadr: stolKadr(0, 0.25), alt: ['Koptok to‘rt marta sakraydi. Orqadagi o‘lchagichda balandliklar: 62, 60, 63 va 59 santimetr.', 'Мяч отскакивает четыре раза. На мерной рейке высоты 62, 60, 63 и 59 сантиметров.', 'A ball bounces four times. The heights on the measuring rod are 62, 60, 63 and 59 centimetres.'], quri: (k) => {
     xona(k); tikChizgich(k, [-0.32, 0, -0.45], 0.8, 80, 1, 10); const H = [62, 60, 63, 59], b = k.shar(0.045, k.rang(0xe4572e, 0.5), [0, 0.045, -0.4]), D = doska(k, [0.5, 0.45, devorZ + 0.02], H.map((x) => `${x} cm`), '', 0.32), ch = k.quti(0.3, 0.003, 0.003, k.rang(0xdc2626, 0.4), [-0.13, 0, -0.42]);

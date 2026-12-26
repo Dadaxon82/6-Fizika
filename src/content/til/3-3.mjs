@@ -514,4 +514,5 @@ export default {
 "Uchala idishda ham 40-daqiqadagi haroratni yozing: shunda solishtirish adolatli bo‘ladi.": ["Запишите температуру на 40-й минуте во всех трёх сосудах: тогда сравнение будет честным.", "Record the temperature at minute 40 in all three containers: then the comparison is fair."],
 "60 va 3.": ["60 и 3.", "60 and 3."],
 "400 000; 5 oy; 30 %": ["400 000; 5 месяцев; 30 %", "400 000; 5 months; 30 %"],
+"Isigan havo kengayadi, yengillashadi va ko‘tariladi. O‘rniga sovug‘i keladi: konveksiya. Devorga yaqin tursangiz, nurlanishni ham sezasiz, temir panjarani ushlasangiz — issiqlik o‘tkazishni.": ["Нагретый воздух расширяется, становится легче и поднимается. На его место приходит холодный: это конвекция. Если встать рядом со стеной, почувствуете и излучение, а если взяться за железную решётку — теплопроводность.", "Warmed air expands, becomes lighter and rises. Cold air takes its place: this is convection. If you stand close to the wall you also feel radiation, and if you touch the iron grille, conduction."],
 };

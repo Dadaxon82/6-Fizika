@@ -484,7 +484,7 @@ export default {
 "Faqat lampani o‘chirib o‘lchadim": ["Измерено с выключенной лампой", "Measured with only the lamp off"],
 "Faqat muzni olib o‘lchadim": ["Измерено безо льда", "Measured with only the ice removed"],
 "raqamli hajm o‘lchagich: # ml": ["цифровой измеритель объёма: # ml", "digital volume meter: # ml"],
-"Taxminingiz tasdiqlandi. Quruqlik suvdan tez isiydi. Ustidagi havo ko‘tariladi, o‘rniga ko‘ldan salqin havo keladi. Kechasi teskari: quruqlik tezroq soviydi.": ["Ваше предположение подтвердилось. Суша нагревается быстрее воды. Воздух над ней поднимается, на его место с озера приходит прохладный. Ночью наоборот: суша остывает быстрее.", "Your prediction was right. Land warms faster than water. The air above it rises and cool air comes in from the lake. At night it is the opposite: the land cools faster."],
+"Quruqlik suvdan tez isiydi. Ustidagi havo ko‘tariladi, o‘rniga ko‘ldan salqin havo keladi. Kechasi teskari: quruqlik tezroq soviydi.": ["Суша нагревается быстрее воды. Воздух над ней поднимается, на его место с озера приходит прохладный. Ночью наоборот: суша остывает быстрее.", "Land warms faster than water. The air above it rises and cool air comes in from the lake. At night it is the opposite: the land cools faster."],
 "lampa o‘chiq, muz bor": ["лампа выкл., лёд есть", "lamp off, ice"],
 "jarayon sekin": ["процесс медленный", "the process is slow"],
 "lampa o‘chiq, muz yo‘q": ["лампа выкл., льда нет", "lamp off, no ice"],

@@ -499,4 +499,5 @@ export default {
 "ha": ["да", "yes"],
 "1000 kWh ga 270 m³.": ["На 1000 kWh 270 m³.", "270 m³ for 1000 kWh."],
 "50 va 1000 MW.": ["50 и 1000 MW.", "50 and 1000 MW."],
+"Kechqurun chiroqlar yonadi, quyosh esa botadi. Akkumulyator bo‘lsa, kunduzgi ortiqcha elektr kechqurun ishlatiladi.": ["Вечером загораются лампы, а солнце садится. Если есть аккумулятор, лишнее дневное электричество используют вечером.", "In the evening the lights come on and the sun sets. With a battery, the extra electricity of the day is used in the evening."],
 };

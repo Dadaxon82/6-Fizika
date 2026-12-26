@@ -1,7 +1,7 @@
 """Matnga yomon mos kelgan yozuvlar (o‘xshashlik < 0,86): python tools/ovoz_qayta.py <bob-mavzu> <wav papkasi> [--hisob]. Odatda faylni o‘chiradi (qayta o‘qish uchun), --hisob bilan faqat ro‘yxat beradi."""
 import json, pathlib, sys
 k, W = sys.argv[1], pathlib.Path(sys.argv[2])
-for til in ['uz', 'ru', 'en']:
+for til in [t for t in ['uz', 'ru', 'en'] if (W / f'{k}-{t}.json').exists()]:
     H = {r['m']: r['f'] for r in json.loads((W / f'{k}-{til}.json').read_text('utf8')).values()}; E = {}
     for f in (W / til).glob('hisob-*.jsonl'):
         for l in f.open():

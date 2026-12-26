@@ -529,7 +529,7 @@ export default {
 "So‘laksiz va # °C da #-daqiqada": ["Без слюны и при # °C на #-й минуте", "Without saliva and at # °C, at # minutes"],
 "rang datchigi: # %": ["датчик цвета: # %", "colour sensor: # %"],
 "shakar datchigi: # %": ["датчик сахара: # %", "sugar sensor: # %"],
-"Taxminingiz natijaga mos kelmadi. Faqat juda mayda zarrachalar o‘tadi. Shuning uchun oziq avval maydalanadi, keyin kimyoviy yo‘l bilan parchalanadi.": ["Ваше предположение не совпало с результатом. Проходят только очень мелкие частицы. Поэтому пищу сначала измельчают, а потом расщепляют химическим путём.", "Your guess did not match the result. Only very small particles pass through. That is why food is first ground and then broken down chemically."],
+"Faqat juda mayda zarrachalar o‘tadi. Shuning uchun oziq avval maydalanadi, keyin kimyoviy yo‘l bilan parchalanadi.": ["Проходят только очень мелкие частицы. Поэтому пищу сначала измельчают, а потом расщепляют химическим путём.", "Only very small particles pass through. That is why food is first ground and then broken down chemically."],
 "mayda, so‘lak, # °C": ["мелкий, слюна, # °C", "crushed, saliva, # °C"],
 "mayda, suv, # °C": ["мелкий, вода, # °C", "crushed, water, # °C"],
 "✗ qolgan kraxmal: qayta o‘qing": ["✗ остаток крахмала: прочитайте снова", "✗ starch left: read it again"],

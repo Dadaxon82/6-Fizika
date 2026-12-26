@@ -7,5 +7,5 @@ export default {
     l4: ['Tom [51 mm|ellik bir millimetr] ga siljidi! Chastota maketnikiga mos keldi. Bu hodisa rezonans deyiladi. Natijani yozamiz.', 'Крыша сдвинулась на [51 mm|пятьдесят один миллиметр]! Частота совпала с частотой макета. Это явление называется резонансом. Записываем результат.', 'The roof moved by [51 mm|fifty-one millimetres]! The frequency matched that of the model. This is called resonance. We record the result.'],
     l5: ['Boshqa qavatlar uchun xavfli chastotani toping. So‘ng seysmik yostiqni sinang. Navbat sizga.', 'Найдите опасную частоту для других этажей. Потом испытайте сейсмическую подушку. Ваша очередь.', 'Find the dangerous frequency for other numbers of floors. Then test the seismic pad. It is your turn.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: { uz: {}, ru: { 'Telegram': 'Телеграме', '. P': '. Пэ', '. S': '. Эс', 'P:': 'Пэ:', 'S:': 'Эс:', 'P': 'пэ', 'S': 'эс' }, en: {} },
 };

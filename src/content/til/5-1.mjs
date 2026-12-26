@@ -509,7 +509,7 @@ export default {
 "# va # mkm: #-soniyada": ["# и # mkm: на #-й секунде", "# and # mkm: at # seconds"],
 "zarracha sanagich: # %": ["счётчик частиц: # %", "particle counter: # %"],
 "lazerli chizg‘ich: # m": ["лазерная линейка: # m", "laser ruler: # m"],
-"Taxminingiz natijaga mos kelmadi. # · # · # · # · # = #. Har bosqichda ko‘paytiriladi, qo‘shilmaydi. O‘rtacha son # dan kamaysa, zanjir o‘zi so‘nadi.": ["Ваше предположение не совпало с результатом. # · # · # · # · # = #. На каждом этапе идёт умножение, а не сложение. Если среднее число меньше #, цепочка затухает сама.", "Your guess did not match the result. # · # · # · # · # = #. Each stage multiplies, it does not add. If the average number is below #, the chain dies out by itself."],
+"# · # · # · # · # = #. Har bosqichda ko‘paytiriladi, qo‘shilmaydi. O‘rtacha son # dan kamaysa, zanjir o‘zi so‘nadi.": ["# · # · # · # · # = #. На каждом этапе идёт умножение, а не сложение. Если среднее число меньше #, цепочка затухает сама.", "# · # · # · # · # = #. Each stage multiplies, it does not add. If the average number is below #, the chain dies out by itself."],
 "deyarli hammasi havoda": ["почти все в воздухе", "almost all are in the air"],
 "✗ havoda qolgani: qayta o‘qing": ["✗ осталось в воздухе: прочитайте ещё раз", "✗ left in the air: read it again"],
 "jami #": ["всего #", "# in all"],

@@ -2,7 +2,9 @@
  * node tools/til.mjs yoz <k> <fayl> — «raqam¦ruscha¦inglizcha» qatorlarini src/content/til/<k>.mjs ga qo‘shadi. «u» bilan boshlangan raqam umumiy lug‘atga tushadi, «=matn¦ru¦en» — kaliti qo‘lda yozilgan qator. */
 import fs from 'node:fs'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { pathToFileURL } from 'node:url';
 const [, , ish, k, fayl] = process.argv, D = 'src/content/til/', P = `node_modules/.til-${k}.json`, bor = async (n) => (fs.existsSync(D + n) ? (await import(pathToFileURL(path.resolve(D + n)))).default : {});
-const yoz = (n, h, o) => fs.writeFileSync(D + n, h + '\nexport default {\n' + Object.entries(o).map(([k, v]) => `${JSON.stringify(k)}: [${v.map((x) => JSON.stringify(x)).join(', ')}],`).join('\n') + '\n};\n'), bosh = (n) => fs.readFileSync(D + n, 'utf8').split('\nexport default')[0];
+// Taxmin xulosasi ikki xil boshlanadi (tasdiqlandi / mos kelmadi, ikkalasi umumiy lug‘atda): izoh boshsiz saqlanadi, shunda ikkala holatda topiladi.
+const boshsiz = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => { const m = k.match(/^Taxminingiz (?:tasdiqlandi|natijaga mos kelmadi)\. (.+)$/s); return m ? [m[1], v.map((x) => x.replace(/^[^.]*\. /, ''))] : [k, v]; }));
+const yoz = (n, h, o0, o = boshsiz(o0)) => fs.writeFileSync(D + n, h + '\nexport default {\n' + Object.entries(o).map(([k, v]) => `${JSON.stringify(k)}: [${v.map((x) => JSON.stringify(x)).join(', ')}],`).join('\n') + '\n};\n'), bosh = (n) => fs.readFileSync(D + n, 'utf8').split('\nexport default')[0];
 const BOSH = `/** ${k.replace('-', '.')} sahifalarining ruscha va inglizcha matni. Kalit — o‘zbekcha blokning HTML i yoki dastur yozuvi (sonlar o‘rnida #). Tekshiruv: MAVZU=${k} node tests/til.mjs */`;
 if (ish === 'royxat') { // 3-argument berilsa, brauzersiz (faqat yig‘ish)
   if (!fs.existsSync(D + k + '.mjs')) yoz(k + '.mjs', BOSH, {}); const T = P + '.y', B = P + '.b'; fs.rmSync(T, { force: true }); fs.rmSync(B, { force: true });

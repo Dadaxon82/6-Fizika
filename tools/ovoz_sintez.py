@@ -20,6 +20,9 @@ nom = lambda m: D / f"{hashlib.sha1(m.encode()).hexdigest()[:16]}.wav"
 ish = sorted({x[1] for x in H.values()}); ish = [m for i, m in enumerate(ish) if i % jami == b - 1 and not nom(m).exists()]
 
 def sof(s): return re.sub(r'[^\w ]|_', '', re.sub("[‘’ʻʼ'`]", '', unicodedata.normalize('NFC', s.lower().replace('ё', 'е')).replace('-', ' '))).split()
+def sozda(S):  # tanigich sonni raqam bilan yozadi («23,8»): matn bilan solishtirish uchun so‘zga aylantiriladi
+    if not any(re.search(r'\d|[%°=+]', x) for x in S): return S
+    r = subprocess.run(['node', '--input-type=module', '-e', "import { ogzaki } from './tools/son.mjs'; let s = ''; for await (const c of process.stdin) s += c; console.log(JSON.stringify(JSON.parse(s).map((x) => { try { return ogzaki(x, process.argv[1]); } catch { return x; } })))", til], input=json.dumps(S), cwd=TUR, capture_output=True, text=True); return json.loads(r.stdout) if r.returncode == 0 else S
 def oxshash(a, b): return difflib.SequenceMatcher(None, ''.join(sof(a)), ''.join(sof(b)), autojunk=False).ratio()
 def qirq(w, sr):  # boshi va oxiridagi jimlik
     q = max(1, sr // 100); e = np.sqrt(np.convolve(w ** 2, np.ones(q) / q, 'same')); i = np.flatnonzero(e > max(.004, .02 * e.max())); return w[max(0, i[0] - sr // 25): i[-1] + sr // 12]
@@ -89,7 +92,9 @@ def tingla(M, W):
     for i, w in enumerate(W):
         if g and sum(len(W[x]) / SR + .7 for x in g) + len(w) / SR > 28: yop()
         g.append(i)
-    yop(); return [s if baho(m, w, s) >= OSTONA else eshit(w) for m, w, s in zip(M, W, r)]
+    yop(); r = sozda(r); past = [i for i in range(len(M)) if baho(M[i], W[i], r[i]) < OSTONA]
+    for i, s in zip(past, sozda([eshit(W[i]) for i in past])): r[i] = max(r[i], s, key=lambda x: baho(M[i], W[i], x))
+    return r
 ENG, qol = {}, sorted(ish, key=len)
 for u in range(URINISH):  # avval hammasi bir marta, keyin faqat yomon chiqqanlari yana birga
     for q in range(0, len(qol), K):

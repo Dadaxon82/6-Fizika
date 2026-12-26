@@ -1,0 +1,11 @@
+/** 3.6 mavzusining ovozli matnlari: UZ, RU, EN. «‖» — animatsiya bosqichi chegarasi. Mashq va masala shartlari sahifadan olinadi (tools/oqish.mjs). */
+export default {
+  lab: {
+    l1: ['Har bir ustun bitta yilni bildiradi. Balandligi va rangi shu yilning o‘rtacha haroratini ko‘rsatadi: ko‘k ustun salqin yil, qizil ustun issiq yil. Stansiya shartli, sonlar mashq uchun tuzilgan. Men ko‘rsataman, siz kuzating.', 'Каждый столбик — это один год. Его высота и цвет показывают среднюю температуру года: синий — прохладный год, красный — жаркий. Станция условная, числа составлены для упражнения. Я показываю, вы наблюдайте.', 'Each column is one year. Its height and colour show the average temperature of that year: blue is a cool year, red is a hot year. The station is imaginary and the numbers were made up for practice. I will show you, so please watch.'],
+    l2: ['Bitta yilni tanlaymiz: 2003-yil. Ekranda shu yilning o‘rtacha harorati chiqdi.', 'Выбираем один год: 2003 год. На экране появилась его средняя температура.', 'We choose one year: 2003. The screen shows its average temperature.'],
+    l3: ['Uni jadvalga yozamiz. Qo‘shni ustunlarga qarang: biri baland, biri past. Bitta yilga qarab iqlim haqida xulosa chiqarib bo‘lmaydi.', 'Записываем её в таблицу. Посмотрите на соседние столбики: один выше, другой ниже. По одному году нельзя судить о климате.', 'We write it in the table. Look at the columns next to it: one is higher, another is lower. We cannot judge the climate from a single year.'],
+    l4: ['Endi o‘n yilning o‘rtachasini olamiz. Shisha ramka qaysi yillar qo‘shilganini ko‘rsatadi.', 'Теперь берём среднее за десять лет. Стеклянная рамка показывает, какие годы вошли в расчёт.', 'Now we take the average of ten years. The glass frame shows which years are included.'],
+    l5: ['O‘rtacha qiymatni ham yozamiz. U sakramaydi, sekin suriladi. Navbat sizga: 2000 va 2025-yil uchun o‘n yillik o‘rtachani topib, solishtiring.', 'Записываем и среднее значение. Оно не скачет, а медленно сдвигается. Ваша очередь: найдите среднее за десять лет для 2000 и 2025 года и сравните.', 'We record the average too. It does not jump; it shifts slowly. It is your turn: find the ten-year averages for 2000 and 2025 and compare them.'],
+  },
+  oqish: { uz: {}, ru: {}, en: {} },
+};

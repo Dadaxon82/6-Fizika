@@ -6,7 +6,7 @@ export type Uch = readonly [string, string, string];
 export const TILLAR = ['uz', 'ru', 'en'] as const;
 let joriy: Til | null = null;
 export const til = (): Til => (joriy ??= Math.max(0, TILLAR.indexOf((store.get('til') ?? 'uz') as 'uz')) as Til);
-const EN1: Record<string, string> = { soat: 'h', kun: 'days', sutka: 'days', yil: 'years', ta: 'pcs', 'ta/l': 'pcs/l', 'mm/yil': 'mm/year', 'kW·soat': 'kWh', 'mA·soat': 'mAh', kkal: 'kcal', kal: 'cal', mkm: 'µm', mkg: 'µg', 'mkg/kg': 'µg/kg', lk: 'lx', mln: 'million', mlrd: 'billion', marta: 'times', 'so‘m': 'soum', lumen: 'lm', Om: 'Ω' };
+const EN1: Record<string, string> = { 'km/soat': 'km/h', soat: 'h', kun: 'days', sutka: 'days', yil: 'years', ta: 'pcs', 'ta/l': 'pcs/l', 'mm/yil': 'mm/year', 'kW·soat': 'kWh', 'mA·soat': 'mAh', kkal: 'kcal', kal: 'cal', mkm: 'µm', mkg: 'µg', 'mkg/kg': 'µg/kg', lk: 'lx', mln: 'million', mlrd: 'billion', marta: 'times', 'so‘m': 'soum', lumen: 'lm', Om: 'Ω' };
 const birlikR = (B: Record<string, string>): RegExp => new RegExp(`(\\d(?:\\s|&nbsp;)?|\\((?=J|\\p{L}{2}))(${Object.keys(B).sort((a, b) => b.length - a.length).join('|')})(?![\\p{L}\\d/·₀-₉²³‘])`, 'gu'), R1 = birlikR(RUB), R2 = birlikR(EN1);
 const sonBirlik = (s: string, B: Record<string, string>): string => s.replace(B === RUB ? R1 : R2, (_, d: string, u: string) => d + B[u]);
 const BIR = new RegExp(`((?:^|[^\\p{L}])(?:[Вв]|[Сс]колько)(?:\\s|&nbsp;))(${Object.keys(RUB).filter((b) => /^\p{L}{2,}$|[²³]$/u.test(b)).sort((a, b) => b.length - a.length).join('|')})(?![\\p{L}\\d/²³])`, 'gu'); // «в cm³», «сколько ml»

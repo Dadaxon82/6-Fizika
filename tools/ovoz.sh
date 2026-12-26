@@ -4,5 +4,5 @@ cd "$(dirname "$0")/.." || exit 1; k=$1; W=${WAV:-/opt/tts/wav}; P=${TTS:-/opt/t
 yur() { n=2; [ "$1" = uz ] && n=1 # o‘zbekcha gaplar bitta jarayonda 16 talab o‘qiladi
   for b in $(seq $n); do N=$((4 / n)) $P tools/ovoz_sintez.py "$k" "$1" "$W" $b/$n > "$W/log-$k-$1-$b.txt" 2>&1 & done; wait; }
 yur ru; yur en; yur uz
-$P tools/ovoz_qayta.py "$k" "$W" && URINISH=7 OSTONA=.95 yur uz && URINISH=6 OSTONA=.95 yur ru && URINISH=6 OSTONA=.95 yur en
+$P tools/ovoz_qayta.py "$k" "$W" && URINISH=7 OSTONA=.95 yur uz && URINISH=4 OSTONA=.9 yur ru && URINISH=4 OSTONA=.9 yur en
 $P tools/ovoz.py "$k" "$W" && $P tools/ovoz_qayta.py "$k" "$W" --hisob

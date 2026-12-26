@@ -1,7 +1,7 @@
 """Ovoz yozuvlarini yaratish: python tools/ovoz_sintez.py <bob-mavzu|umumiy> <til> <wav papkasi> [bo‘lak/jami]
 O‘zbekcha: Abduqayum/uzbek-tts-natural-speech-chatterbox (MIT); ruscha va inglizcha: Supertone/supertonic-3, F1 (OpenRAIL). Modellar $TTS papkasida: uz/, cb/, st/ (README «Ovoz» bo‘limi).
 Har bir yozuv nutqni taniydigan dastur (asr-uz/, asr-x/) bilan matnga solishtiriladi; mos kelmasa boshqa urug‘ bilan qayta o‘qiladi, eng yaxshisi olinadi. Tayyor yozuv qayta yaratilmaydi: yomon chiqqanini o‘chirib, URINISH=7 OSTONA=.95 bilan qayta ishga tushiring."""
-import difflib, hashlib, json, os, pathlib, re, subprocess, sys, unicodedata
+import difflib, hashlib, json, os, pathlib, re, subprocess, sys, time, unicodedata
 import numpy as np, soundfile as sf
 k, til, chiq = sys.argv[1], sys.argv[2], pathlib.Path(sys.argv[3]); b, jami = map(int, (sys.argv[4] if len(sys.argv) > 4 else '1/1').split('/'))
 TTS = pathlib.Path(os.environ.get('TTS', '/opt/tts')); TUR = pathlib.Path(__file__).resolve().parent.parent; N = int(os.environ.get('N', '2')); D = chiq / til; D.mkdir(parents=True, exist_ok=True)
@@ -71,30 +71,31 @@ else:
     def ovozlar(M, u): return (ovoz(m, u) for m in M)
 from faster_whisper import WhisperModel; A = WhisperModel(str(TTS / ('asr-uz' if til == 'uz' else 'asr-x')), device='cpu', compute_type='int8', cpu_threads=N)
 def eshit(w): n = round(len(w) * 16000 / SR); return ' '.join(s.text for s in A.transcribe(np.interp(np.arange(n) * SR / 16000, np.arange(len(w)), w).astype('float32'), language=til, beam_size=5, condition_on_previous_text=False)[0])
-hisob = D / f'hisob-{b}.jsonl'; URINISH, OSTONA, K = int(os.environ.get('URINISH', '3')), float(os.environ.get('OSTONA', '.9')), 16 if til == 'uz' else 4
+hisob = D / f'hisob-{b}.jsonl'; URINISH, OSTONA, K = int(os.environ.get('URINISH', '3')), float(os.environ.get('OSTONA', '.9')), 16 if til == 'uz' else 8
 def baho(m, w, s):
     o = oxshash(m, s); tez = len(m) / (len(w) / SR)
     if not 6 < tez < 26: o -= .3
     if til == 'uz' and len(s) < .85 * len(m): o -= .1  # oxiri aytilmay qolgan
     return o
 def tingla(M, W):
-    """Tanigich har safar 30 s lik oyna hisoblaydi: qisqa yozuvlar bitta oynada tinglanadi, birga mos kelmasa — alohida."""
-    r, g = {}, []
+    """Tanigich har safar 30 s lik oyna hisoblaydi: yozuvlar bitta oynaga yig‘ilib, so‘zlar vaqti bo‘yicha ajratiladi. Past chiqqani alohida qayta tinglanadi."""
+    r, g = [''] * len(W), []
     def yop():
-        if len(g) > 1:
-            s = eshit(np.concatenate([x for i in g for x in (W[i], np.zeros(SR // 2, 'float32'))]))
-            if oxshash(' '.join(M[i] for i in g), s) > .97: r.update({i: M[i] for i in g})
-        for i in g: r.setdefault(i, None)
+        if not g: return
+        X = np.concatenate([x for i in g for x in (W[i], np.zeros(int(.7 * SR), 'float32'))]); n = round(len(X) * 16000 / SR); T = np.cumsum([len(W[i]) / SR + .7 for i in g])
+        for s in A.transcribe(np.interp(np.arange(n) * SR / 16000, np.arange(len(X)), X).astype('float32'), language=til, beam_size=1, condition_on_previous_text=False, word_timestamps=True)[0]:
+            for q in s.words or []: r[g[min(int(np.searchsorted(T, (q.start + q.end) / 2)), len(g) - 1)]] += q.word
         g.clear()
     for i, w in enumerate(W):
-        if g and sum(len(W[x]) for x in g) + len(w) > 26 * SR: yop()
+        if g and sum(len(W[x]) / SR + .7 for x in g) + len(w) / SR > 28: yop()
         g.append(i)
-    yop(); return [r[i] or eshit(W[i]) for i in range(len(W))]
+    yop(); return [s if baho(m, w, s) >= OSTONA else eshit(w) for m, w, s in zip(M, W, r)]
 ENG, qol = {}, sorted(ish, key=len)
 for u in range(URINISH):  # avval hammasi bir marta, keyin faqat yomon chiqqanlari yana birga
     for q in range(0, len(qol), K):
-        M = qol[q:q + K]; W = [qirq(w, SR) if np.abs(w).max() > .01 else w for w in ovozlar([m if re.search(r'[.!?…]["»”]?$', m) else m + '.' for m in M], u)]
-        for m, w, s in zip(M, W, tingla(M, W)):
+        M = qol[q:q + K]; t0 = time.time(); W = [qirq(w, SR) if np.abs(w).max() > .01 else w for w in ovozlar([m if re.search(r'[.!?…]["»”]?$', m) else m + '.' for m in M], u)]
+        t1 = time.time(); S = tingla(M, W); print(f'  sintez {t1 - t0:.0f} s, tinglash {time.time() - t1:.0f} s, nutq {sum(map(len, W)) / SR:.0f} s')
+        for m, w, s in zip(M, W, S):
             o = float(baho(m, w, s))
             if m in ENG and o <= ENG[m]: continue
             ENG[m] = o; sf.write(nom(m), w * min(.95 / max(np.abs(w).max(), 1e-6), .09 / max(np.sqrt((w ** 2).mean()), 1e-6)), SR)

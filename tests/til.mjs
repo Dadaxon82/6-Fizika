@@ -34,7 +34,7 @@ async function motor(p, js, f) {
   const X = (k) => js((k) => document.querySelector(`[data-lab] [data-x="${k}"]`)?.click(), k), kut = (n = 60) => p.waitForTimeout(n), [, b, m] = f.match(/6-(\d+)-(\d+)/), kod = `${b}-${m}`;
   await p.locator('[data-lab]').scrollIntoViewIfNeeded(); await kut(1500); await js(() => document.querySelectorAll('[data-lab] [data-shot]').forEach((x) => x.click()));
   for (let i = 0; i < 14 && !(await js(() => document.querySelector('[data-lab] [data-x=demo]').hidden)); i++) { await X('dnext'); await kut(); }
-  const olcha = async (tog) => { await js(([kod, tog]) => { const F = document.querySelector('[data-lab] [data-x=form]'); F.querySelectorAll('[data-o]').forEach((i, k) => { const s = [...document.querySelectorAll('[data-lab] .flat text')].map((x) => x.textContent).filter((x) => /: /.test(x))[k]; i.value = tog && s ? s.match(/: ([−\d,]+)/)[1] : '1'; }); F.requestSubmit(); }, [kod, tog]); await kut(); };
+  const olcha = async (tog) => { await js(([kod, tog]) => { const F = document.querySelector('[data-lab] [data-x=form]'); F.querySelectorAll('[data-o]').forEach((i, k) => { const s = [...document.querySelectorAll('[data-lab] .flat text')].map((x) => x.textContent).filter((x) => /: [−\d]/.test(x))[k]; i.value = tog && s ? s.match(/: ([−\d.,]+)/)[1] : '1'; }); F.requestSubmit(); }, [kod, tog]); await kut(); };
   await X('check'); await kut(); await olcha(false); await js(() => { document.querySelector('[data-lab] [data-o]').value = 'x'; document.querySelector('[data-lab] [data-x=form]').requestSubmit(); }); await kut(); await X('d2'); await kut();
   const S = await js(() => [...document.querySelectorAll('[data-lab] [data-c]')].map((c) => [...c.querySelectorAll('input[type=radio]')].map((i) => i.name + '|' + i.value)).filter((x) => x.length)); const T = S.length ? S : [[null]];
   for (const G of T) for (const v of G) { if (v) await js((v) => { const [n, w] = v.split('|'); document.querySelector(`[name="${n}"][value="${w}"]`).click(); }, v); await kut(); await X('start'); await kut(300); for (let i = 0; i < 5; i++) { await X('pause'); await kut(); await olcha(i > 0); await X('pause'); await kut(500); } await X('reset'); await kut(); }
@@ -47,6 +47,6 @@ await Promise.all((chiq ? ['ru'] : ['ru', 'en']).flatMap((til) => F.map((f) => [
   await p.goto('file://' + path.resolve('dist', f)); await p.waitForFunction(() => window.__yoqTarjima, null, { timeout: 30000 }); await p.waitForTimeout(600);
   if (!chiq || process.argv[3]) await bosib(p, f);
   const yoq = await p.evaluate(() => document.querySelector('[data-uch] script[data-lugat]') ? [...window.__yoqTarjima] : ['TIL YOQILMADI']); hammasi[f] = yoq; if (yoq.length || errs.length) yomon++;
-  console.log(`${yoq.length || errs.length ? 'O‘TMADI' : 'O‘TDI '} | ${til} | ${f} | tarjimasiz: ${yoq.length}`, errs.join(' | ')); await c.close();
+  console.log(`${yoq.length || errs.length ? 'O‘TMADI' : 'O‘TDI '} | ${til} | ${f} | tarjimasiz: ${yoq.length}`, yoq.slice(0, 20).join(' ¦ '), errs.join(' | ')); await c.close();
 }));
 await b.close(); if (chiq) fs.writeFileSync(chiq, JSON.stringify(hammasi, null, 1)); process.exit(yomon ? 1 : 0);

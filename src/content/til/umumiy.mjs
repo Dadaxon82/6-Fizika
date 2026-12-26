@@ -486,4 +486,5 @@ export default {
 "Barcha manbalar tekshirilgan sana: #.#. <a href=\"oqituvchi-#-#-#.html\">O‘qituvchi uchun metodik izoh</a>. Fotosuratlar mualliflari: <a href=\"manbalar.html#b-foto\">Darslik haqida</a>.": ["Дата проверки всех источников: #.#. <a href=\"oqituvchi-#-#-#.html\">Методические пояснения для учителя</a>. Авторы фотографий: <a href=\"manbalar.html#b-foto\">Об учебнике</a>.", "All sources were checked on #.#. <a href=\"oqituvchi-#-#-#.html\">Teaching notes for teachers</a>. Photo authors: <a href=\"manbalar.html#b-foto\">About this textbook</a>."],
 "Urinish raqami": ["Номер попытки", "Attempt number"],
 "O‘lchashni boshlash": ["Начать измерение", "Start measuring"],
+"# daqiqa": ["# мин", "# min"],
 };

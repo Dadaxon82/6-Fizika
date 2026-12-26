@@ -1,0 +1,57 @@
+/* 3.0.0: masala sahnasi va ovozli shart */
+.ms { margin:.7rem 0 1rem; }
+.ms-st { position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:#0b1222; border:1px solid var(--line); }
+.ms-st canvas, .ms-st img { position:absolute; inset:0; width:100%; height:100%; display:block; border:0; border-radius:0; box-shadow:none; min-height:0; object-fit:cover; }
+.ms-st.yoq img { visibility:hidden; }
+.ms-sub { margin:.5rem 0 0; padding:.55rem .8rem; border-radius:10px; background:#0b1222; color:#fff !important; font-size:1.02rem; line-height:1.45; }
+.ms-b { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin-top:.55rem; }
+.ms-b button { min-height:44px; }
+.ms-u { font-size:.85rem; }
+/* 3.0.0: bosqichli yechim maydoni */
+.yech-b { display:flex; flex-wrap:wrap; gap:.25rem .9rem; font-size:.9rem; margin:.3rem 0 .6rem; }
+.yech-b i { font-family:'STIX Two Text',Cambria,serif; font-size:1.12em; }
+.yech-q { display:grid; gap:.4rem; }
+.yq { display:grid; grid-template-columns:minmax(9.5rem,13rem) minmax(0,1fr); gap:.2rem .8rem; align-items:start; padding:.35rem .5rem; border-radius:10px; border:1px solid transparent; }
+.yq label { padding-top:.62rem; font-weight:600; font-size:.92rem; line-height:1.25; }
+.yq label b { display:inline-grid; place-items:center; width:1.55rem; height:1.55rem; margin-right:.25rem; border-radius:50%; background:var(--panel-2); border:1px solid var(--line); font-size:.78rem; }
+.yq > div { position:relative; min-width:0; }
+.yq input { width:100%; min-height:44px; padding:.5rem 2.2rem .5rem .75rem; border-radius:10px; border:1px solid var(--line); background:var(--panel); color:var(--text); font:inherit; }
+.yq input:focus-visible { outline:3px solid #22d3ee; outline-offset:1px; }
+.yq-h { position:absolute; right:.75rem; top:.6rem; font-weight:800; }
+.yq[data-h=ok] .yq-h { color:var(--green); }
+.yq[data-h=ok] input { border-color:#05966999; }
+.yq[data-h=xato] { background:#e11d4814; border-color:#e11d4866; }
+.yq[data-h=xato] input { border-color:#e11d48; }
+.yq[data-h=xato] .yq-h { color:#e11d48; }
+.yq[data-h=bosh] { background:#2563eb14; border-color:#2563eb55; }
+.yq :is(.yq-x,.yq-f) { margin:.3rem 0 .1rem; font-size:.92rem; line-height:1.4; }
+.yq-f { display:block; }
+.yq-f:empty { display:none; }
+.yq-f math { font-size:1.35rem; }
+.tugmalar { padding:.45rem; border-radius:12px; background:var(--panel-2); border:1px solid var(--line); }
+.tugmalar > div { display:flex; flex-wrap:wrap; gap:.3rem; }
+.tugmalar .ikki { margin-top:.3rem; }
+.tugmalar button { min-width:44px; min-height:44px; padding:.2rem .55rem; border-radius:9px; border:1px solid var(--line); background:var(--panel); color:var(--text); font-size:1.02rem; font-weight:650; cursor:pointer; box-shadow:none; }
+.tugmalar button:hover { background:#0e749022; }
+.tugmalar .b i { font-family:'STIX Two Text',Cambria,serif; font-size:1.2rem; }
+.tugmalar .bir { color:var(--cyan); }
+.qoral { margin:.5rem 0; }
+.qoral summary { min-height:44px; display:flex; align-items:center; cursor:pointer; font-weight:600; }
+.qoral output { min-width:6rem; font-weight:700; align-self:center; }
+.yangi { margin-top:.8rem; padding-top:.6rem; border-top:1px dashed var(--line); }
+.yech > [data-hint] { margin:.3rem 0; }
+@media (max-width:640px) {
+  .yq { grid-template-columns:1fr; }
+  .yq label { padding-top:.1rem; }
+  .yq input { font-size:16px; }
+  .tugmalar button { min-width:42px; }
+  .ms-st { aspect-ratio:4/3; }
+}
+/* 3.0.0: ovozli namoyish sahnalari */
+.qadamlar { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }
+.qadamlar button { min-width:44px; min-height:44px; border-radius:10px; border:1px solid var(--line); background:var(--panel); color:var(--text); font-weight:700; cursor:pointer; }
+.qadamlar button[aria-current] { background:#0e7490; color:#fff; border-color:transparent; }
+/* 3.0.0: ko‘nikmalar va o‘lchovli fotosuratlar */
+.konikma { margin-top:1rem; } .kn-son { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:.5rem; } .kn-son li { padding:.4rem .75rem; border:1px solid var(--line); border-radius:10px; } .kn-son b { font-size:1.1rem; }
+.kn-ustun { display:inline-block; width:90px; height:8px; border-radius:4px; background:var(--line); overflow:hidden; vertical-align:middle; } .kn-ustun i { display:block; height:100%; background:#0e7490; }
+.olchovlar { align-items:start; } .olchovlar .fig { margin:0; } .foto-m { margin-top:.4rem; font-size:.9rem; } .foto-m ul { margin:.4rem 0 0; padding-left:1.1rem; }

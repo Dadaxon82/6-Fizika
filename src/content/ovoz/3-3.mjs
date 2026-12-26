@@ -1,0 +1,11 @@
+/** 3.3 mavzusining ovozli matnlari: UZ, RU, EN. «‖» — animatsiya bosqichi chegarasi. Mashq va masala shartlari sahifadan olinadi (tools/oqish.mjs). */
+export default {
+  lab: {
+    l1: ['Idishga 80 °C li suv quyamiz va termometr botiramiz. Xona harorati 20 °C. Issiqlik har doim issiq jismdan sovuqqa o‘tadi. Men ko‘rsataman, siz kuzating.', 'Наливаем в сосуд воду с температурой 80 °C и опускаем термометр. Температура комнаты 20 °C. Тепло всегда переходит от горячего тела к холодному. Я показываю, вы наблюдайте.', 'We pour water at 80 °C into the container and put in a thermometer. The room is at 20 °C. Heat always passes from a hot body to a cold one. I will show you, so please watch.'],
+    l2: ['O‘ngda idish devorining kesimi turibdi. Metall krujkada devor bitta va yupqa.', 'Справа показан разрез стенки сосуда. У металлической кружки стенка одна, и она тонкая.', 'On the right you can see a section of the wall. The metal mug has one thin wall.'],
+    l3: ['Metall krujkani kuzatamiz. Boshida suv xonadan ancha issiq, shuning uchun harorat tez tushadi.‖Farq kamaygani sari sovish sekinlashadi. 40 daqiqada to‘xtaymiz.', 'Наблюдаем за металлической кружкой. Вначале вода намного горячее комнаты, поэтому температура падает быстро.‖Чем меньше разница, тем медленнее остывание. Останавливаемся на 40-й минуте.', 'We watch the metal mug. At first the water is much hotter than the room, so the temperature drops quickly.‖As the difference shrinks, the cooling slows down. We stop at 40 minutes.'],
+    l4: ['Oxirgi haroratni termometrdan o‘qib, jadvalga yozamiz.', 'Читаем последнюю температуру по термометру и записываем её в таблицу.', 'We read the final temperature on the thermometer and write it in the table.'],
+    l5: ['Endi termosning kesimiga qarang. Ikki devor orasidan havo so‘rib olingan, sirti yaltiroq. Uchta to‘siqni toping. Navbat sizga: o‘lchab tekshiring.', 'Теперь посмотрите на разрез термоса. Между двумя стенками откачан воздух, поверхность блестящая. Найдите три преграды. Ваша очередь: проверьте измерением.', 'Now look at the section of the thermos. The air between the two walls has been pumped out, and the surface is shiny. Find the three barriers. It is your turn: check them by measuring.'],
+  },
+  oqish: { uz: {}, ru: { 'равны 60 cm кирпича': 'равны шестьдесят сантиметров кирпича' }, en: {} },
+};

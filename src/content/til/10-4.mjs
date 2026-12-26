@@ -465,6 +465,7 @@ export default {
 "yumshoq, havoli": ["рыхлая, с воздухом", "loose, airy"],
 "Kuzatuvni boshlash": ["Начать наблюдение", "Start observing"],
 "0 kun": ["0 дней", "0 days"],
+"# kun": ["# дн.", "# days"],
 "yangi ekilgan ko‘chat": ["только что посаженная рассада", "a freshly planted seedling"],
 "Barglar, ta": ["Листья, шт.", "Leaves"],
 "sanash": ["счёт", "counting"],

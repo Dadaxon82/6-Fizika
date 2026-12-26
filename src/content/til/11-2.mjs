@@ -555,4 +555,11 @@ export default {
 "Saturn # km/s, Uran # km/s.": ["Сатурн # km/s, Уран # km/s.", "Saturn # km/s, Uranus # km/s."],
 "Saturn # km/s, Neptun # km/s.": ["Сатурн # km/s, Нептун # km/s.", "Saturn # km/s, Neptune # km/s."],
 "Uran # km/s, Neptun # km/s.": ["Уран # km/s, Нептун # km/s.", "Uranus # km/s, Neptune # km/s."],
+"Sayyora": ["Планета", "Planet"],
+"164,8 yil": ["164,8 года", "164,8 years"],
+"29,5 yil": ["29,5 года", "29,5 years"],
+"76 yil": ["76 лет", "76 years"],
+"# yil": ["# года", "# years"],
+"# kun": ["# дн.", "# days"],
+"Artemis II": ["Artemis II", "Artemis II"],
 };

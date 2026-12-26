@@ -558,4 +558,7 @@ export default {
 "Quyosh balandligi #° va #°.": ["Высота Солнца #° и #°.", "The height of the Sun is #° and #°."],
 "Sidneyda nega teskari?": ["Почему в Сиднее наоборот?", "Why is it the other way round in Sydney?"],
 "Yer o‘qi qaysi tomonga og‘ganiga qarang.": ["Посмотрите, в какую сторону наклонена ось Земли.", "Look which way the Earth’s axis is tilted."],
+"O‘q og‘ishi": ["Наклон оси", "Tilt of the axis"],
+"# soat": ["# ч", "# h"],
+"1-iyun": ["1 июня", "1 June"],
 };

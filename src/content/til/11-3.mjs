@@ -571,4 +571,7 @@ export default {
 "Haqiqatda bunday emas.": ["На самом деле это не так.", "In reality this does not happen."],
 "O‘qi atrofida aylanmasa, yo‘l yarmida orqa tomoni ko‘rinardi. Haqiqatda bunday emas.": ["Если бы она не вращалась вокруг оси, на половине пути была бы видна обратная сторона. На самом деле это не так.", "If it did not turn on its axis, its far side would be seen halfway around. In reality this does not happen."],
 "# kun": ["# дн.", "# days"],
+"Oy oyi 29,5 kun": ["Лунный месяц 29,5 дня", "Lunar month 29,5 days"],
+"Faza qutisi": ["Коробка фаз", "The phase box"],
+"# soat": ["# ч", "# h"],
 };

@@ -1,27 +1,30 @@
-# 6-Fizika — 6-sinf «Tabiiy fan» interaktiv elektron darsligi
+# Fizika 6. Hayot simfoniyasi — interaktiv 3D darslik (11 bob, 40 mavzu)
 
-6-sinf Tabiiy fanidan maktab o'quvchilari uchun xalqaro talablar (NGSS, Cambridge Lower Secondary Science, PISA) asosida elektron darslik.
-Tuzilma, sahifa shablonlari va dizayn [Umumiy-fizika](https://github.com/Dadaxon82/Umumiy-fizika) darsligidan olingan.
+## Ochish
+`dist/index.html` faylini ikki marta bosing. Internet, server va o‘rnatish kerak emas: shrift, 3D model va kutubxona ichida. `dist` papkasini fleshkaga yoki istalgan veb-serverga butunligicha ko‘chirsa bo‘ladi.
 
-## Tarkibi
+Birinchi tajriba: «3D laboratoriya» → «Shtativga osish» → «Shkala» → nol vintini surib, ko‘rsatkichni 0 ga keltirish → yuk tanlash → «Boshlash» → o‘qilgan sonni jadvalga yozish.
 
-Rasmiy 6-sinf «Tabiiy fanlar» o‘quv dasturi asosida: **12 bob, 86 mavzu, 4 chorak, 102 soat** (86 mavzu + 12 BSB + 4 CHSB).
-
-| Bo‘lim | Fayllar |
-|---|---|
-| Bosh sahifa: boblar va choraklar, amaliy mashg‘ulotlar, standartlar matritsasi | `index.html` |
-| 86 ta mavzu. Nazariy mavzu: maqsad, tushunchalar, mazmun, hayotda, tajriba va PhET modeli, ishlangan misol, xato tasavvurlar. Amaliy mashg‘ulot / loyiha: jihozlar, bashorat, tartib, jadval, xulosa, xavfsizlik. Har birida 4 savollik test, topshiriqlar va o‘qituvchi uchun dars rejasi | `mavzu1.html` … `mavzu86.html` |
-| Amaliy mashg‘ulotlar va loyihalarga kirish (xavfsizlik, o‘lchash, hisobot) | `laboratoriya.html` |
-| Darslik haqida va xalqaro standartlar (NGSS, Cambridge, PISA) | `annotatsiya.html` |
-| O‘qituvchi uchun: 102 soatlik taqvim-mavzu reja, baholash (FB 10%, BSB 50%, CHSB 40%) | `oqituvchi.html` |
-
-## Qanday yangilanadi
-
-Sahifalar qo‘lda tahrir qilinmaydi — ular generatordan hosil bo‘ladi:
-
+## O‘zgartirish va yig‘ish (Node.js 22.18+)
 ```
-python gen/build.py .        # sahifalarni qayta yaratish
-python tools/check_pages.py .  # ichki havolalarni tekshirish
+npm ci
+npm run check      # tur tekshiruvi, hisob va laboratoriya testlari, yig‘ish
+npm run serve      # http://localhost:8080
 ```
+3D sahna: `pip install bpy pillow` (Python 3.13), `python blender/build_lab.py`, `python blender/render.py public/render-hero.jpg hero`. Yoki `blender/laboratoriya.blend` ni Blender 5.x da oching.
+Brauzer sinovi: `npm i -D playwright`, so‘ng `node tests/browser.mjs desktop|mobil|sahifalar|flat`.
 
-Boblar va standartlar: `gen/mavzular.py`. Mavzular matni: `gen/mazmun/b01.py` … `b12.py` (har bob alohida fayl). Testlar: `gen/testlar.json`; javob kalitidagi xato mavzu faylida `fix` bilan tuzatiladi. Sahifa shablonlari: `gen/build.py`, umumiy qism (sarlavha, menyu, footer): `gen/common.py`.
+## 3.0.0 namunasi: 7.1-mavzu
+`dist/mavzu-6-7-1.html`, `mashq-6-7-1.html`, `masala-6-7-1.html` — uch til, ovozli 3D namoyish, har masalaga 3D sahna, yechimni qadamlab tekshirish. Qolgan 39 mavzu hali oldingi ko‘rinishda.
+- Sinov: `node tests/v3.mjs`, `node tests/til.mjs`, `node tests/sahna.mjs <papka>`
+- Ovoz: matn `src/content/ovoz`, yig‘ish `python3 tools/ovoz.py <wav papkasi>` → `public/ovoz/*.mp3` va `src/ovoz/manifest.json`. Ovoz sintez qilingan.
+- Tarjima: `src/content/til/7-1.mjs`
+
+## Papkalar
+- `src/physics` — hisob va tajriba holati (chizishdan mustaqil); `src/scene` — 3D va 2D ko‘rinish; `src/ui` — interfeys
+- `src/content/mavzular` — mavzular; `src/content/mashq` — mashq daftari; `src/content/masala` — masalalar daftari (har bobga bitta fayl)
+- `blender` — sahna, uni yaratadigan skript, teksturalar; `public/lab.glb` — eksport
+- `tests` — hisob va brauzer sinovlari; `docs` — sifat hisoboti va qamrov jadvali
+
+Yangi mavzu: `src/content/mavzular/<bob>-<n>.mjs` (laboratoriyasi `src/lab` da). Mashq va masalalar shu mavzu kaliti bilan `mashq/b<bob>.mjs` va `masala/b<bob>.mjs` ga yoziladi. Yig‘ishda har hisobning arifmetikasi va birligi avtomatik tekshiriladi.
+Daftarlar sinovi: `node tests/daftar.mjs mashq|masala 1-1,1-2`.

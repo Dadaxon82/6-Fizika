@@ -562,4 +562,5 @@ export default {
 "# yil": ["# года", "# years"],
 "# kun": ["# дн.", "# days"],
 "Artemis II": ["Artemis II", "Artemis II"],
+"4 ta ichki": ["4 внутренние", "4 inner"],
 };

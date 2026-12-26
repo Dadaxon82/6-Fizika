@@ -782,4 +782,7 @@ export default {
 "Agar yukni Oyga olib chiqsak, … bo‘ladi, chunki …": ["Если поднять груз на Луну, то …, потому что …", "If we take the load to the Moon, …, because …"],
 "Farazim … chunki jadvalda … N va … N. Tarozida esa …": ["Моя гипотеза …, потому что в таблице … N и … N. А на весах …", "My hypothesis …, because the table shows … N and … N. On the balance …"],
 "Men … ni kamaytirmayman, chunki …": ["Я не буду уменьшать …, потому что …", "I will not reduce …, because …"],
+"max 60 N": ["макс. 60 N", "max 60 N"],
+"max 392 N": ["макс. 392 N", "max 392 N"],
+"max 400 kg": ["макс. 400 kg", "max 400 kg"],
 };

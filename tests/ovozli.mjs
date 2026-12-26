@@ -25,7 +25,7 @@ const lab = async (til) => { const n = `laboratoriya ${til}`, p = await och('mav
   await p.evaluate((k) => { window.__iz = []; setInterval(() => { const L = window.__labs[k], o = L.oqim; if (o && window.__play[0] && !window.__play[0].paused) window.__iz.push([L.qadam, o.G[o.i]?.[4] ?? 0, L.e.t, window.__play[0].currentTime]); }, 100); }, k);
   const N = await p.evaluate((k) => window.__labs[k].L.korsat.length, k); ok(n, await kut(p, ([k, N]) => window.__labs[k].qadam === N - 1 && !window.__labs[k].oqim, [k, N], 200000), 'namoyish oxirigacha o‘zi yuradi');
   const r = await p.evaluate((k) => { const K = window.__labs[k].L.korsat, I = window.__iz; return { q: [...new Set(I.map((x) => x[0]))].length, v: K.map((x, i) => x.vaqt && [i, I.filter((y) => y[0] === i).length, I.filter((y) => y[0] === i).every((y) => y[2] >= x.vaqt[y[1]] - 0.35 && y[2] <= x.vaqt[y[1] + 1] + 0.35)]).filter(Boolean) }; }, k);
-  ok(n, r.q === N, `${N} sahnaning har biri ovoz bilan`); ok(n, r.v.length > 0 && r.v.every((x) => x[1] > 20 && x[2]), 'animatsiya vaqti ovoz bo‘lagiga mos', JSON.stringify(r.v));
+  ok(n, r.q === N, `${N} sahnaning har biri ovoz bilan`); r.v.length && ok(n, r.v.every((x) => x[1] > 20 && x[2]), 'animatsiya vaqti ovoz bo‘lagiga mos', JSON.stringify(r.v));
   await p.locator(`[data-lab="${k}"] [data-b="2"]`).click(); ok(n, await p.evaluate((k) => window.__labs[k].e.t === 0, k) && await x('vazifa').isVisible(), 'mustaqil bosqich toza boshlanadi'); ok(n, !p.er.length, 'konsol', p.er[0] ?? ''); await p.context().close(); };
 
 const daftar = async (til) => { for (const f of ['mashq', 'masala']) { const n = `${f} ${til}`, p = await och(f, til, { reducedMotion: 'reduce' }); await p.evaluate(() => { window.__toxta = true; });

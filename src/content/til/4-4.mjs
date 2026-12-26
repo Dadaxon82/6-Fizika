@@ -504,4 +504,5 @@ export default {
 "✗ # daqiqadagi oqim: qayta o‘qing": ["✗ Поток за # минуту: прочитайте ещё раз", "✗ Flow in # minute: read it again"],
 "Yugurishda # zarba: kislorod mushaklarga tezroq yetadi.": ["При беге # удара: кислород быстрее доходит до мышц.", "When running # beats: oxygen reaches the muscles sooner."],
 "Dars rejasi: 3 × 45 daqiqa": ["План урока: 3 × 45 минут", "Lesson plan: 3 × 45 minutes"],
+"15 s da, ta": ["за 15 s, раз", "in 15 s, times"],
 };

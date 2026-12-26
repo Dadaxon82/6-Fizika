@@ -563,4 +563,5 @@ export default {
 "azot": ["азот", "nitrogen"],
 "qoladi": ["остаётся", "left"],
 "O‘ndan bir qoidasi": ["Правило одной десятой", "The one-tenth rule"],
+"1 ga": ["1 га", "1 ha"],
 };

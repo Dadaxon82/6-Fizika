@@ -33,17 +33,16 @@ Tebranish analitik yechimi RK4 (qadam 1 ms) bilan 10⁻⁶ N ichida mos. 15, 60 
 GLB 1,5 MB, 29 ming uchburchak, `app.js` 2,7 MB. Laboratoriya 2,1 s da ochildi: Chromium, dasturiy (videokartasiz) chizish, 4 yadroli server. Haqiqiy qurilmada o‘lchanmagan.
 
 ## Ochiq
-Haqiqiy telefon va planshet; etalon fotosurat bilan solishtirish; amaldagi 6-sinf darsligi bilan solishtirish; ekspert va o‘quvchi sinovi. 38 mavzuning ruscha va inglizcha tarjimasi, ovozi va masala sahnalari (pastdagi jadval).
+Haqiqiy telefon va planshet; etalon fotosurat bilan solishtirish; amaldagi 6-sinf darsligi bilan solishtirish; ekspert va o‘quvchi sinovi. 15 mavzuning (8–11-boblar) tarjimasi va masala sahnalari, 37 mavzuning ovoz yozuvi (pastdagi jadval).
 
 ## Uch tilli va ovozli ko‘rinish, 26.12.2026
-| | 1.1 | 7.1 | Qolgan 38 mavzu |
+| | 1.1, 1.2, 7.1 | 2.1–6.2, 7.2–7.4 (22 mavzu) | 8–11-boblar (15 mavzu) |
 |---|---|---|---|
 | Uch sahifa × uch til | tayyor | tayyor | faqat o‘zbekcha |
-| Laboratoriya, mashq va masala ovozi (uch til) | 9 fayl | 9 fayl | yo‘q |
-| Matnni o‘qib berish (uch til) | 39 fayl | yo‘q | yo‘q |
-| Masala va mashqlarga 3D sahna, bosqichli yechim | 19 ta | 19 ta | yo‘q |
+| 3D sahnalar va bosqichli yechim | tayyor | tayyor | yo‘q |
+| Ovoz yozuvi (uch til) | 48 tadan fayl | yo‘q, brauzer ovozi ishlaydi | yo‘q |
 
-Jami 360 sahifa-til juftligidan 18 tasi (1.1 va 7.1) to‘liq, 342 tasi emas: shundan 228 tasi ruscha va inglizcha tarjimasiz, 114 tasi o‘zbekcha, lekin ovozsiz.
+360 sahifa-til juftligidan 225 tasi (25 mavzu) uch tilli ko‘rinishda, shundan 27 tasida yozilgan ovoz bor. 90 ta juftlikning ruscha va inglizcha tarjimasi yo‘q (15 mavzu), ularning 45 ta o‘zbekcha sahifasi oldingi ko‘rinishda. `tests/hamma.mjs` 360 juftlikni tez tekshiradi: konsol xatosi, 320/360/1280 px da siljish, rasmlar, tarjimasiz yozuv.
 
 1.1 bo‘yicha brauzer sinovi (Chromium, tarmoqsiz, dasturiy 3D):
 - `tests/til.mjs`: tarjimasiz yozuv yo‘q (3D sahna ichidagi yozuvlar bilan birga).

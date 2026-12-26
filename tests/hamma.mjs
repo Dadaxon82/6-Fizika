@@ -1,0 +1,15 @@
+/** Hamma sahifa-til juftligi (tez tekshiruv): node tests/hamma.mjs [mavzular] — konsol xatosi, yon surilish, singan rasm, tarjima yoqilgani va o‘qib berish tugmasi. */
+import { createRequire } from 'node:module'; import path from 'node:path'; import fs from 'node:fs';
+const require = createRequire(process.env.PW_ROOT + '/x.js'); const { chromium } = require('playwright');
+const K = process.argv[2]?.split(',') ?? fs.readdirSync('dist').map((f) => f.match(/^mavzu-6-(\d+-\d+)\.html$/)?.[1]).filter(Boolean).sort((a, b) => parseFloat(a.replace('-', '.')) - parseFloat(b.replace('-', '.')));
+const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); let yomon = 0, soni = 0; const tarjimasiz = {}, ovozsiz = {};
+const ish = K.flatMap((k) => ['mavzu', 'mashq', 'masala'].flatMap((t) => ['uz', 'ru', 'en'].map((til) => [k, t, til])));
+await Promise.all([0, 1, 2, 3].map(async () => { for (let q; (q = ish.shift());) { const [k, t, til] = q, f = `${t}-6-${k}.html`, X = [];
+  const c = await b.newContext({ offline: true, viewport: { width: 360, height: 800 } }); await c.addInitScript((x) => { try { localStorage.setItem('f6-til', x); } catch {} }, til); const p = await c.newPage(); p.on('pageerror', (e) => X.push(String(e))); p.on('console', (m) => { if (m.type() === 'error') X.push(m.text()); }); p.on('requestfailed', (r) => X.push('yuklanmadi ' + r.url()));
+  await p.goto('file://' + path.resolve('dist', f)); await p.waitForFunction(() => document.documentElement.style.visibility === '', null, { timeout: 30000 }).catch(() => X.push('ko‘rinmadi')); await p.waitForTimeout(250);
+  for (const w of [360, 320, 1280]) { await p.setViewportSize({ width: w, height: 800 }); await p.waitForTimeout(80); const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 0) X.push(`${w}px: yonga ${o}px`); }
+  const s = await p.evaluate(async () => { const r = [...document.images]; r.forEach((i) => { i.loading = 'eager'; }); await Promise.all(r.map((i) => i.decode().catch(() => {}))); return { singan: r.filter((i) => i.currentSrc && !i.naturalWidth).map((i) => i.src.split('/').pop()), lug: !!document.querySelector('[data-uch] script[data-lugat]'), yoq: window.__yoqTarjima ? [...window.__yoqTarjima] : [], oqi: !!document.querySelector('.oqi') }; });
+  if (s.singan.length) X.push('rasm: ' + s.singan.join()); if (til !== 'uz' && !s.lug) (tarjimasiz[til] ??= new Set()).add(k); else if (s.yoq.length) X.push('tarjimasiz: ' + s.yoq.slice(0, 5).join(' ¦ ')); if (!s.oqi) (ovozsiz[t] ??= new Set()).add(k);
+  soni++; if (X.length) { yomon++; console.log(`O‘TMADI | ${til} | ${f} | ${X.join(' | ').slice(0, 400)}`); } await c.close(); } }));
+await b.close(); for (const [t, s] of Object.entries(tarjimasiz)) console.log(`tarjimasi yo‘q (${t}): ${s.size} mavzu: ${[...s].join(' ')}`); for (const [t, s] of Object.entries(ovozsiz)) console.log(`o‘qib berish tugmasi yo‘q (${t}): ${[...s].join(' ')}`);
+console.log(`${soni} juftlik, xato: ${yomon}`); process.exit(yomon ? 1 : 0);

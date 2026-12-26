@@ -562,4 +562,5 @@ export default {
 "kiprikchalar sust": ["реснички движутся вяло", "the cilia move weakly"],
 "Tutunda chang ko‘p, kiprikchalar sust: kir to‘planib qoldi.": ["В дыму много пыли, а реснички вялые: грязь накопилась.", "Smoky air has a lot of dust and the cilia are weak: dirt has built up."],
 "Himoya #–# kunda ko‘tarildi, mikrob ko‘payishga ulgurmadi.": ["Защита поднялась за #–# дней, микроб не успел размножиться.", "The defence rose in #–# days and the germ had no time to multiply."],
+"ha, 5 · 20 = 100": ["да, 5 · 20 = 100", "yes, 5 · 20 = 100"],
 };

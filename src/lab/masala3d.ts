@@ -30,14 +30,10 @@ import { SAHNA62, YOZUV62 } from './masala62.ts';
 import { SAHNA72, YOZUV72 } from './masala72.ts';
 import { SAHNA73, YOZUV73 } from './masala73.ts';
 import { SAHNA74, YOZUV74 } from './masala74.ts';
-import { SAHNA81, YOZUV81 } from './masala81.ts';
-import { SAHNA82, YOZUV82 } from './masala82.ts';
-import { SAHNA83, YOZUV83 } from './masala83.ts';
-import { SAHNA84, YOZUV84 } from './masala84.ts';
 type V3 = [number, number, number];
 export interface MasalaSahna { kadr: [number, V3, V3][]; davr: number; alt: Uch; quri: (k: Kit) => (q: number, t: number) => void }
-export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21, ...SAHNA22, ...SAHNA23, ...SAHNA24, ...SAHNA31, ...SAHNA32, ...SAHNA33, ...SAHNA34, ...SAHNA35, ...SAHNA36, ...SAHNA41, ...SAHNA42, ...SAHNA43, ...SAHNA44, ...SAHNA51, ...SAHNA52, ...SAHNA53, ...SAHNA61, ...SAHNA62, ...SAHNA72, ...SAHNA73, ...SAHNA74, ...SAHNA81, ...SAHNA82, ...SAHNA83, ...SAHNA84 };
-const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21, ...YOZUV22, ...YOZUV23, ...YOZUV24, ...YOZUV31, ...YOZUV32, ...YOZUV33, ...YOZUV34, ...YOZUV35, ...YOZUV36, ...YOZUV41, ...YOZUV42, ...YOZUV43, ...YOZUV44, ...YOZUV51, ...YOZUV52, ...YOZUV53, ...YOZUV61, ...YOZUV62, ...YOZUV72, ...YOZUV73, ...YOZUV74, ...YOZUV81, ...YOZUV82, ...YOZUV83, ...YOZUV84 };
+export const SAHNALAR: Record<string, MasalaSahna> = { ...SAHNA71, ...SAHNA11, ...SAHNA12, ...SAHNA21, ...SAHNA22, ...SAHNA23, ...SAHNA24, ...SAHNA31, ...SAHNA32, ...SAHNA33, ...SAHNA34, ...SAHNA35, ...SAHNA36, ...SAHNA41, ...SAHNA42, ...SAHNA43, ...SAHNA44, ...SAHNA51, ...SAHNA52, ...SAHNA53, ...SAHNA61, ...SAHNA62, ...SAHNA72, ...SAHNA73, ...SAHNA74 };
+const JOY: Record<string, Uch> = { Toshkent: ['Toshkent', 'Ташкент', 'Tashkent'], Oy: ['Oy', 'Луна', 'Moon'], ...YOZUV11, ...YOZUV12, ...YOZUV21, ...YOZUV22, ...YOZUV23, ...YOZUV24, ...YOZUV31, ...YOZUV32, ...YOZUV33, ...YOZUV34, ...YOZUV35, ...YOZUV36, ...YOZUV41, ...YOZUV42, ...YOZUV43, ...YOZUV44, ...YOZUV51, ...YOZUV52, ...YOZUV53, ...YOZUV61, ...YOZUV62, ...YOZUV72, ...YOZUV73, ...YOZUV74 };
 const kam = matchMedia('(prefers-reduced-motion: reduce)');
 
 class Chizgich {

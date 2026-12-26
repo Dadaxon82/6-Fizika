@@ -14,8 +14,8 @@ npm run serve      # http://localhost:8080
 3D sahna: `pip install bpy pillow` (Python 3.13), `python blender/build_lab.py`, `python blender/render.py public/render-hero.jpg hero`. Yoki `blender/laboratoriya.blend` ni Blender 5.x da oching.
 Brauzer sinovi: `npm i -D playwright`, so‘ng `node tests/browser.mjs desktop|mobil|sahifalar|flat`.
 
-## Uch tilli va ovozli mavzular: 7.1 va 1.1
-`dist/mavzu-6-<bob>-<mavzu>.html`, `mashq-…`, `masala-…` — uch til, ovozli 3D namoyish, har masalaga 3D sahna, yechimni qadamlab tekshirish. 1.1 da matnni o‘qib berish tugmasi ham bor. Qolgan 38 mavzu hali oldingi ko‘rinishda.
+## Uch tilli mavzular: 1–7-boblar (25 mavzu)
+`dist/mavzu-6-<bob>-<mavzu>.html`, `mashq-…`, `masala-…` — uch til, ovozli 3D namoyish, har masalaga 3D sahna, yechimni qadamlab tekshirish. Bo‘lim matnini o‘qib berish tugmasi ham bor. Yozilgan ovoz hozircha 1.1, 1.2 va 7.1 da, qolganida brauzer ovozi ishlaydi. 8–11-boblar hali oldingi ko‘rinishda.
 
 Bitta mavzuni shu ko‘rinishga o‘tkazish (`<k>` — masalan `1-1`):
 1. Ovoz matni `src/content/ovoz/<k>.mjs`, yechim qadamlari `src/content/yechim/<k>.mjs`, 3D sahnalar `src/lab/masala….ts`, tarjima `src/content/til/<k>.mjs` (umumiy so‘zlar `til/umumiy.mjs` da). Tarjimasi yo‘q bo‘laklarni `node build.mjs` sanaydi, ro‘yxati: `TARJIMASIZ=yoq.json node build.mjs`.

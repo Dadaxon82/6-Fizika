@@ -1,10 +1,11 @@
 /** Formula va sonli ifoda tahlilchisi. Matn daraxtga aylantiriladi va daraxt bo‘yicha hisoblanadi; matn hech qachon kod sifatida ishga tushirilmaydi. */
+import { birlikAsl } from './birlik.ts';
 export type Ifoda = { t: 'son'; v: number; b?: string; y: string } | { t: 'nom'; n: string } | { t: 'amal'; o: '+' | '-' | '*' | '/' | '^'; a: Ifoda; b: Ifoda; k?: boolean } | { t: 'minus'; a: Ifoda } | { t: 'ildiz'; a: Ifoda };
 export class IfodaXato extends Error {}
 const OST = '₀₁₂₃₄₅₆₇₈₉';
 /** Kirill va lotin harflari bir xil ko‘rinadi: m, P, g kabi belgilar bitta yozuvga keltiriladi. */
 const OXSHASH: Record<string, string> = { Р: 'P', р: 'p', М: 'M', м: 'm', а: 'a', А: 'A', с: 'c', С: 'C', Т: 'T', т: 't', х: 'x', Х: 'X', Н: 'N', г: 'g', к: 'k', о: 'o' };
-export const tozala = (s: string): string => s.replace(/[₀-₉]/g, (c) => String(OST.indexOf(c))).replace(/[а-яА-Я]/g, (c) => OXSHASH[c] ?? c).replace(/[−–—]/g, '-').replace(/[·⋅•×∙]/g, '*').replace(/÷/g, '/').replace(/²/g, '^2').replace(/³/g, '^3').replace(/≈/g, '=').replace(/(\d)[\s\u00a0\u202f](?=\d{3}(?!\d))/g, '$1');
+export const tozala = (s: string): string => birlikAsl(s).replace(/[₀-₉]/g, (c) => String(OST.indexOf(c))).replace(/[а-яА-Я]/g, (c) => OXSHASH[c] ?? c).replace(/[−–—]/g, '-').replace(/[·⋅•×∙]/g, '*').replace(/÷/g, '/').replace(/²/g, '^2').replace(/³/g, '^3').replace(/≈/g, '=').replace(/(\d)[\s\u00a0\u202f](?=\d{3}(?!\d))/g, '$1');
 
 type Tk = { k: 'son' | 'nom' | 'op'; s: string; b?: string };
 const UZUN = 240;

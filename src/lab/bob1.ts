@@ -19,14 +19,8 @@ const lab11: Lab = {
   xulosa: (q) => { const f = (k: string) => { const v = q.filter((r) => r.p.kun === k).map((r) => r.v[0]); return v.length > 1 ? sm(Math.max(...v) - Math.min(...v)) : null; }, a = f('ochiq'), b = f('yomgir'); return `Siz yozgan qiymatlar bo‘yicha bosim o‘zgarishi: ${a ? `1-kunda ${a}` : '1-kun yetarli o‘lchanmagan'}; ${b ? `2-kunda ${b}` : '2-kun yetarli o‘lchanmagan'} mm sim. ust. Yomg‘ir bosim tushgandan keyin boshlandimi? Vaqtlarni solishtiring.`; },
   kadr: { umumiy: { nom: 'Umumiy', dan: [0.1, 0.62, 2.1], ga: [0.05, 0.42, 0] }, asbob: { nom: 'Barometr', dan: [-0.32, 0.5, 0.75], ga: [-0.36, 0.46, 0] }, yogin: { nom: 'Yog‘in o‘lchagich', dan: [0.42, 0.42, 0.72], ga: [0.42, 0.33, 0] } },
   holat: (p, t) => `${8 + Math.floor(t + 1e-6)}:${String(Math.floor(((t + 1e-6) % 1) * 60)).padStart(2, '0')}, ${yogadi(String(p.kun), t) ? 'yomg‘ir yog‘moqda' : bulut(String(p.kun), t) > 0.6 ? 'osmon bulut bilan qoplangan' : bulut(String(p.kun), t) > 0.2 ? 'bulut ko‘paymoqda' : 'osmon ochiq'}`,
-  korsat: [
-    { t: 'Bu — kichik ob-havo stansiyasi. Oq qutida barometr havo bosimini ko‘rsatadi. O‘ngda yog‘in o‘lchagich, tepada shamol fligeri va kosachali anemometr bor.' },
-    { t: 'Kuzatishdan oldin savol qo‘yamiz: yomg‘irdan oldin havoda nimadir o‘zgaradimi? Buni so‘z bilan emas, o‘lchov bilan tekshiramiz.', hi: 'form' },
-    { t: 'Bosim ekrandagi son bilan o‘qiladi. Birligi: millimetr simob ustuni. Hozir soat 8:00.', shot: 'asbob' },
-    { t: 'Yog‘in o‘lchagichga yomg‘ir suvi yig‘iladi. Suv sathi necha millimetr chizig‘ida tursa, shuncha yog‘in tushgan.', shot: 'yogin' },
-    { t: '2-kunni tanlaymiz va kuzatuvni boshlaymiz. Osmonga va ekranga qarang: qaysi biri oldin o‘zgaradi?', p: { kun: 'yomgir' }, run: 'boshla', hi: 'kun' },
-    { t: 'Kun tugadi. Oxirgi qiymatni jadvalga yozamiz. Mustaqil ishda kuzatuv har 2 soatda o‘zi to‘xtaydi, shunda qiymatni o‘qib yozasiz.', run: 'yoz', hi: 'tab' },
-    { t: 'Diqqat: «ertaga ham yomg‘ir yog‘adi» — bu taxmin. «Soat 14:00 da bosim 713,2 edi» — bu dalil. Jadvalga faqat dalil yoziladi. Endi navbat sizga.' }],
+  // matn va ovoz: src/content/ovoz/1-1.mjs (lab.l1…l7); 5-qadamda model vaqti ovoz bo‘laklariga bog‘langan
+  korsat: [{}, { hi: 'form' }, { shot: 'asbob' }, { shot: 'yogin' }, { p: { kun: 'yomgir' }, run: 'boshla', hi: 'kun', vaqt: [0, 0, 3, 6, 10, 12] }, { run: 'yoz', hi: 'tab', bolak: 1 }, {}],
   quri: (k) => { const T = k.T; k.dala(k.surat('maysa', [9, 9]), '#5b9bd8', '#dfeaf2');
     const manzara = new T.TextureLoader().load(dala); manzara.colorSpace = T.SRGBColorSpace; const fon = k.tekis(9, 3.6, manzara, [0, 1.3, -3.2], undefined, true); (fon.material as unknown as { fog: boolean }).fog = false; fon.castShadow = false;
     const parda = k.mesh(new T.PlaneGeometry(9, 5), new T.MeshBasicMaterial({ color: 0x59636e, transparent: true, opacity: 0, fog: false }), [0, 1.6, -3.1]); parda.castShadow = false;

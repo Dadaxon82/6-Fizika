@@ -1,16 +1,21 @@
 /** Ovozli o‘qish. Tartib: tayyor yozuv (mp3) → brauzerning shu tildagi ovozi → faqat subtitr. Bir vaqtda bitta ovoz eshitiladi. */
-import manifest from './manifest.json';
 import { TILLAR, type Til } from '../ui/uch.ts';
 import { store } from '../ui/page.ts';
-/** [subtitr, aytilishi, boshlanishi s, tugashi s] */
-type Gap = [string, string, number, number];
+/** [subtitr, aytilishi, boshlanishi s, tugashi s, bo‘lak raqami: sahifa bloki yoki animatsiya bosqichi]. Yozuvi yo‘q gapda vaqtlar 0. */
+type Gap = [string, string, number, number, number?];
 interface Guruh { f: string; c: Record<string, Gap[]> }
-const M = manifest as unknown as Record<string, Record<string, Guruh>>;
+/** Sahifa ichidagi ro‘yxat (build.mjs yozadi): shu mavzuning gaplari va mp3 fayllari. `f` bo‘sh bo‘lsa, yozuv hali yo‘q. */
+const M: Record<string, Record<string, Guruh>> = {};
+if (typeof document !== 'undefined') document.querySelectorAll('script[data-ovoz]').forEach((s) => Object.assign(M, JSON.parse(s.textContent!)));
 export type Usul = 'yozuv' | 'brauzer' | 'matn';
-export interface Tinglovchi { gap?: (matn: string, i: number, n: number) => void; ulush?: (q: number) => void; usul?: (u: Usul) => void; tugadi?: (oxirigacha: boolean) => void }
+/** `qism` — i-bo‘lakning x ulushi (0…1) o‘qildi: animatsiya shunga bog‘lanadi. */
+export interface Tinglovchi { gap?: (matn: string, i: number, n: number) => void; qism?: (i: number, x: number) => void; ulush?: (q: number) => void; usul?: (u: Usul) => void; tugadi?: (oxirigacha: boolean) => void }
+export const gaplari = (k: string, t: Til): Gap[] => bor(k, t) ?? [];
+/** Shu matnning tayyor yozuvi bormi (brauzer ovozi hisobga olinmaydi)? */
+export const yozuvli = (k: string, t: Til): boolean => !!M[k.slice(0, k.lastIndexOf('/'))]?.[TILLAR[t]]?.f;
 const bor = (k: string, t: Til): Gap[] | null => { const i = k.lastIndexOf('/'); return M[k.slice(0, i)]?.[TILLAR[t]]?.c[k.slice(i + 1)] ?? null; };
 export const matni = (k: string, t: Til): string => (bor(k, t) ?? []).map((g) => g[0]).join(' ');
-export const uzunligi = (k: string, t: Til): number => { const g = bor(k, t); return g ? g[g.length - 1][3] - g[0][2] : 0; };
+export const uzunligi = (k: string, t: Til): number => { const g = bor(k, t); return g ? g[g.length - 1][3] - g[0][2] || g.reduce((x, y) => x + oqish(y[0]), 0) : 0; };
 export const jimmi = (): boolean => store.get('jim') === '1';
 export const jimlik = (v: boolean): void => { store.set('jim', v ? '1' : '0'); if (v) hozir?.jim(); };
 
@@ -25,10 +30,10 @@ class Oqim {
   constructor(k: string, private L: Til, private q: Tinglovchi) {
     this.G = bor(k, L) ?? []; this.jami = this.G.reduce((s, g) => s + this.uz(g), 0); const g = M[k.slice(0, k.lastIndexOf('/'))]?.[TILLAR[L]];
     if (!this.G.length) { queueMicrotask(() => this.tugat(true)); return; }
-    if (!jimmi() && g && !singan.has(g.f)) this.yozuv(g.f); else this.zaxira();
+    if (!jimmi() && g?.f && !singan.has(g.f)) this.yozuv(g.f); else this.zaxira();
     this.raf = requestAnimationFrame(this.yur);
   }
-  private uz = (g: Gap) => Math.max(0.3, g[3] - g[2]);
+  private uz = (g: Gap) => (g[3] > g[2] ? Math.max(0.3, g[3] - g[2]) : oqish(g[0]));
   private yozuv(f: string): void {
     this.usul = 'yozuv'; this.q.usul?.('yozuv'); const a = (this.a = fayl(f)), xato = () => { if (this.yop || this.usul !== 'yozuv') return; singan.add(f); a.pause(); this.a = null; this.zaxira(); };
     const bosh = () => { if (this.yop || this.usul !== 'yozuv') return; a.currentTime = this.G[Math.max(0, this.i)][2]; a.play().then(() => { if (this.yop || this.to) a.pause(); }, (e: Error) => { if (e.name !== 'AbortError') xato(); }); };
@@ -47,7 +52,7 @@ class Oqim {
     if (this.yop) return; this.raf = requestAnimationFrame(this.yur); if (this.to) return; let ich: number; const g = this.G[this.i]; if (!g) return;
     if (this.usul === 'yozuv') { const t = this.a!.currentTime; if (t < this.G[0][2] - 0.3 || this.a!.paused) return; if (t >= this.G[this.G.length - 1][3] - 0.02 || this.a!.ended) { this.gapga(this.G.length); return; } const n = this.G.findIndex((x) => t < x[3]); if (n > this.i) this.gapga(n); ich = Math.max(0, t - this.G[this.i][2]); }
     else { const s = this.otgan + (performance.now() - this.t0) / 1000, L = oqish(g[0]); if (this.usul === 'matn' && s >= L) { this.gapga(this.i + 1); return; } ich = Math.min(1, s / L) * this.uz(g); }
-    let o = 0; for (let k = 0; k < this.i; k++) o += this.uz(this.G[k]); this.q.ulush?.(Math.min(1, (o + ich) / this.jami));
+    if (this.q.qism) { const b = this.G[this.i][4] ?? 0; let o = 0, j = 0; this.G.forEach((x, k) => { if ((x[4] ?? 0) !== b) return; const u = this.uz(x); j += u; o += k < this.i ? u : k === this.i ? Math.min(u, ich) : 0; }); this.q.qism(b, o / j); } let o = 0; for (let k = 0; k < this.i; k++) o += this.uz(this.G[k]); this.q.ulush?.(Math.min(1, (o + ich) / this.jami));
   };
   pauza(): void { if (this.to) return; this.to = true; this.otgan += (performance.now() - this.t0) / 1000; if (this.usul === 'yozuv') this.a?.pause(); else if (this.usul === 'brauzer') speechSynthesis.pause(); }
   davom(): void { if (!this.to) return; this.to = false; this.t0 = performance.now(); if (this.usul === 'yozuv') void this.a?.play().catch(() => { this.a = null; this.zaxira(); }); else if (this.usul === 'brauzer') speechSynthesis.resume(); }

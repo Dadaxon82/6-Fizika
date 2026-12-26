@@ -55,3 +55,7 @@
 .konikma { margin-top:1rem; } .kn-son { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:.5rem; } .kn-son li { padding:.4rem .75rem; border:1px solid var(--line); border-radius:10px; } .kn-son b { font-size:1.1rem; }
 .kn-ustun { display:inline-block; width:90px; height:8px; border-radius:4px; background:var(--line); overflow:hidden; vertical-align:middle; } .kn-ustun i { display:block; height:100%; background:#0e7490; }
 .olchovlar { align-items:start; } .olchovlar .fig { margin:0; } .foto-m { margin-top:.4rem; font-size:.9rem; } .foto-m ul { margin:.4rem 0 0; padding-left:1.1rem; }
+/* 3.0.0: bo‘limni o‘qib berish */
+.oqi { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; margin:.1rem 0 .8rem; } .oqi button { min-height:44px; } .oqi [hidden] { display:none; }
+.oqi.faol { position:sticky; top:var(--oqi-top,7.4rem); z-index:5; padding:.4rem; border-radius:12px; background:var(--panel); border:1px solid var(--line); }
+.oqilmoqda { background:#f59e0b2e; outline:4px solid #f59e0b2e; border-radius:4px; }

@@ -5,10 +5,12 @@ export type Uch = readonly [string, string, string];
 export const TILLAR = ['uz', 'ru', 'en'] as const;
 let joriy: Til | null = null;
 export const til = (): Til => (joriy ??= Math.max(0, TILLAR.indexOf((store.get('til') ?? 'uz') as 'uz')) as Til);
-/** Rus matnida кг, г, Н; inglizchada o‘nli nuqta. Kattalik belgilari (m, g, P) o‘zgarmaydi. */
+const RU1: Record<string, string> = { 'm/s': 'м/с', 'km/h': 'км/ч', km: 'км', cm: 'см', mm: 'мм', m: 'м', s: 'с', soat: 'ч', kun: 'дн.', ta: 'шт.' }, EN1: Record<string, string> = { soat: 'h', kun: 'days', ta: 'pcs' };
+const sonBirlik = (s: string, B: Record<string, string>): string => s.replace(/(\d(?:\s|&nbsp;)?)(m\/s|km\/h|km|cm|mm|m|s|soat|kun|ta)(?![\p{L}\d/·₀-₉])/gu, (a, d: string, u: string) => (B[u] ? d + B[u] : a));
+/** Rus matnida кг, г, Н, м, с; inglizchada o‘nli nuqta. Kattalik belgilari (m, g, P) o‘zgarmaydi. */
 export function bezak(s: string, t: Til): string {
-  if (t === 1) return s.replace(/(?<![\p{L}\d])N\/kg(?!\p{L})/gu, 'Н/кг').replace(/(?<![\p{L}/])kg(?!\p{L})/gu, 'кг').replace(/(?<![\p{L}/])N(?![\p{L}₀-₉])/gu, 'Н').replace(/(\d\s?|\()g(?![\p{L}₀-₉])/gu, '$1г');
-  return t === 2 ? s.replace(/(\d),(?=\d)/g, '$1.') : s;
+  if (t === 1) return sonBirlik(s, RU1).replace(/(?<![\p{L}\d])N\/kg(?!\p{L})/gu, 'Н/кг').replace(/(?<![\p{L}/])kg(?!\p{L})/gu, 'кг').replace(/(?<![\p{L}/])N(?![\p{L}₀-₉])/gu, 'Н').replace(/(\d\s?|\()g(?![\p{L}₀-₉])/gu, '$1г');
+  return t === 2 ? sonBirlik(s.replace(/(\d),(?=\d)/g, '$1.'), EN1) : s;
 }
 export const uchTil = (el: Element): Til => (el.closest('[data-uch]') ? til() : 0);
 /** Kanvasdagi yozuv: faqat uch tilli sahifada tarjima qilinadi. */
@@ -31,7 +33,7 @@ export function soz(s: string): string {
     let q: string | null = ''; for (let i = 0; q !== null && i < p.length;) { let n = p.length, y: string | null = null; for (; n > i; n -= 2) { y = top(p.slice(i, n).join('')); if (y !== null) break; } q = y === null ? null : q + y + (p[n] ?? ''); i = n + 1; }
     if (p.length > 1) r = q;
   }
-  if (r === null) { if (harfli(k) && !/^[a-zA-Z/·]{1,4}$/.test(k)) yoq.add(k); const y = bezak(k, L); chiqdi.add(y); return s.replace(k, () => y); }
+  if (r === null) { if (harfli(k)) yoq.add(k); const y = bezak(k, L); chiqdi.add(y); return s.replace(k, () => y); }
   const y = bezak(r, L); chiqdi.add(y); return s.replace(k, () => y);
 }
 /** Yozuvi allaqachon tanlangan tilda chiqadigan qismlar. */
@@ -44,14 +46,14 @@ export function tarjima(): void {
     const j = q.querySelector<HTMLScriptElement>('script[data-lugat]'); if (j) lugat = { ...lugat, ...(JSON.parse(j.textContent!) as typeof lugat) };
     q.lang = TILLAR[L]; q.classList.add('notranslate');
     const statik = (el: Element): void => {
-      if (el.matches(TAYYOR)) return; atr(el, soz);
-      if ([...el.childNodes].some((n) => n.nodeType === 3 && n.nodeValue!.trim())) { const k = el.innerHTML.trim().replace(/\s+/g, ' '), d = lugat[k]; if (d) { el.innerHTML = bezakHtml(d[L - 1], L); chiqdi.add(el.textContent!.trim()); el.querySelectorAll('*').forEach((x) => atr(x, soz)); return; } if (harfli(el.textContent!)) { yoq.add(k); el.querySelectorAll('*').forEach((x) => atr(x, soz)); return; } el.childNodes.forEach((n) => { if (n.nodeType === 3) n.nodeValue = bezak(n.nodeValue!, L); }); }
+      if (el.matches('textarea')) atr(el, soz); if (el.matches(TAYYOR)) return; atr(el, soz);
+      if ([...el.childNodes].some((n) => n.nodeType === 3 && n.nodeValue!.trim())) { const k = el.innerHTML.trim().replace(/\s+/g, ' '), d = lugat[k]; if (d) { el.innerHTML = bezakHtml(d[L - 1], L); chiqdi.add(el.textContent!.trim()); el.querySelectorAll('*').forEach((x) => atr(x, soz)); return; } if (!k.includes('<')) { el.textContent = soz(el.textContent!); return; } if (harfli(el.textContent!)) { yoq.add(k); el.querySelectorAll('*').forEach((x) => atr(x, soz)); return; } el.childNodes.forEach((n) => { if (n.nodeType === 3) n.nodeValue = bezak(n.nodeValue!, L); }); }
       [...el.children].forEach(statik);
     };
     statik(q);
     const jonli = (n: Node): void => {
       if (n.nodeType === 3) { const p = n.parentElement; if (!p || p.closest(TAYYOR)) return; const v = soz(n.nodeValue!); if (v !== n.nodeValue) n.nodeValue = v; return; }
-      if (!(n instanceof Element) || n.closest(TAYYOR)) return; atr(n, soz); n.childNodes.forEach(jonli);
+      if (!(n instanceof Element)) return; n.querySelectorAll('textarea').forEach((x) => { if (!x.closest('[data-tayyor]')) atr(x, soz); }); if (n.closest(TAYYOR)) return; atr(n, soz); n.childNodes.forEach(jonli);
     };
     const sozlama: MutationObserverInit = { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['aria-label', 'title'] };
     const mo = new MutationObserver((ms) => { for (const m of ms) { if (m.type === 'attributes') { if (!(m.target as Element).closest(TAYYOR)) atr(m.target as Element, soz); } else if (m.type === 'characterData') jonli(m.target); else m.addedNodes.forEach(jonli); } mo.takeRecords(); });

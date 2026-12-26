@@ -1,7 +1,7 @@
 /** Dinamik 2D modellar (HTML5 Canvas): «itarish», «tushish», «gildirak». Har biri: taxmin → boshlash → pauza → natija. */
 import { WORLDS, type WorldId } from '../physics/weight.ts';
 import { fallen, fallTime, pushed, pushTime, rolled } from '../physics/motion.ts';
-import { toNew } from './page.ts';
+import { yozuv } from './page.ts';
 import { kanvasSoz } from './uch.ts';
 import yolYer from '../../public/kn/yol_yer.webp'; import yolOy from '../../public/kn/yol_oy.webp'; import mYer from '../../public/kn/manzara_yer.webp'; import mOy from '../../public/kn/manzara_oy.webp'; import mMars from '../../public/kn/manzara_mars.webp';
 import arava from '../../public/kn/arava.webp'; import gisht from '../../public/kn/gisht.webp'; import disk from '../../public/kn/gildirak.webp'; import velo from '../../public/kn/velo.webp'; import tosh from '../../public/kn/tosh.webp';
@@ -25,7 +25,7 @@ export interface Model { tag: string; ask: string; opts: string[]; right: number
 export const seg = (name: string, legend: string, o: [string, string][]) => `<fieldset class="seg"><legend>${legend}</legend>${o.map(([v, t], i) => `<label><input type="radio" name="${name}" value="${v}"${i ? '' : ' checked'}><span>${t}</span></label>`).join('')}</fieldset>`;
 export const val = (r: HTMLElement, n: string) => r.querySelector<HTMLInputElement>(`[name="${n}"]:checked`)!.value;
 /** Tasvir ustida har qanday fonda o‘qiladigan yozuv: oq harf, qora hoshiya. */
-export function text(c: Ctx, s: string, x: number, y: number, size = 15, align: CanvasTextAlign = 'left', bold = false): void { c.font = `${bold ? 700 : 600} ${size}px Inter,Arial,sans-serif`; c.textAlign = align; c.lineJoin = 'round'; c.lineWidth = 4; c.strokeStyle = '#0b1222d9'; const z = toNew(kanvasSoz(s, c.canvas)); c.strokeText(z, x, y); c.fillStyle = '#fff'; c.fillText(z, x, y); }
+export function text(c: Ctx, s: string, x: number, y: number, size = 15, align: CanvasTextAlign = 'left', bold = false): void { c.font = `${bold ? 700 : 600} ${size}px Inter,Arial,sans-serif`; c.textAlign = align; c.lineJoin = 'round'; c.lineWidth = 4; c.strokeStyle = '#0b1222d9'; const z = yozuv(kanvasSoz(s, c.canvas)); c.strokeText(z, x, y); c.fillStyle = '#fff'; c.fillText(z, x, y); }
 /** Fonni to‘rtburchakka cho‘zmasdan, o‘rtasidan qirqib joylaydi. */
 export function cover(c: Ctx, i: HTMLImageElement, x: number, y: number, w: number, h: number): void { if (!i.naturalWidth) return; const k = Math.max(w / i.naturalWidth, h / i.naturalHeight), sw = w / k, sh = h / k; c.drawImage(i, (i.naturalWidth - sw) / 2, (i.naturalHeight - sh) / 2, sw, sh, x, y, w, h); }
 export function spin(c: Ctx, i: HTMLImageElement, x: number, y: number, size: number, a: number): void { c.save(); c.translate(x, y); c.rotate(a); c.drawImage(i, -size / 2, -size / 2, size, size); c.restore(); }

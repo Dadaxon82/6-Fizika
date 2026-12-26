@@ -16,6 +16,8 @@ export const store = {
 // ---------- alifbo: manba matn o‘/g‘/sh/ch bilan yoziladi, sahifada har doim ö/ğ/ş/ç ko‘rinadi (qoida: Fizika 7 js/alifbo.js, MIT) ----------
 const KEEP = new Set(['http', 'https', 'mishap', 'chrome', 'search', 'blender', 'three.js']);
 export const toNew = (s: string): string => s.replace(/[A-Za-zÀ-ž‘ʻ'`’]+/g, (w) => KEEP.has(w.toLowerCase()) ? w : w.replace(/([oOgG])[‘ʻ'`]/g, (_, c: string) => ({ o: 'ö', O: 'Ö', g: 'ğ', G: 'Ğ' })[c]!).replace(/SH|Sh/g, 'Ş').replace(/sh/g, 'ş').replace(/CH|Ch/g, 'Ç').replace(/ch/g, 'ç'));
+/** Kanvas, 3D yorliq va CSV matni: ruscha yoki inglizcha sahifada harflar almashtirilmaydi. */
+export const yozuv = (s: string): string => (['ru', 'en'].includes(store.get('til') ?? '') && D.querySelector('[data-uch]') ? s : toNew(s));
 const SKIP = '[lang=en],script,style,textarea,.notranslate';
 function convert(n: Node): void {
   if (n.nodeType === 3) { if (!n.parentElement?.closest(SKIP)) { const v = toNew(n.nodeValue!); if (v !== n.nodeValue) n.nodeValue = v; } return; }

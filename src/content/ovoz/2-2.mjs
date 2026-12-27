@@ -7,5 +7,5 @@ export default {
     l4: ['Muz tugadi, endi suv isiyapti. Tarozi hali ham 100 g ko‘rsatyapti. Holat o‘zgardi, modda miqdori o‘zgarmadi.', 'Лёд закончился, теперь нагревается вода. Весы по-прежнему показывают 100 г. Изменилось состояние, а количество вещества осталось прежним.', 'The ice is gone and now the water is warming up. The scale still shows 100 g. The state has changed, but the amount of substance has not.'],
     l5: ['Endi savol: idish ochiq bo‘lsa, massa saqlanadimi? Javobni o‘zingiz o‘lchab toping. Kuzatuv har 10 daqiqada o‘zi to‘xtaydi. Navbat sizga.', 'Теперь вопрос: сохранится ли масса, если сосуд открыт? Найдите ответ сами, измеряя. Наблюдение само останавливается каждые 10 минут. Ваша очередь.', 'Now a question: is the mass conserved if the container is open? Find the answer yourself by measuring. The observation stops by itself every 10 minutes. It is your turn.'],
   },
-  oqish: { uz: { '6-b niki-chi': 'oltinchi b nikichi' }, ru: { 'с 800 г воды': 'с восемьюстами граммами воды', NTU: 'НТУ' }, en: {} },
+  oqish: { uz: { '6-b niki-chi': 'oltinchi be sinfniki-chi', '6-b nikichi': 'oltinchi be sinfniki-chi' }, ru: { 'с 800 г воды': 'с восемьюстами граммами воды', NTU: 'НТУ' }, en: {} },
 };

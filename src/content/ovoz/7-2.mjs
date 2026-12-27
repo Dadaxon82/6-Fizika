@@ -7,5 +7,5 @@ export default {
     l4: ['Endi tezlikni ikki marta oshiramiz. Yo‘l ham ikki marta uzayadimi? Kuzating.', 'Теперь увеличим скорость вдвое. Станет ли путь тоже вдвое длиннее? Наблюдайте.', 'Now we double the speed. Will the distance double too? Watch.'],
     l5: ['Yo‘l ikki marta emas, ancha uzun chiqdi. Natijani yozamiz. Muz va gilamni endi o‘zingiz tekshiring. Navbat sizga.', 'Путь стал длиннее не в два раза, а намного больше. Записываем результат. Лёд и ковёр проверьте сами. Ваша очередь.', 'The distance grew by much more than two times. We record the result. Now test ice and carpet yourself. It is your turn.'],
   },
-  oqish: { uz: {}, ru: { 'Система ABS': 'Антиблокировочная система' }, en: {} },
+  oqish: { uz: {}, ru: { 'Volkswagen': 'Фольксваген', 'Mission Efficiency': 'Мишн Эффишенси', 'Система ABS': 'Антиблокировочная система' }, en: {} },
 };

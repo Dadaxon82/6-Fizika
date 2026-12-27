@@ -455,7 +455,7 @@ export default {
 "Qo‘l bukildi: yelka qisqa, motorga yengil.": ["Рука согнута: плечо короткое, мотору легко.", "The arm is bent: the lever arm is short, easy for the motor."],
 "# N yuk": ["груз # N", "# N load"],
 "kuchdan yutyapmiz, yo‘ldan yutqazyapmiz": ["выигрываем в силе, проигрываем в пути", "we gain force and lose distance"],
-"Taxminingiz natijaga mos kelmadi. Yuk aylanish o‘qidan uzoqlashsa, uning buruvchi ta’siri ortadi: kuch × yelka. Shuning uchun og‘ir narsani tanaga yaqin ushlaymiz.": ["Ваше предположение не совпало с результатом. Чем дальше груз от оси вращения, тем больше его вращающее действие: сила × плечо. Поэтому тяжёлые вещи мы держим близко к телу.", "Your guess did not match the result. The farther a load is from the axis, the greater its turning effect: force × arm. That is why we hold heavy things close to the body."],
+"Yuk aylanish o‘qidan uzoqlashsa, uning buruvchi ta’siri ortadi: kuch × yelka. Shuning uchun og‘ir narsani tanaga yaqin ushlaymiz.": ["Чем дальше груз от оси вращения, тем больше его вращающее действие: сила × плечо. Поэтому тяжёлые вещи мы держим близко к телу.", "The farther a load is from the axis, the greater its turning effect: force × arm. That is why we hold heavy things close to the body."],
 "# N yuk: # xil masofa": ["груз # N: # разных расстояния", "# N load: # different distances"],
 "dinamometr: # N": ["динамометр: # N", "spring balance: # N"],
 "chizg‘ich: # cm": ["линейка: # cm", "ruler: # cm"],

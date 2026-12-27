@@ -9,7 +9,7 @@ const eski = (s) => s.replace(/ö/g, 'o‘').replace(/Ö/g, 'O‘').replace(/ğ/
 const qadoq = (G) => G.reduce((r, x0) => { const o = r.at(-1), x = x0.replace('¦', ''); if (o && x === x0 && o.length + x.length < 140) r[r.length - 1] = o + ' ' + x; else r.push(x); return r; }, []);
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const k = process.argv[2], M = (await import(`../src/content/ovoz/${k}.mjs`)).default, A = M.oqish ?? {}, R = {}, xato = [];
+  const k = process.argv[2], M = (await import(`../src/content/ovoz/${k}.mjs`)).default, A = { ...M.oqish, uz: { Xulosam: 'Mening xulosam', ...M.oqish?.uz } }, R = {}, xato = [];
   const tekshir = (y, t, joy) => { if (!y) xato.push(`${joy}: bo‘sh`); else if ((t !== 'en' && /(?<![\p{L}‘’])[B-DF-TV-Zb-df-np-tv-zН](?![\p{L}‘’])/u.test(y)) || /[\d%°·×=/±→−+÷]|undefined|(?<=\s):|\p{L}\.\s\p{Ll}/u.test(y) || (t === 'ru' && /[a-z]/i.test(y))) xato.push(`${joy}: ${y}`); };
   const { chromium } = createRequire(process.env.PW_ROOT ? process.env.PW_ROOT + '/x.js' : import.meta.url)('playwright'), b = await chromium.launch();
   await Promise.all(['uz', 'ru', 'en'].flatMap((t) => ['mavzu', 'mashq', 'masala'].map(async (f) => {

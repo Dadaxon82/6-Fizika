@@ -485,7 +485,7 @@ export default {
 "To‘siqsiz ham sinadim": ["Проверил(а) и без защиты", "I also tried it without the shield"],
 "termometr: # °C": ["термометр: # °C", "thermometer: # °C"],
 "tarozi: # g": ["весы: # g", "balance: # g"],
-"Taxminingiz natijaga mos kelmadi. Yong‘oqda yog‘ ko‘p, olmaning esa ko‘p qismi suv. Lekin energiyasi oz degani foydasiz degani emas: olma suv, tola va vitamin beradi.": ["Ваше предположение не совпало с результатом. В орехах много жира, а яблоко в основном состоит из воды. Но мало энергии не значит бесполезно: яблоко даёт воду, клетчатку и витамины.", "Your guess did not match the result. Walnuts have a lot of fat, while an apple is mostly water. But little energy does not mean useless: an apple gives water, fibre and vitamins."],
+"Yong‘oqda yog‘ ko‘p, olmaning esa ko‘p qismi suv. Lekin energiyasi oz degani foydasiz degani emas: olma suv, tola va vitamin beradi.": ["В орехах много жира, а яблоко в основном состоит из воды. Но мало энергии не значит бесполезно: яблоко даёт воду, клетчатку и витамины.", "Walnuts have a lot of fat, while an apple is mostly water. But little energy does not mean useless: an apple gives water, fibre and vitamins."],
 "yong‘oq, to‘siqli": ["орех, с защитой", "walnut, shielded"],
 "olma, to‘siqli": ["яблоко, с защитой", "apple, shielded"],
 "olma, ochiq": ["яблоко, без защиты", "apple, open"],

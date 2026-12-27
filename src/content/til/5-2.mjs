@@ -517,7 +517,7 @@ export default {
 "Yopiq deraza + filtr: #-daqiqada": ["Закрытое окно + фильтр: на #-й минуте", "Window closed + filter: at minute #"],
 "CO₂ datchigi: # ppm": ["датчик CO₂: # ppm", "CO₂ sensor: # ppm"],
 "zarracha sanagich: # ta/l": ["счётчик частиц: # ta/l", "particle counter: # ta/l"],
-"Taxminingiz natijaga mos kelmadi. Sovun zarrachasining bir uchi yog‘ga, ikkinchi uchi suvga yopishadi. U kirni o‘rab, teridan uzadi va suv olib ketadi. Buning uchun kamida # soniya ishqalash kerak.": ["Ваше предположение не совпало с результатом. Один конец частицы мыла прилипает к жиру, другой — к воде. Мыло окружает грязь, отрывает её от кожи, а вода уносит. Для этого нужно тереть не менее # секунд.", "Your guess did not match the result. One end of a soap particle sticks to grease and the other to water. Soap surrounds the dirt, lifts it off the skin, and the water carries it away. This takes at least # seconds of rubbing."],
+"Sovun zarrachasining bir uchi yog‘ga, ikkinchi uchi suvga yopishadi. U kirni o‘rab, teridan uzadi va suv olib ketadi. Buning uchun kamida # soniya ishqalash kerak.": ["Один конец частицы мыла прилипает к жиру, другой — к воде. Мыло окружает грязь, отрывает её от кожи, а вода уносит. Для этого нужно тереть не менее # секунд.", "One end of a soap particle sticks to grease and the other to water. Soap surrounds the dirt, lifts it off the skin, and the water carries it away. This takes at least # seconds of rubbing."],
 "Sovun kirni o‘rab oldi, suv olib ketdi.": ["Мыло окружило грязь, вода её унесла.", "The soap surrounded the dirt and the water carried it away."],
 "yarim, # daq": ["наполовину, # мин", "half, # min"],
 "ochiq, # daq": ["открыто, # мин", "open, # min"],

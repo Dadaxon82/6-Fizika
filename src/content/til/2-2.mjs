@@ -488,7 +488,7 @@ export default {
 "yassilaymiz": ["расплющиваем", "flatten it"],
 "8 bo‘lakka bo‘lamiz": ["делим на 8 частей", "divide it into 8 pieces"],
 "Shakl o‘zgardi (yassi kulcha), tarozi # g ko‘rsatyapti.": ["Форма изменилась (плоская лепёшка), весы показывают # g.", "The shape changed (a flat disc), and the scale shows # g."],
-"Taxminingiz natijaga mos kelmadi. Shakl o‘zgardi, modda qo‘shilmadi ham, olib tashlanmadi ham. Shuning uchun massa # g bo‘lib qoldi.": ["Ваш прогноз не совпал с результатом. Форма изменилась, но вещество не добавили и не убрали. Поэтому масса осталась # g.", "Your prediction did not match the result. The shape changed, but no substance was added or removed. So the mass stayed at # g."],
+"Shakl o‘zgardi, modda qo‘shilmadi ham, olib tashlanmadi ham. Shuning uchun massa # g bo‘lib qoldi.": ["Форма изменилась, но вещество не добавили и не убрали. Поэтому масса осталась # g.", "The shape changed, but no substance was added or removed. So the mass stayed at # g."],
 "yopiq, # daq": ["закрытый, # мин", "closed, # min"],
 "hammasi suv": ["вся вода", "all water"],
 "Qopqoqli idishni # marta o‘lchadim": ["Я измерил(а) сосуд с крышкой # раз(а)", "I measured the container with a lid # times"],

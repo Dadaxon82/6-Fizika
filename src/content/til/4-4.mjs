@@ -495,7 +495,7 @@ export default {
 "oqim o‘lchagich: # l": ["расходомер: # l", "flow meter: # l"],
 "bir daqiqada # siqilish, nay toraygan": ["# сжатий в минуту, трубка суженная", "# squeezes a minute, narrowed tube"],
 "toraygan nay": ["суженная трубка", "narrowed tube"],
-"Taxminingiz natijaga mos kelmadi. Yurak ikki nasosdan iborat. Biri kislorodi oz qonni o‘pkaga, ikkinchisi kislorodga boy qonni tanaga haydaydi. Shuning uchun qon bir aylanishda yurakdan ikki marta o‘tadi.": ["Ваше предположение не совпало с результатом. Сердце состоит из двух насосов. Один гонит кровь, бедную кислородом, к лёгким, другой — богатую кислородом ко всему телу. Поэтому за один оборот кровь проходит через сердце дважды.", "Your guess did not match the result. The heart consists of two pumps. One sends blood poor in oxygen to the lungs, the other sends blood rich in oxygen to the body. So in one round blood passes through the heart twice."],
+"Yurak ikki nasosdan iborat. Biri kislorodi oz qonni o‘pkaga, ikkinchisi kislorodga boy qonni tanaga haydaydi. Shuning uchun qon bir aylanishda yurakdan ikki marta o‘tadi.": ["Сердце состоит из двух насосов. Один гонит кровь, бедную кислородом, к лёгким, другой — богатую кислородом ко всему телу. Поэтому за один оборот кровь проходит через сердце дважды.", "The heart consists of two pumps. One sends blood poor in oxygen to the lungs, the other sends blood rich in oxygen to the body. So in one round blood passes through the heart twice."],
 "✗ # soniyadagi siqilish: qayta o‘qing": ["✗ Сжатия за # секунд: прочитайте ещё раз", "✗ Squeezes in # seconds: read it again"],
 "Keng nayda bir siqilishda # ml, toraygan nayda # ml suyuqlik chiqdi. Toraygan nayda avvalgi oqimni saqlash uchun nasosga nima qilish kerak bo‘lardi?": ["В широкой трубке за одно сжатие вышло # ml, в суженной # ml жидкости. Что должен делать насос, чтобы сохранить прежний поток в суженной трубке?", "One squeeze sent out # ml through the wide tube and # ml through the narrowed one. What would the pump have to do to keep the same flow through the narrowed tube?"],
 "Bir daqiqadagi siqilish": ["Сжатий в минуту", "Squeezes a minute"],
@@ -504,4 +504,5 @@ export default {
 "✗ # daqiqadagi oqim: qayta o‘qing": ["✗ Поток за # минуту: прочитайте ещё раз", "✗ Flow in # minute: read it again"],
 "Yugurishda # zarba: kislorod mushaklarga tezroq yetadi.": ["При беге # удара: кислород быстрее доходит до мышц.", "When running # beats: oxygen reaches the muscles sooner."],
 "Dars rejasi: 3 × 45 daqiqa": ["План урока: 3 × 45 минут", "Lesson plan: 3 × 45 minutes"],
+"15 s da, ta": ["за 15 s, раз", "in 15 s, times"],
 };

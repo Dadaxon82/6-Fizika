@@ -8,7 +8,7 @@ export default {
     l5: ['Endi derazani ochib sinang. Keyin deraza yopiq holda filtrni yoqing: ikkala asbob ham kamayadimi? Navbat sizga.', 'Теперь откройте окно и проверьте. Затем закройте окно и включите фильтр: уменьшатся ли показания обоих приборов? Ваша очередь.', 'Now open the window and test it. Then close the window and switch on the filter: do both readings go down? It is your turn.'],
   },
   oqish: {
-    uz: {},
+    uz: { '226 ta/l': 'litrida ikki yuz yigirma oltita', '81 ta/l': 'litrida sakson bitta' },
     ru: { 'N = 576 : 144 = 4 раза': 'Число обменов: пятьсот семьдесят шесть разделить на сто сорок четыре равно четыре раза', 'N = Q : V': 'число обменов равно воздуху, вошедшему за час, делённому на объём комнаты', 'с 0-й минуты': 'с нулевой минуты', '(см. часть 4)': '(смотрите часть четыре)' },
     en: {},
   },

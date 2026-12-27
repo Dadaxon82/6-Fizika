@@ -517,7 +517,7 @@ export default {
 "Tog‘da qaynash haroratini topdim": ["Найдена температура кипения в горах", "I found the boiling point in the mountains"],
 "termometr: # °C": ["термометр: # °C", "thermometer: # °C"],
 "tarozi: # g": ["весы: # g", "balance: # g"],
-"Taxminingiz natijaga mos kelmadi. Suv faqat sirtidan bug‘lanadi. Likopchada sirt keng, shuning uchun zarrachalar ko‘proq uchib chiqadi. Shabada chiqqan bug‘ni olib ketadi va jarayonni yana tezlashtiradi.": ["Ваше предположение не совпало с результатом. Вода испаряется только с поверхности. У блюдца поверхность широкая, поэтому вылетает больше частиц. Ветерок уносит вышедший пар и ещё больше ускоряет процесс.", "Your prediction did not match the result. Water evaporates only at its surface. The saucer has a wide surface, so more particles escape. The breeze carries the vapour away and speeds things up even more."],
+"Suv faqat sirtidan bug‘lanadi. Likopchada sirt keng, shuning uchun zarrachalar ko‘proq uchib chiqadi. Shabada chiqqan bug‘ni olib ketadi va jarayonni yana tezlashtiradi.": ["Вода испаряется только с поверхности. У блюдца поверхность широкая, поэтому вылетает больше частиц. Ветерок уносит вышедший пар и ещё больше ускоряет процесс.", "Water evaporates only at its surface. The saucer has a wide surface, so more particles escape. The breeze carries the vapour away and speeds things up even more."],
 "# W, tog‘, # daq": ["# W, горы, # мин", "# W, mountain, # min"],
 "✗ harorat: qayta o‘qing": ["✗ температура: прочитайте снова", "✗ temperature: read it again"],
 "✗ suv massasi: qayta o‘qing": ["✗ масса воды: прочитайте снова", "✗ mass of water: read it again"],
@@ -529,4 +529,7 @@ export default {
 "1500 m; 300 m ga 1 °C": ["1500 m; на 300 m 1 °C", "1500 m; 1 °C per 300 m"],
 "10 °C ga 42.": ["На 10 °C 42.", "42 for 10 °C."],
 "110 °C da 20.": ["При 110 °C 20.", "20 at 110 °C."],
+"Hajm": ["Объём", "Volume"],
+"qoldi: # g": ["осталось: # g", "left: # g"],
+"# soat": ["# ч", "# h"],
 };

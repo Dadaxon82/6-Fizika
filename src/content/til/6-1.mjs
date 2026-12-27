@@ -513,7 +513,7 @@ export default {
 "sanoq to‘ri: # ta": ["сеть для подсчёта: # ta", "counting net: # ta"],
 "kamera-tuzoq: # ta": ["фотоловушка: # ta", "camera trap: # ta"],
 "chizg‘ich: # cm": ["линейка: # cm", "ruler: # cm"],
-"Taxminingiz natijaga mos kelmadi. Burgut to‘rda ikki yo‘l bilan bog‘langan: quyon va baqa. Bitta yo‘l uzilsa, ikkinchisi qoladi, lekin baqaga bosim ortadi. Shu sabab bog‘lari ko‘p to‘r chidamliroq.": ["Ваше предположение не совпало с результатом. Орёл связан в сети двумя путями: кролик и лягушка. Если один оборвётся, другой останется, но нагрузка на лягушек вырастет. Поэтому сеть с множеством связей прочнее.", "Your guess did not match the result. The eagle is linked to the web by two paths: the rabbit and the frog. If one breaks, the other remains, but the pressure on the frogs grows. That is why a web with many links is stronger."],
+"Burgut to‘rda ikki yo‘l bilan bog‘langan: quyon va baqa. Bitta yo‘l uzilsa, ikkinchisi qoladi, lekin baqaga bosim ortadi. Shu sabab bog‘lari ko‘p to‘r chidamliroq.": ["Орёл связан в сети двумя путями: кролик и лягушка. Если один оборвётся, другой останется, но нагрузка на лягушек вырастет. Поэтому сеть с множеством связей прочнее.", "The eagle is linked to the web by two paths: the rabbit and the frog. If one breaks, the other remains, but the pressure on the frogs grows. That is why a web with many links is stronger."],
 "chigirtkalar ko‘paydi": ["кузнечиков стало больше", "the grasshoppers have increased"],
 "chigirtkasiz, zanjir": ["без кузнечиков, цепь", "no grasshoppers, chain"],
 "chigirtkasiz, to‘r": ["без кузнечиков, сеть", "no grasshoppers, web"],

@@ -49,6 +49,11 @@ const YALANG = Object.fromEntries(T.map((t) => [t, new RegExp(`((?:${{ uz: 'nech
 const QOSHMA = { uz: 'km|m|kg|g|W|kJ|J)/(s|soat|min|m²|m³|kg|g', ru: 'км|м|кг|г|Вт|кДж|Дж)/(с|ч|мин|м²|м³|кг|г', en: 'km|m|kg|g|W|kJ|J)/(s|h|min|m²|m³|kg|g' }; for (const t of T) QOSHMA[t] = new RegExp(`(?<![\\p{L}\\d/·]|\\d ?)((?:necha|qancha) )?(${QOSHMA[t]})(?![\\p{L}\\d/²³])`, 'gu');
 /** Vositali kelishik: «с 32 г» → «с тридцатью двумя граммами». */
 const ruVosita = (n, j) => SON.ru(n).split(' ').map((w) => ({ один: j === 'f' ? 'одной' : 'одним', одна: 'одной', два: 'двумя', две: 'двумя', три: 'тремя', четыре: 'четырьмя', восемь: 'восемью', сорок: 'сорока', девяносто: 'девяноста', сто: 'ста', двести: 'двумястами', триста: 'тремястами', четыреста: 'четырьмястами', тысяча: 'тысячей', тысячи: 'тысячами', тысяч: 'тысячами', пятьдесят: 'пятьюдесятью', шестьдесят: 'шестьюдесятью', семьдесят: 'семьюдесятью', восемьдесят: 'восемьюдесятью' })[w] ?? (/сот$/.test(w) ? w.replace(/ьсот$/, 'ьюстами') : w.replace(/ь$/, 'ью'))).join(' ');
+const bir = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, [v].flat().length > 1 ? v : [v, v]]));
+const BIR1 = { uz: bir({ km: 'kilometr', cm: 'santimetr', mm: 'millimetr', mkm: 'mikrometr', kg: 'kilogramm', mg: 'milligramm', mkg: 'mikrogramm', kJ: 'kilojoul', kkal: 'kilokaloriya', kW: 'kilovatt', ml: 'millilitr' }),
+  ru: { км: ['километр', 'километров'], см: ['сантиметр', 'сантиметры'], мм: ['миллиметр', 'миллиметры'], мкм: ['микрометр', 'микрометры'], кг: ['килограмм', 'килограммы'], мг: ['миллиграмм', 'миллиграммы'], мкг: ['микрограмм', 'микрограммы'], кДж: ['килоджоуль', 'килоджоули'], ккал: ['килокалория', 'килокалории'], кВт: ['киловатт', 'киловатт'], мл: ['миллилитр', 'миллилитры'] },
+  en: { km: ['kilometre', 'kilometres'], cm: ['centimetres', 'centimetres'], mm: ['millimetre', 'millimetres'], mkm: ['micrometre', 'micrometres'], µm: ['micrometre', 'micrometres'], kg: ['kilogram', 'kilograms'], mg: ['milligram', 'milligrams'], µg: ['microgram', 'micrograms'], kJ: ['kilojoule', 'kilojoules'], kcal: ['kilocalorie', 'kilocalories'], kWh: ['kilowatt hour', 'kilowatt hours'], kW: ['kilowatt', 'kilowatts'], ml: ['millilitre', 'millilitres'] } };
+const YOLGIZ = Object.fromEntries(T.map((t) => [t, new RegExp(`(?<!\\d ?)((?:(?<!\\p{L})\\p{L}+ |^|[^\\p{L}\\d]))(${Object.keys(BIR1[t]).sort((a, b) => b.length - a.length).join('|')})(?![\\p{L}\\d²³/·‘’-])`, 'gu')]));
 export function ogzaki(x, til, almash = {}) {
   for (const k of Object.keys(almash).sort((a, b) => b.length - a.length)) x = x.split(k).join(almash[k]);
   const [B, qolip] = SONLI[til], H = HARF[til], A = AMAL[til], birlik = new RegExp(` ?\\((?:${alt(B)}|N/kg|Н/кг|[A-Za-zρλη])\\)`, 'gu');
@@ -95,6 +100,9 @@ export function ogzaki(x, til, almash = {}) {
     return minus + ulan(ruSon(n, q, j === 'v' ? 'f' : j).replace(/одна$/, j === 'v' || (R?.[3] === 'f' && /(?:^|[^\p{L}])(?:за|через|в|на|каждую) $/iu.test(old)) ? 'одну' : 'одна'), R && (q ? boshqa(n, R[4] ?? R[1], R[2], R[2]) : boshqa(n, R[0], R[1], R[2])), h && har[h][1]);
   });
   if (til === 'ru') x = x.replace(/((?:за|через|в|на) одну \p{L}+)а(?!\p{L})/giu, '$1у').replace(/((?:на|через|за|в) )одна целая/giu, '$1одну целую').replace(/((?:на|через|за|в) )тысяча(?!\p{L})/giu, '$1тысячу');
+  if (til === 'ru') x = x.replace('равно киловатт-часов', 'равно киловатт-час');
+  // sonsiz qolgan birlik: «mg va mkg», «har km da», «every km»
+  x = x.replace(YOLGIZ[til], (_, o, u) => o + (u === 'ккал' && /или $/.test(o) ? 'килокалориях' : BIR1[til][u][/^\P{L}*(?:кажд\p{L}+|every|each|times|an?|на) $/iu.test(o) ? 0 : 1]));
   if (til === 'uz') x = x.replace(/(\p{L})—(?=(?:nol|bir|ikki|uch|to‘rt|besh|olti|yetti|sakkiz|to‘qqiz|o‘n|yigirma|o‘ttiz|qirq|ellik|oltmish|yetmish|sakson|to‘qson)(?!\p{L}))/gu, '$1dan ').replace(new RegExp(`(${[...new Set(Object.values(Q).map((q) => q[0]))].join('|')}) (dan|ga|da|ni|li|lik|gacha|ligicha|dagi|ning|cha|dir)(?!\\p{L})`, 'gu'), '$1$2');
   if (H.P) x = x.replace(/(?<![\p{L}‘’])[B-DK-M](?![\p{L}‘’.])/gu, (m) => YORLIQ[til][m]).replace(/(?<![\p{L}‘’])A(?![\p{L}‘’.])/gu, H.A === 'а' ? 'А' : 'A');
   return x.replace(/¤(\P{L}*.)/gu, (_, y) => y.toUpperCase()).replace(/\s+/g, ' ').replace(/ ([,.;:!?)])/g, '$1').trim();

@@ -33,17 +33,17 @@ Tebranish analitik yechimi RK4 (qadam 1 ms) bilan 10⁻⁶ N ichida mos. 15, 60 
 GLB 1,5 MB, 29 ming uchburchak, `app.js` 2,7 MB. Laboratoriya 2,1 s da ochildi: Chromium, dasturiy (videokartasiz) chizish, 4 yadroli server. Haqiqiy qurilmada o‘lchanmagan.
 
 ## Ochiq
-Haqiqiy telefon va planshet; etalon fotosurat bilan solishtirish; amaldagi 6-sinf darsligi bilan solishtirish; ekspert va o‘quvchi sinovi. 37 mavzuning o‘zbekcha ovoz yozuvi (pastdagi jadval).
+Haqiqiy telefon va planshet; etalon fotosurat bilan solishtirish; amaldagi 6-sinf darsligi bilan solishtirish; ekspert va o‘quvchi sinovi. 8.2–11.3 mavzularining o‘zbekcha ovoz yozuvi (pastdagi jadval).
 
 ## Uch tilli va ovozli ko‘rinish, 26.12.2026
-| | 1.1, 1.2, 7.1 | qolgan 37 mavzu |
+| | 1.1–8.1 (26 mavzu) | 8.2–11.3 (14 mavzu) |
 |---|---|---|
 | Uch sahifa × uch til | tayyor | tayyor |
 | 3D sahnalar va bosqichli yechim | tayyor | tayyor |
 | Ruscha va inglizcha ovoz yozuvi | tayyor | tayyor |
 | O‘zbekcha ovoz yozuvi | tayyor | yo‘q, brauzer ovozi ishlaydi |
 
-360 sahifa-til juftligining hammasi uch tilli ko‘rinishda. `tests/hamma.mjs` 360 juftlikni tez tekshiradi: konsol xatosi, 320/360/1280 px da siljish, rasmlar, tarjimasiz yozuv. Oxirgi natija pastda.
+360 sahifa-til juftligining hammasi uch tilli ko‘rinishda. `tests/hamma.mjs` 360 juftlikni tez tekshiradi: konsol xatosi, 320/360/1280 px da siljish, rasmlar, tarjimasiz yozuv. 27.12.2026 natijasi: 360 juftlik, xato 0 (14 mavzuning o‘zbekcha ovozidan keyin qayta o‘tkaziladi).
 
 1.1 bo‘yicha brauzer sinovi (Chromium, tarmoqsiz, dasturiy 3D):
 - `tests/til.mjs`: tarjimasiz yozuv yo‘q (3D sahna ichidagi yozuvlar bilan birga).

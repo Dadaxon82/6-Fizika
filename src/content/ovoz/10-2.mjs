@@ -7,5 +7,5 @@ export default {
     l4: ['Natija [63 g|oltmish uch gramm], ya’ni ikki martadan ko‘p. Suv tezlashib, ko‘proq zarrani ko‘tardi. Natijani yozamiz.', 'Получилось [63 g|шестьдесят три грамма], то есть больше чем вдвое. Вода ускорилась и подняла больше частиц. Записываем результат.', 'The result is [63 g|sixty-three grams], which is more than twice. The water sped up and lifted more particles. We record the result.'],
     l5: ['Endi yer ustini maysa bilan qoplang. Nima o‘zgarishini o‘zingiz o‘lchang. Navbat sizga.', 'Теперь покройте почву травой. Измерьте сами, что изменится. Ваша очередь.', 'Now cover the ground with grass. Measure for yourself what changes. It is your turn.'],
   },
-  oqish: { uz: {}, ru: { '1 мм/год': 'один миллиметр в год', '2 мм/год': 'два миллиметра в год', 'NISAR': 'НИСАР' }, en: {} },
+  oqish: { uz: { '60 mln m³': 'oltmish million kub metr', '0,8 mln m³': 'nol butun o‘ndan sakkiz million kub metr' }, ru: { '. 1 мм/год': '. Один миллиметр в год', '1 мм/год': 'один миллиметр в год', '2 мм/год': 'два миллиметра в год', 'NISAR': 'НИСАР' }, en: {} },
 };

@@ -7,5 +7,5 @@ export default {
     l4: ['Endi gilli tuproq. Uning zarralari juda mayda. Suv qayerda qoladi?', 'Теперь глинистая почва. Её частицы очень мелкие. Где останется вода?', 'Now clay soil. Its particles are very small. Where will the water stay?'],
     l5: ['Natijani yozamiz. Bog‘ tuprog‘ini va bosilgan tuproqni o‘zingiz sinang. Navbat sizga.', 'Записываем результат. Садовую и утоптанную почву проверьте сами. Ваша очередь.', 'We record the result. Test garden soil and trodden soil yourself. It is your turn.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: { uz: { 'har m² ga': 'har kvadrat metrga', 'Quyilgan suv = o‘tgan + ushlangan + tepada qolgan': 'Quyilgan suv o‘tgan, ushlangan va tepada qolgan suv yig‘indisiga teng', '1 l/m²': 'Har kvadrat metrga bir litr' }, ru: { 'к 100 %': 'к ста процентам' }, en: {} },
 };

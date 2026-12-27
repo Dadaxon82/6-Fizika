@@ -7,5 +7,5 @@ export default {
     l4: ['Massasi [228 g|ikki yuz yigirma sakkiz gramm] bo‘ldi. Demak, ichiga [13 g|o‘n uch gramm] suv kirdi, bu [6 %|olti foiz]. Tosh butun ko‘rinsa ham, ichida g‘ovaklar bor. Natijani yozamiz.', 'Масса стала [228 g|двести двадцать восемь граммов]. Значит, внутрь вошло [13 g|тринадцать граммов] воды, это [6 %|шесть процентов]. Камень кажется цельным, но внутри есть поры. Записываем результат.', 'The mass is now [228 g|two hundred and twenty-eight grams]. So [13 g|thirteen grams] of water went in, which is [6 %|six per cent]. The rock looks solid, but there are pores inside. We record the result.'],
     l5: ['Granit, marmar, g‘isht va pemzani o‘zingiz tekshiring. Pemza suvga cho‘kadimi? Navbat sizga.', 'Гранит, мрамор, кирпич и пемзу проверьте сами. Утонет ли пемза в воде? Ваша очередь.', 'Test granite, marble, brick and pumice yourself. Does pumice sink in water? It is your turn.'],
   },
-  oqish: { uz: {}, ru: {}, en: {} },
+  oqish: { uz: { 'necha g/cm³': 'bir santimetr kubda necha gramm' }, ru: { 'плотность в г/см³': 'плотность в граммах на кубический сантиметр' }, en: { 'density in g/cm³': 'density in grams per cubic centimetre' } },
 };

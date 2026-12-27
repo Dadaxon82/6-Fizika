@@ -7,5 +7,5 @@ export default {
     l4: ['Suv foydali ekan, [200 ml|ikki yuz millilitr] bersak yana yaxshi bo‘ladimi?', 'Раз вода полезна, станет ли ещё лучше, если дать [200 ml|двести миллилитров]?', 'Since water is useful, will [200 ml|two hundred millilitres] be even better?'],
     l5: ['Aksincha, ko‘chat past va sarg‘aygan. Bo‘shliqlar suvga to‘lib, ildizga havo yetmadi. Qolgan holatlarni o‘zingiz sinang. Navbat sizga.', 'Наоборот, рассада низкая и пожелтела. Промежутки заполнились водой, и корням не хватило воздуха. Остальные случаи проверьте сами. Ваша очередь.', 'On the contrary, the seedling is short and yellow. The gaps filled with water, and the roots did not get enough air. Test the other cases yourself. It is your turn.'],
   },
-  oqish: { uz: {}, ru: { '30 т/га': 'тридцать тонн с гектара', '3 га': 'три гектара', 'XVII веке': 'семнадцатом веке' }, en: { '30 t/ha': 'thirty tonnes per hectare' } },
+  oqish: { uz: { '30 t/ga': 'gektariga o‘ttiz tonna', '5 milliard m³': 'besh milliard kub metr' }, ru: { '30 т/га': 'тридцать тонн с гектара', '3 га': 'три гектара', 'с 2 гектаров': 'с двух гектаров', 'с 2 га': 'с двух гектаров', 'на 220 тысячах': 'на двухстах двадцати тысячах', '5 миллиардов м³': 'пять миллиардов кубометров', 'XVII веке': 'семнадцатом веке' }, en: { '30 t/ha': 'thirty tonnes per hectare' } },
 };

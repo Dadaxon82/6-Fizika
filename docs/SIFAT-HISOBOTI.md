@@ -33,7 +33,7 @@ Tebranish analitik yechimi RK4 (qadam 1 ms) bilan 10⁻⁶ N ichida mos. 15, 60 
 GLB 1,5 MB, 29 ming uchburchak, `app.js` 2,7 MB. Laboratoriya 2,1 s da ochildi: Chromium, dasturiy (videokartasiz) chizish, 4 yadroli server. Haqiqiy qurilmada o‘lchanmagan.
 
 ## Ochiq
-Haqiqiy telefon va planshet; etalon fotosurat bilan solishtirish; amaldagi 6-sinf darsligi bilan solishtirish; ekspert va o‘quvchi sinovi. 8.2–11.3 mavzularining o‘zbekcha ovoz yozuvi (pastdagi jadval).
+Haqiqiy telefon va planshet; etalon fotosurat bilan solishtirish; amaldagi 6-sinf darsligi bilan solishtirish; ekspert va o‘quvchi sinovi. Ovozlarni odam to‘liq tinglab chiqmagan.
 
 ## Uch tilli va ovozli ko‘rinish, 26.12.2026
 | | 1.1–8.1 (26 mavzu) | 8.2–11.3 (14 mavzu) |
@@ -41,13 +41,13 @@ Haqiqiy telefon va planshet; etalon fotosurat bilan solishtirish; amaldagi 6-sin
 | Uch sahifa × uch til | tayyor | tayyor |
 | 3D sahnalar va bosqichli yechim | tayyor | tayyor |
 | Ruscha va inglizcha ovoz yozuvi | tayyor | tayyor |
-| O‘zbekcha ovoz yozuvi | tayyor | yo‘q, brauzer ovozi ishlaydi |
+| O‘zbekcha ovoz yozuvi | tayyor | tayyor (28.12.2026) |
 
-360 sahifa-til juftligining hammasi uch tilli ko‘rinishda. `tests/hamma.mjs` 360 juftlikni tez tekshiradi: konsol xatosi, 320/360/1280 px da siljish, rasmlar, tarjimasiz yozuv. 27.12.2026 natijasi: 360 juftlik, xato 0 (14 mavzuning o‘zbekcha ovozidan keyin qayta o‘tkaziladi).
+360 sahifa-til juftligining hammasi uch tilli ko‘rinishda. `tests/hamma.mjs` 360 juftlikni tez tekshiradi: konsol xatosi, 320/360/1280 px da siljish, rasmlar, tarjimasiz yozuv. 28.12.2026 natijasi (barcha ovozlar bilan): 360 juftlik, xato 0. O‘sha kuni 40 mavzuning o‘zbekcha laboratoriya ovozi animatsiya bilan birga tekshirildi: hammasi o‘tdi. Yozilmagan ovoz guruhi yo‘q.
 
 1.1 bo‘yicha brauzer sinovi (Chromium, tarmoqsiz, dasturiy 3D):
 - `tests/til.mjs`: tarjimasiz yozuv yo‘q (3D sahna ichidagi yozuvlar bilan birga).
 - `tests/ovozli.mjs`: har tilda fayl shu tilniki, pauza, davom ettirish, boshidan, to‘xtatish, til almashganda to‘xtash; laboratoriyaning 7 sahnasi ovoz bilan yuradi, animatsiya vaqti gap bo‘lagiga mos; 16 ta hisobda xato topiladi, to‘g‘ri yechim qabul qilinadi; 320, 360, 740 va 1280 px da siljish yo‘q.
 - Ovoz sintez qilingan. Har bo‘lak nutqni taniydigan dastur bilan matnga solishtirilgan. Odam to‘liq tinglab chiqmagan.
 
-O‘qib berish test, jadval, «7 qadam» va masala shartidan tashqari matnni o‘qiydi (masala sharti alohida tugmada). Hajm: bitta mavzuning ovozi taxminan 12 MB, 40 mavzuda taxminan 0,5 GB. GitHub Pages chegarasi 1 GB.
+O‘qib berish test, jadval, «7 qadam» va masala shartidan tashqari matnni o‘qiydi (masala sharti alohida tugmada). Hajm: bitta mavzuning ovozi taxminan 14 MB, `dist` papkasi jami 0,59 GB. GitHub Pages chegarasi 1 GB.

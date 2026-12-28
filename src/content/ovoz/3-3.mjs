@@ -7,5 +7,5 @@ export default {
     l4: ['Oxirgi haroratni termometrdan o‘qib, jadvalga yozamiz.', 'Читаем последнюю температуру по термометру и записываем её в таблицу.', 'We read the final temperature on the thermometer and write it in the table.'],
     l5: ['Endi termosning kesimiga qarang. Ikki devor orasidan havo so‘rib olingan, sirti yaltiroq. Uchta to‘siqni toping. Navbat sizga: o‘lchab tekshiring.', 'Теперь посмотрите на разрез термоса. Между двумя стенками откачан воздух, поверхность блестящая. Найдите три преграды. Ваша очередь: проверьте измерением.', 'Now look at the section of the thermos. The air between the two walls has been pumped out, and the surface is shiny. Find the three barriers. It is your turn: check them by measuring.'],
   },
-  oqish: { uz: {}, ru: { 'равны 60 см кирпича': 'равны шестьдесят сантиметров кирпича' }, en: {} },
+  oqish: { uz: { 'Uch yo‘l': 'Uch xil yo‘l' }, ru: { 'равны 60 см кирпича': 'равны шестьдесят сантиметров кирпича' }, en: {} },
 };

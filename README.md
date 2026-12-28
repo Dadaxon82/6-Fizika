@@ -15,7 +15,7 @@ npm run serve      # http://localhost:8080
 Brauzer sinovi: `npm i -D playwright`, so‘ng `node tests/browser.mjs desktop|mobil|sahifalar|flat`.
 
 ## Uch tilli mavzular: 11 bob, 40 mavzu
-`dist/mavzu-6-<bob>-<mavzu>.html`, `mashq-…`, `masala-…` — uch til, ovozli 3D namoyish, har masalaga 3D sahna, yechimni qadamlab tekshirish. Bo‘lim matnini o‘qib berish tugmasi ham bor. Ruscha va inglizcha yozilgan ovoz hamma mavzuda bor. O‘zbekcha yozuvi hali tayyor bo‘lmagan mavzuda brauzer ovozi ishlaydi: ro‘yxatini `node build.mjs` chiqaradi.
+`dist/mavzu-6-<bob>-<mavzu>.html`, `mashq-…`, `masala-…` — uch til, ovozli 3D namoyish, har masalaga 3D sahna, yechimni qadamlab tekshirish. Bo‘lim matnini o‘qib berish tugmasi ham bor. Uch tilda ham yozilgan ovoz hamma mavzuda bor. Matn o‘zgarib yozuvi eskirsa, ro‘yxatini `node build.mjs` chiqaradi, yangi yozuvgacha brauzer ovozi ishlaydi.
 
 Bitta mavzuni shu ko‘rinishga o‘tkazish (`<k>` — masalan `1-1`):
 1. Ovoz matni `src/content/ovoz/<k>.mjs`, yechim qadamlari `src/content/yechim/<k>.mjs`, 3D sahnalar `src/lab/masala….ts`, tarjima `src/content/til/<k>.mjs` (umumiy so‘zlar `til/umumiy.mjs` da). Tarjimasi yo‘q bo‘laklarni `node build.mjs` sanaydi, ro‘yxati: `TARJIMASIZ=yoq.json node build.mjs`.
